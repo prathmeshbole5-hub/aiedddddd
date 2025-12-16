@@ -1,0 +1,141 @@
+{
+  "sampleLessons": [
+    {
+      "id": "lesson-001",
+      "title": "Multiplication Tables with Mango Counting",
+      "subject": "mathematics",
+      "topic": "multiplication tables",
+      "gradeLevel": "3",
+      "objectives": [
+        "Students will learn multiplication tables through counting mangoes",
+        "Students will understand practical applications of multiplication",
+        "Students will develop problem-solving skills with cultural context"
+      ],
+      "introduction": "Today we're going to learn multiplication tables using mangoes from our village market! This will help us understand how multiplication works in our daily life.",
+      "culturalElements": {
+        "themes": ["village markets", "local fruits", "traditional counting"],
+        "examples": ["counting mangoes", "dividing fruits", "market calculations"],
+        "relevance": "This lesson connects multiplication with our daily village life and market experiences."
+      }
+    },
+    {
+      "id": "lesson-002",
+      "title": "Photosynthesis in Neem Trees",
+      "subject": "science",
+      "topic": "photosynthesis",
+      "gradeLevel": "5",
+      "objectives": [
+        "Students will understand photosynthesis using local trees",
+        "Students will observe plant processes in their environment",
+        "Students will connect science with traditional knowledge"
+      ],
+      "introduction": "Let's learn about photosynthesis using the neem tree in your school courtyard! We'll discover how plants make food from sunlight.",
+      "culturalElements": {
+        "themes": ["local plants", "traditional medicine", "environmental wisdom"],
+        "examples": ["neem tree benefits", "traditional plant knowledge", "local biodiversity"],
+        "relevance": "This lesson uses familiar local trees to explain scientific concepts."
+      }
+    },
+    {
+      "id": "lesson-003",
+      "title": "Writing About Diwali Celebrations",
+      "subject": "english",
+      "topic": "descriptive writing",
+      "gradeLevel": "4",
+      "objectives": [
+        "Students will improve vocabulary related to festivals",
+        "Students will practice descriptive writing skills",
+        "Students will express cultural experiences in English"
+      ],
+      "introduction": "Today we'll learn to describe festivals in English! We'll write about Diwali celebrations using new vocabulary and cultural context.",
+      "culturalElements": {
+        "themes": ["festivals", "family traditions", "cultural celebrations"],
+        "examples": ["Diwali traditions", "festival preparations", "family gatherings"],
+        "relevance": "This lesson helps students express their cultural experiences in English."
+      }
+    }
+  ],
+  "translationExamples": {
+    "english": "Hello! Welcome to our AI Avatar Teacher platform. Let's learn together!",
+    "translations": {
+      "hi": "नमस्ते! हमारे AI अवतार शिक्षक मंच में आपका स्वागत है। आइए एक साथ सीखते हैं!",
+      "ta": "வணக்கம்! எங்கள் AI அவதார ஆசிரியர் தளத்திற்கு வரவேற்கிறோம். ஒன்றாக கற்றுக்கொள்வோம்!",
+      "bn": "হ্যালো! আমাদের AI অ্যাভাটার শিক্ষক প্ল্যাটফর্মে স্বাগতম। একসাথে শিখি!",
+      "te": "నమస్కారం! విద్య యొక్క భవిష్యత్తుకు స్వాగతం!",
+      "mr": "नमस्कार! आमच्या AI अवतार शिक्षक प्लॅटफॉर्ममध्ये आपले स्वागत आहे!",
+      "gu": "નમસ્તે! અમારા AI અવતાર શિક્ષક પ્લેટફોર્મમાં આપનું સ્વાગત છે!",
+      "kn": "ನಮಸ್ಕಾರ! ನಮ್ಮ AI ಅವತಾರ ಶಿಕ್ಷಕ ವೇದಿಕೆಗೆ ಸ್ವಾಗತ!",
+      "ml": "നമസ്കാരം! ഞങ്ങളുടെ AI അവതാര അധ്യാപക പ്ലാറ്റ്ഫോമിലേക്ക് സ്വാഗതം!"
+    }
+  },
+  "avatarCustomizations": {
+    "genders": ["male", "female"],
+    "ageGroups": ["young", "middle", "senior"],
+    "attire": ["saree", "kurta", "western", "traditional"],
+    "skinTones": ["light", "medium", "dark"],
+    "culturalAccessories": ["bindi", "tilaka", "mangalsutra", "bangles", "earrings"]
+  },
+  "engagementMetrics": {
+    "attentionLevels": {
+      "high": 0.8,
+      "medium": 0.6,
+      "low": 0.4
+    },
+    "interactionRates": {
+      "active": 0.8,
+      "moderate": 0.6,
+      "passive": 0.4
+    },
+    "learningProgress": {
+      "excellent": 0.9,
+      "good": 0.7,
+      "average": 0.5,
+      "needsImprovement": 0.3
+    }
+  },
+  "culturalContexts": {
+    "mathematics": {
+      "themes": ["village markets", "festivals", "farming", "traditional crafts", "family gatherings"],
+      "examples": ["counting mangoes", "dividing sweets", "measuring fields", "calculating festival expenses"],
+      "elements": ["rupees", "kilograms", "traditional units", "village measurements"]
+    },
+    "science": {
+      "themes": ["local plants", "weather patterns", "traditional farming", "natural resources", "environmental wisdom"],
+      "examples": ["neem tree benefits", "rainfall patterns", "soil types", "water conservation"],
+      "elements": ["traditional knowledge", "local biodiversity", "sustainable practices"]
+    },
+    "english": {
+      "themes": ["family stories", "village life", "festivals", "traditions", "community events"],
+      "examples": ["describing festivals", "writing letters home", "telling folk tales", "explaining traditions"],
+      "elements": ["regional expressions", "family relationships", "cultural celebrations"]
+    },
+    "social-studies": {
+      "themes": ["local history", "community leaders", "traditional governance", "cultural heritage", "regional geography"],
+      "examples": ["village panchayat", "local heroes", "traditional festivals", "regional crafts"],
+      "elements": ["community values", "traditional systems", "cultural identity"]
+    }
+  },
+  "sampleQuestions": {
+    "mathematics": [
+      "If Priya has 24 mangoes and shares them equally among 6 friends at her village festival, how many mangoes does each friend get?",
+      "During Diwali, if you buy 3 packets of sweets for ₹150, how much does each packet cost?",
+      "Your family's field is 12 meters long and 8 meters wide. What's the area?"
+    ],
+    "science": [
+      "Look around your classroom - can you find examples of photosynthesis?",
+      "Think about your home - where do you see the water cycle in action?",
+      "What questions do you have about local plants and their benefits?"
+    ],
+    "english": [
+      "Write 3 sentences describing Diwali using your own experiences.",
+      "Imagine you're explaining your village festival to a younger sibling - what would you say?",
+      "Create a short story where family traditions play an important role."
+    ]
+  }
+}
+
+
+
+
+
+

@@ -1,0 +1,29 @@
+`;
+
+                const result = await model.generateContent(fullPrompt);
+                const response = result.response;
+                reply = response.text().trim();
+            } else {
+                throw new Error('API key not configured');
+            }
+        } catch (aiError) {
+            console.error('Voice Assistant AI Error:', aiError);
+            reply = "I'm having trouble connecting right now. Please try again in a moment!";
+        }
+
+        res.json({
+            success: true,
+            reply: reply,
+            timestamp: new Date().toISOString()
+        });
+
+    } catch (error) {
+        console.error('Voice assistant error:', error);
+        res.status(500).json({
+            error: 'Voice assistant request failed! Please try again.',
+            details: error.message
+        });
+    }
+});
+
+// Socket.IO connection handling with real-time enthusiasm!
