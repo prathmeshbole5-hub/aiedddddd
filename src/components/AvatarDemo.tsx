@@ -11,9 +11,13 @@ import { useLessonStore } from '../state/lessonStore.js'
 import VoiceInputButton from './ui/VoiceInputButton'
 
 const AvatarDemo = () => {
-    const [selectedLanguage, setSelectedLanguage] = useState('en-IN')
-    const [grade, setGrade] = useState('6')
-    const [subject, setSubject] = useState('science')
+    // Get store values to initialize defaults if available
+    const storeSubject = useLessonStore((state: any) => state.subject);
+    const storeGrade = useLessonStore((state: any) => state.gradeLevel);
+
+    const [selectedLanguage, setSelectedLanguage] = useState('en')
+    const [grade, setGrade] = useState(storeGrade || '6')
+    const [subject, setSubject] = useState(storeSubject || 'science')
     const [topic, setTopic] = useState('')
     const [avatarGender, setAvatarGender] = useState('female')
     const [isSpeaking, setIsSpeaking] = useState(false)
@@ -29,24 +33,47 @@ const AvatarDemo = () => {
     }, [grade, subject])
 
     // Store state (not using lesson store for topic content)
-    // const teachingStatus = useLessonStore((state) => state.teachingStatus)
-    // const currentStepIndex = useLessonStore((state) => state.currentStepIndex)
-    // const getCurrentContent = useLessonStore((state) => state.getCurrentContent)
-    // const nextStep = useLessonStore((state) => state.nextStep)
-    // const stopTeaching = useLessonStore((state) => state.stopTeaching)
-    // Define simple local status for UI compatibility
-    const teachingStatus = 'idle';
-    const stopTeaching = () => { };
+    const teachingStatus = useLessonStore((state: any) => state.teachingStatus)
+    const currentStepIndex = useLessonStore((state: any) => state.currentStepIndex)
+    const getCurrentContent = useLessonStore((state: any) => state.getCurrentContent)
+    const nextStep = useLessonStore((state: any) => state.nextStep)
+    const stopTeaching = useLessonStore((state: any) => state.stopTeaching)
 
 
     // Speak content when topic content is loaded
     useEffect(() => {
-        if (topicContent && topicContent.definition) {
+        if (topicContent && topicContent.definition && teachingStatus === 'idle') {
             // Create a comprehensive speech text
             const speechText = `Let me explain ${topicContent.title}. ${topicContent.definition}. ${topicContent.funFact || ''}`;
             speakText(speechText);
         }
-    }, [topicContent]);
+    }, [topicContent, teachingStatus]);
+
+    // Handle Teaching Mode from Lesson Planner
+    useEffect(() => {
+        if (teachingStatus === 'teaching') {
+            const content = getCurrentContent();
+            if (content) {
+                // Determine text to speak based on content type
+                let textToSpeak = "";
+                if (content.type === 'introduction') {
+                    textToSpeak = `Welcome to this lesson on ${content.title}. ${content.text}`;
+                } else {
+                    textToSpeak = `Now, let's look at ${content.title}. ${content.text}`;
+                }
+
+                speakText(textToSpeak, () => {
+                    // Auto advance after speech (optional, or wait for user "Next" button)
+                    // nextStep(); 
+                });
+            }
+        }
+    }, [teachingStatus, currentStepIndex, getCurrentContent]);
+
+    const getSpeechLocale = (code: string) => {
+        const langInfo = INDIAN_LANGUAGES.find(l => l.code === code);
+        return langInfo?.voiceCode || 'en-US';
+    };
 
     const speakText = (text: string, onEnd?: () => void) => {
         setIsSpeaking(true)
@@ -55,7 +82,20 @@ const AvatarDemo = () => {
             window.speechSynthesis.cancel();
 
             const utterance = new SpeechSynthesisUtterance(text)
-            utterance.lang = selectedLanguage
+            const locale = getSpeechLocale(selectedLanguage);
+            utterance.lang = locale;
+
+            // Try to find a specific voice for the locale (e.g. "Google Hindi", "Google English India")
+            const voices = window.speechSynthesis.getVoices();
+            const preferredVoice = voices.find(v => v.lang === locale || v.lang.includes(locale.replace('-', '_')));
+
+            if (preferredVoice) {
+                console.log(`[AvatarDemo] Using voice: ${preferredVoice.name} (${preferredVoice.lang})`);
+                utterance.voice = preferredVoice;
+            } else {
+                console.warn(`[AvatarDemo] No specific voice found for ${locale}, using default.`);
+            }
+
             utterance.rate = 0.9
             utterance.pitch = 1.0
 
@@ -73,11 +113,14 @@ const AvatarDemo = () => {
     }
 
     const handleTeachTopic = async () => {
+        console.log('[AvatarDemo] handleTeachTopic called. Topic:', topic);
         if (!topic.trim()) {
+            console.warn('[AvatarDemo] Topic is empty, aborting.');
             speakText('Please enter a topic for me to teach.')
             return
         }
 
+        stopTeaching(); // Reset global teaching state to avoid conflicts
         setLoading(true)
         setTopicContent(null)
 
@@ -96,75 +139,126 @@ const AvatarDemo = () => {
                 if (response.status === 404) {
                     // Fallback to local content if backend endpoint is missing (server not restarted)
                     console.warn('Backend endpoint not found, using local fallback');
-                    const fallbackData = getLocalTopicContent(topic);
+                    const fallbackData = getLocalTopicContent(topic, selectedLanguage);
                     setTopicContent(fallbackData);
                     return;
                 }
                 throw new Error('Failed to generate content')
             }
 
-            const data = await response.json()
-            setTopicContent(data.content)
+
+            const data = await response.json();
+            console.log('[AvatarDemo] API Response:', data);
+            if (data.content) {
+                setTopicContent(data.content);
+                // Construct speech
+                const speechText = `
+                    ${data.content.title}. 
+                    ${data.content.definition}
+                    Here are some key points:
+                    ${data.content.keyPoints?.join('. ') || ''}
+                `;
+                speakText(speechText);
+            } else {
+                console.error('[AvatarDemo] No content in response:', data);
+            }
 
         } catch (error) {
             console.error('Topic content generation error:', error)
             // Even on network error, try fallback
-            const fallbackData = getLocalTopicContent(topic);
+            const fallbackData = getLocalTopicContent(topic, selectedLanguage);
             setTopicContent(fallbackData);
-            speakText('I am using my Offline Knowledge Base to explain this topic.');
+
+            // Speak the fallback content
+            const speechText = `
+                ${fallbackData.title}. 
+                ${fallbackData.definition}
+                Here are some key points:
+                ${fallbackData.keyPoints?.join('. ') || ''}
+            `;
+            speakText(speechText);
         } finally {
             setLoading(false)
         }
     }
 
     // Local fallback generator ensures content displays even if server is stale
-    const getLocalTopicContent = (topicName) => {
+    const getLocalTopicContent = (topicName, langCode) => {
         const lowerTopic = topicName.toLowerCase();
+
+        // Simple dictionary for basic UI terms to show we tried
+        const messages = {
+            'hi': {
+                def: 'यह एक महत्वपूर्ण अवधारणा है। (ऑफ़लाइन मोड)',
+                kp: ['समझना ज़रूरी है', 'असली दुनिया में प्रयोग', 'अभ्यास से निपुणता आती है'],
+                fun: 'क्या आप जानते हैं? सीखना मज़ेदार है!'
+            },
+            'bn': {
+                def: 'এটি একটি গুরুত্বপূর্ণ ধারণা। (অফলাইন মোড)',
+                kp: ['বোঝা জরুরি', 'বাস্তব জীবনে প্রয়োগ', 'অনুশীলন করলে দক্ষতা বাড়ে'],
+                fun: 'আপনি কি জানেন? শেখা খুব মজার!'
+            },
+            'as': { // Assamese
+                def: 'এইটো এটা গুৰুত্বপূৰ্ণ ধাৰণা। (অফলাইন মোড)',
+                kp: ['বুজি পোৱাটো প্ৰয়োজনীয়', 'বাস্তৱ জগতৰ প্ৰয়োগ', 'অনুশীলনে পাৰদৰ্শিতা আনে'],
+                fun: 'আপুনি জানেনে? শিকাটো আনন্দদায়ক!'
+            },
+            'mr': {
+                def: 'ही एक महत्त्वाची संकल्पना आहे. (ऑफलाइन मोड)',
+                kp: ['समजणे आवश्यक आहे', 'प्रत्यक्ष जगात उपयोग', 'सरावाने नैपुण्य येते'],
+                fun: 'तुम्हाला माहित आहे का? शिकणे आनंददायी आहे!'
+            },
+            'ta': {
+                def: 'இது ஒரு முக்கியமான கருத்து. (ஆஃப்லைன் பயன்முறை)',
+                kp: ['புரிந்துகொள்வது அவசியம்', 'உண்மையான உலக பயன்பாடுகள்', 'பயிற்சி சிறக்க உதவும்'],
+                fun: 'உங்களுக்குத் தெரியுமா? கற்றல் மகிழ்ச்சியானது!'
+            },
+            'te': {
+                def: 'ఇది ఒక ముఖ్యమైన భావన. (ఆఫ్‌లైన్ మోడ్)',
+                kp: ['అర్థం చేసుకోవడం ముఖ్యం', 'వాస్తవ ప్రపంచ అనువర్తనాలు', 'సాధనతో నైపుణ్యం వస్తుంది'],
+                fun: 'మీకు తెలుసా? నేర్చుకోవడం సరదాగా ఉంటుంది!'
+            },
+            'default': {
+                def: `${topicName} is an important concept. (Offline/Fallback Mode)`,
+                kp: [`Understanding ${topicName} is fundamental`, `Practice helps master ${topicName}`],
+                fun: 'Learning is fun!'
+            }
+        };
+
+        const localized = messages[langCode] || messages['default'];
 
         if (lowerTopic.includes('photosynthesis')) {
             return {
-                title: "Photosynthesis",
-                definition: "The process by which plants use sunlight, water, and carbon dioxide to create oxygen and energy in the form of sugar.",
-                keyPoints: [
-                    "Needs Sunlight, Water, CO2",
-                    "Produces Oxygen and Glucose",
-                    "Occurs in Chloroplasts",
-                    "Chlorophyll gives green color"
-                ],
+                title: langCode === 'en' ? "Photosynthesis" : `${topicName} (${langCode})`,
+                definition: localized.def, // Use generic localized if we can't fully translate specific topics without an API
+                keyPoints: localized.kp,
                 formula: "6CO₂ + 6H₂O + Sunlight → C₆H₁₂O₆ + 6O₂",
-                funFact: "90% of the world's oxygen is produced by aquatic photosynthesis!"
-            };
-        } else if (lowerTopic.includes('solar')) {
-            return {
-                title: "Solar System",
-                definition: "Our planetary system that includes the Sun and everything that orbits around it, including eight planets.",
-                keyPoints: [
-                    "Sun is at the center",
-                    "8 Planets orbit the Sun",
-                    "Earth is the 3rd planet",
-                    "Gravity holds it together"
-                ],
-                formula: "Gravity = G(m1m2)/r²",
-                funFact: "The Sun accounts for 99.86% of the mass in the solar system!"
+                funFact: localized.fun
             };
         }
 
         return {
             title: topicName,
-            definition: `A comprehensive study of ${topicName} covering its fundamental principles and real-world applications.`,
-            keyPoints: [
-                "Key Concept 1: Fundamentals",
-                "Key Concept 2: Structures",
-                "Key Concept 3: Applications",
-                "Key Concept 4: Impact"
-            ],
+            definition: localized.def,
+            keyPoints: localized.kp,
             formula: "Concept = Theory + Practice",
-            funFact: `Did you know effectively learning about ${topicName} can improve critical thinking skills?`
+            funFact: localized.fun
         };
     }
 
     // Determine content for Blackboard
     const getBoardData = () => {
+        // PERFOMANCE: Check teaching status first
+        if (teachingStatus === 'teaching') {
+            const content = getCurrentContent();
+            if (content) {
+                return {
+                    title: content.title || "Lesson",
+                    content: content.boardContent || [content.text?.substring(0, 100) + "..."]
+                };
+            }
+        }
+
         if (topicContent) {
             const boardLines = [
                 topicContent.title,
@@ -192,6 +286,13 @@ const AvatarDemo = () => {
                 content: boardLines
             };
         }
+        if (loading) {
+            return {
+                title: "Teacher is thinking...",
+                content: ["Please wait while I prepare", `your lesson on ${topic}...`, "", "This usually takes about", "10-15 seconds."]
+            };
+        }
+
         return {
             title: "AI Teacher",
             content: [
@@ -206,62 +307,35 @@ const AvatarDemo = () => {
         };
     };
 
-    const grades = ["1", "2", "3", "4", "5", "6", "7", "8"];
+    const grades = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"];
 
-    const boardData = getBoardData();
+    const boardData = React.useMemo(() => {
+        const data = getBoardData();
+        console.log('BoardData Updated:', data);
+        return data;
+    }, [topicContent, teachingStatus, getCurrentContent, currentStepIndex]);
 
     // Helper to get appropriate font URL for the language
     const getFontUrl = (langCode) => {
         // Map language families to Google Fonts that support them
-        // Using CDN links for woff/ttf files compatible with troika-three-text
+        const FONT_MAP: Record<string, string> = {
+            'hi': 'https://fonts.gstatic.com/s/notosansdevanagari/v30/5aUu9_a_zI2WnuDq87rM2F0Wfo4.ttf',
+            'bn': 'https://fonts.gstatic.com/s/notosansbengali/v20/nFNpQi_fY3ij_fAAw_wMflT1z64.ttf',
+            'as': 'https://fonts.gstatic.com/s/notosansbengali/v20/nFNpQi_fY3ij_fAAw_wMflT1z64.ttf',
+            'ta': 'https://fonts.gstatic.com/s/notosanstamil/v30/K2FhfZxQu2wbdiwzMxnD91o.ttf',
+            'te': 'https://fonts.gstatic.com/s/notosanstelugu/v25/t5tmIRoZMJ0j-j5fw9U0.ttf',
+            'kn': 'https://fonts.gstatic.com/s/notosanskannada/v21/nKKO-G0U9y4g1reQkM3w.ttf',
+            'ml': 'https://fonts.gstatic.com/s/notosansmalayalam/v20/XjFqCygJm9WEhU1t.ttf',
+            'gu': 'https://fonts.gstatic.com/s/notosansgujarati/v21/GFDPHDM8k6yJ73.ttf',
+            'pa': 'https://fonts.gstatic.com/s/notosansgurmukhi/v20/wlp2gw3G5i.ttf',
+            'or': 'https://fonts.gstatic.com/s/notosansoriya/v26/no6XM3KS3y.ttf',
+            'default': 'https://fonts.gstatic.com/s/inter/v13/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hjp-Ek-_EeA.woff'
+        };
 
-        // Devanagari (Hindi, Marathi, Nepali, Sanskrit, Konkani, etc.)
-        if (['hi', 'mr', 'ne', 'sa', 'kok', 'mai', 'bho'].some(c => langCode.includes(c))) {
-            return 'https://fonts.gstatic.com/s/notosansdevanagari/v25/5aUu9_a_zI2WnuDq87rM2F0Wfo4.woff';
-        }
-
-        // Bengali (Bengali, Assamese)
-        if (['bn', 'as'].some(c => langCode.includes(c))) {
-            return 'https://fonts.gstatic.com/s/notosansbengali/v20/nFNpQi_fY3ij_fAAw_wMflT1z64.woff';
-        }
-
-        // Tamil
-        if (langCode.includes('ta')) {
-            return 'https://fonts.gstatic.com/s/notosanstamil/v23/K2FhfZxQu2wbdiwzMxnD91o.woff';
-        }
-
-        // Telugu
-        if (langCode.includes('te')) {
-            return 'https://fonts.gstatic.com/s/notosanstelugu/v19/t5tmIRoZMJ0j-j5fw9U0.woff';
-        }
-
-        // Kannada
-        if (langCode.includes('kn')) {
-            return 'https://fonts.gstatic.com/s/notosanskannada/v21/nKKO-G0U9y4g1reQkM3w.woff';
-        }
-
-        // Malayalam
-        if (langCode.includes('ml')) {
-            return 'https://fonts.gstatic.com/s/notosansmalayalam/v20/XjFqCygJm9WEhU1t.woff';
-        }
-
-        // Gujarati
-        if (langCode.includes('gu')) {
-            return 'https://fonts.gstatic.com/s/notosansgujarati/v21/GFDPHDM8k6yJ73.woff';
-        }
-
-        // Gurmukhi (Punjabi)
-        if (langCode.includes('pa')) {
-            return 'https://fonts.gstatic.com/s/notosansgurmukhi/v20/wlp2gw3G5i.woff';
-        }
-
-        // Odia
-        if (langCode.includes('or')) {
-            return 'https://fonts.gstatic.com/s/notosansoriya/v26/no6XM3KS3y.woff';
-        }
-
-        // Default Latin (English, etc.)
-        return 'https://fonts.gstatic.com/s/inter/v13/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hjp-Ek-_EeA.woff';
+        const code = langCode.substring(0, 2);
+        const url = FONT_MAP[code] || FONT_MAP['default'];
+        console.log(`[Blackboard] Loading font for ${langCode}:`, url);
+        return url;
     };
 
     return (
@@ -380,6 +454,7 @@ const AvatarDemo = () => {
                                     <label className="block text-sm font-semibold text-slate-700 mb-2">Topic</label>
                                     <div className="relative">
                                         <input
+                                            id="topic-input"
                                             type="text"
                                             value={topic}
                                             onChange={(e) => setTopic(e.target.value)}
@@ -402,6 +477,7 @@ const AvatarDemo = () => {
                                 </div>
 
                                 <button
+                                    id="start-teaching-btn"
                                     onClick={handleTeachTopic}
                                     disabled={loading || isSpeaking || !topic.trim()}
                                     className="w-full bg-slate-900 text-white py-4 rounded-xl font-bold hover:bg-slate-800 transition-all shadow-lg hover:translate-y-px disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center space-x-2"
@@ -431,22 +507,63 @@ const AvatarDemo = () => {
                     {/* 3D Canvas Area */}
                     <div className="bg-slate-50 rounded-2xl border border-slate-100 overflow-hidden h-[800px] relative">
                         <Canvas
-                            camera={{ position: [1, 1.2, 11], fov: 50 }}
+                            camera={{ position: [0, 0, 7.5], fov: 45 }}
                             shadows
                             dpr={[1, 1.5]}
                             gl={{ antialias: true, alpha: true }}
                         >
                             <ambientLight intensity={1.2} />
                             <directionalLight position={[5, 5, 5]} intensity={0.8} />
-                            <Blackboard
-                                title={boardData.title}
-                                content={boardData.content}
-                                position={[-1.5, 1, -3]}
-                                size={[6, 4]}
-                                fontUrl={getFontUrl(selectedLanguage)}
-                            />
-                            <RealisticAvatar isSpeaking={isSpeaking} gender={avatarGender} mood="happy" />
-                            <OrbitControls target={[0, 1, 0]} />
+
+                            <React.Suspense fallback={
+                                <group position={[0, 0.5, -1]}>
+                                    <mesh receiveShadow>
+                                        <planeGeometry args={[7, 4.5]} />
+                                        <meshStandardMaterial color="#1a3d1a" roughness={0.8} />
+                                    </mesh>
+                                    <mesh position={[0, 2.33, 0.02]}>
+                                        <boxGeometry args={[7.2, 0.15, 0.1]} />
+                                        <meshStandardMaterial color="#6B4423" />
+                                    </mesh>
+                                    <mesh position={[0, -2.33, 0.02]}>
+                                        <boxGeometry args={[7.2, 0.15, 0.1]} />
+                                        <meshStandardMaterial color="#6B4423" />
+                                    </mesh>
+                                    <mesh position={[-3.58, 0, 0.02]}>
+                                        <boxGeometry args={[0.15, 4.8, 0.1]} />
+                                        <meshStandardMaterial color="#6B4423" />
+                                    </mesh>
+                                    <mesh position={[3.58, 0, 0.02]}>
+                                        <boxGeometry args={[0.15, 4.8, 0.1]} />
+                                        <meshStandardMaterial color="#6B4423" />
+                                    </mesh>
+                                    <mesh position={[0, 0, 0.02]}>
+                                        {/* Loading Spinner Text Placeholder */}
+                                    </mesh>
+                                </group>
+                            }>
+                                <Blackboard
+                                    title={boardData.title}
+                                    content={boardData.content}
+                                    position={[0, 0.5, -1]}
+                                    size={[7, 4.5]}
+                                    fontUrl={getFontUrl(selectedLanguage)}
+                                />
+                            </React.Suspense>
+
+                            {/* Teacher standing to the right of the board */}
+                            <React.Suspense fallback={null}>
+                                <RealisticAvatar
+                                    isSpeaking={isSpeaking}
+                                    gender={avatarGender}
+                                    mood="happy"
+                                    position={[2.8, -2.5, 1]}
+                                    rotation={[0, -0.5, 0]}
+                                    modelScale={2.1}
+                                />
+                            </React.Suspense>
+
+                            <OrbitControls target={[0, 0.5, 0]} maxPolarAngle={Math.PI / 1.8} />
                         </Canvas>
                     </div>
                 </div>

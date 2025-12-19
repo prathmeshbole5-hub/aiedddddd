@@ -1,4 +1,6 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useRef, useEffect, useCallback } from 'react';
+import { useLessonStore } from '../state/lessonStore';
+import { useSpeechToText } from '../hooks/useSpeechToText';
 import axios from 'axios';
 import { Canvas } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
@@ -6,82 +8,79 @@ import RealisticAvatar from './Avatar3D.js';
 import VoiceInputButton from './ui/VoiceInputButton';
 
 const FeynmanBoard = () => {
-    const [isListening, setIsListening] = useState(false);
-    const [transcript, setTranscript] = useState('');
-    const [interimTranscript, setInterimTranscript] = useState('');
-    const [topic, setTopic] = useState('');
-    const [feedback, setFeedback] = useState(null);
-    const [loading, setLoading] = useState(false);
+    // Persistent State
+    const topic = useLessonStore(state => state.feynmanTopic)
+    const transcript = useLessonStore(state => state.feynmanTranscript)
+    const feedback = useLessonStore(state => state.feynmanFeedback)
+    const setFeynmanState = useLessonStore(state => state.setFeynmanState)
+    const resetFeynman = useLessonStore(state => state.resetFeynman)
+
+    // Derived Action Wrappers to match existing interface
+    const setTopic = (t) => setFeynmanState({ feynmanTopic: t })
+    const setTranscript = (t) => setFeynmanState({ feynmanTranscript: t })
+    const setFeedback = (f) => setFeynmanState({ feynmanFeedback: f })
+
+    const [isAnalyzing, setIsAnalyzing] = useState(false);
+    const [mode, setMode] = useState('speak');
     const [svgContent, setSvgContent] = useState(null);
+    const [loading, setLoading] = useState(false);
+    const [recognitionError, setRecognitionError] = useState<string | null>(null);
 
-    const recognitionRef = useRef(null);
-    const transcriptRef = useRef(''); // Ref to track latest transcript without closure issues
+    // Use the unified hook for the main explanation logic
+    const {
+        isListening: isRecording,
+        error: hookError,
+        transcript: liveTranscript,
+        interimTranscript,
+        startListening,
+        stopListening,
+        resetTranscript
+    } = useSpeechToText({
+        continuous: true,
+        interimResults: true,
+        lang: 'en-US'
+    });
 
+    // Update the store when live transcript changes
     useEffect(() => {
-        if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
-            const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-            recognitionRef.current = new SpeechRecognition();
-            recognitionRef.current.continuous = true;
-            recognitionRef.current.interimResults = true;
-
-            recognitionRef.current.onresult = (event) => {
-                let finalChunk = '';
-                let interimChunk = '';
-
-                for (let i = event.resultIndex; i < event.results.length; ++i) {
-                    if (event.results[i].isFinal) {
-                        finalChunk += event.results[i][0].transcript;
-                    } else {
-                        interimChunk += event.results[i][0].transcript;
-                    }
-                }
-
-                if (finalChunk) {
-                    // Update Ref and State
-                    const newTotal = transcriptRef.current + ' ' + finalChunk;
-                    transcriptRef.current = newTotal;
-                    setTranscript(newTotal);
-                    setInterimTranscript('');
-                } else {
-                    setInterimTranscript(interimChunk);
-                }
-            };
-
-            recognitionRef.current.onerror = (event) => {
-                console.error("Speech recognition error", event.error);
-            };
-
-        } else {
-            console.warn('Speech recognition not supported');
+        if (liveTranscript) {
+            setTranscript(liveTranscript);
         }
-    }, []);
+    }, [liveTranscript, setTranscript]);
+
+    // Sync hook error to local error state
+    useEffect(() => {
+        if (hookError) {
+            setRecognitionError(hookError);
+        }
+    }, [hookError]);
 
     const toggleListening = () => {
-        if (!recognitionRef.current) return;
-
-        if (isListening) {
-            recognitionRef.current.stop();
-            // Wait a brief moment for any final "onresult" to flush, then evaluate.
-            // Using a timeout + Ref avoids the stale state closure problem.
+        if (isRecording) {
+            stopListening();
+            // Wait a brief moment for final processing then evaluate
             setTimeout(() => {
-                const finalTexToEvaluate = transcriptRef.current + ' ' + interimTranscript;
-                console.log("Evaluating text:", finalTexToEvaluate); // Debug log
-                if (finalTexToEvaluate.trim().length > 0) {
+                const finalTexToEvaluate = useLessonStore.getState().feynmanTranscript; // Get latest from store
+                console.log("Evaluating text:", finalTexToEvaluate);
+                if (finalTexToEvaluate && finalTexToEvaluate.trim().length > 0) {
                     handleEvaluate(finalTexToEvaluate);
                 }
             }, 800);
         } else {
-            // New Session: Clear everything
-            setTranscript('');
-            setInterimTranscript('');
-            transcriptRef.current = '';
-            recognitionRef.current.start();
+            setRecognitionError(null);
+            resetTranscript();
+            setTranscript(''); // Clear store too
+            startListening();
         }
-        setIsListening(!isListening);
     };
+
+    const handleVoiceInput = useCallback((text: string) => {
+        setTopic((prev: any) => prev ? `${prev} ${text}` : text);
+    }, [setTopic]);
 
     const handleEvaluate = async (text) => {
         console.log("handleEvaluate called with:", text);
+        setIsAnalyzing(true);
         setLoading(true);
         try {
             const response = await axios.post('/api/feynman-evaluate', {
@@ -111,6 +110,7 @@ const FeynmanBoard = () => {
                 question: "Could you elaborate on that point?"
             });
         } finally {
+            setIsAnalyzing(false);
             setLoading(false);
         }
     };
@@ -123,8 +123,20 @@ const FeynmanBoard = () => {
                         The Feynman Mirror
                     </h2>
                     <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-                        You teach, I learn. Explain a concept and watch me understand!
+                        "If you can't explain it simply, you don't understand it well enough."
                     </p>
+                    {/* Reset Button */}
+                    <button
+                        onClick={() => {
+                            if (window.confirm("Are you sure you want to reset your Feynman session?")) {
+                                resetFeynman();
+                                setMode('speak');
+                            }
+                        }}
+                        className="mt-4 text-xs font-bold text-red-500 hover:text-red-700 bg-red-50 px-3 py-1 rounded-full border border-red-100 transition-all"
+                    >
+                        <i className="fas fa-trash-alt mr-1"></i> Reset Session
+                    </button>
                 </div>
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
@@ -142,31 +154,40 @@ const FeynmanBoard = () => {
                                 />
                                 <div className="absolute right-2 top-1/2 -translate-y-1/2">
                                     <VoiceInputButton
-                                        onTranscript={(text) => setTopic((prev) => prev ? `${prev} ${text}` : text)}
+                                        onTranscript={handleVoiceInput}
                                         language="en-US"
                                     />
                                 </div>
                             </div>
                         </div>
 
-                        <div className="flex justify-center mb-10">
+                        <div className="flex flex-col items-center justify-center mb-10">
                             <button
                                 onClick={toggleListening}
-                                className={`w-24 h-24 rounded-full flex items-center justify-center transition-all duration-300 shadow-lg hover:shadow-xl ${isListening
+                                className={`w-24 h-24 rounded-full flex items-center justify-center transition-all duration-300 shadow-lg hover:shadow-xl ${isRecording
                                     ? 'bg-red-500 text-white animate-pulse'
                                     : 'bg-slate-900 text-white hover:bg-slate-800 hover:scale-105'
                                     }`}
                             >
-                                <i className={`fas ${isListening ? 'fa-stop' : 'fa-microphone'} text-3xl`}></i>
+                                <i className={`fas ${isRecording ? 'fa-stop' : 'fa-microphone'} text-3xl`}></i>
                             </button>
+                            <p className={`mt-4 text-sm font-medium ${isRecording ? 'text-red-500 animate-pulse' : 'text-slate-500'}`}>
+                                {isRecording ? 'Listening... (Speak clearly)' : 'Tap to Start Explanation'}
+                            </p>
+                            {recognitionError && (
+                                <p className="mt-2 text-xs text-red-500 bg-red-50 px-3 py-1 rounded-full border border-red-100">
+                                    <i className="fas fa-exclamation-triangle mr-1"></i>
+                                    {recognitionError}
+                                </p>
+                            )}
                         </div>
 
                         <div className="bg-slate-50 rounded-2xl p-6 h-64 overflow-y-auto mb-6 border border-slate-100">
                             <p className="text-xs font-bold text-slate-400 uppercase tracking-widest mb-3">Your Explanation</p>
                             <p className="text-lg leading-relaxed text-slate-700">
-                                {transcript || interimTranscript ? (
+                                {liveTranscript || interimTranscript || transcript ? (
                                     <>
-                                        <span>{transcript}</span>
+                                        <span>{liveTranscript || transcript}</span>
                                         <span className="text-slate-400 italic ml-1">{interimTranscript}</span>
                                     </>
                                 ) : (

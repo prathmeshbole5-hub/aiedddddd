@@ -38,11 +38,10 @@ const VoiceInputButton: React.FC<VoiceInputButtonProps> = ({
             <button
                 type="button"
                 onClick={handleClick}
-                className={`w-9 h-9 rounded-full flex items-center justify-center transition-all shadow-sm ${
-                    isListening
+                className={`w-9 h-9 rounded-full flex items-center justify-center transition-all shadow-sm ${isListening
                         ? 'bg-red-500 text-white animate-pulse'
                         : 'bg-white border border-slate-200 text-slate-500 hover:text-slate-900 hover:border-slate-900'
-                }`}
+                    }`}
                 title={isListening ? 'Stop listening' : 'Start voice input'}
             >
                 <i className={`fas fa-microphone text-sm`}></i>

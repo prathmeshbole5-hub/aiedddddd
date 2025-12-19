@@ -67,10 +67,17 @@ const Navigation = () => {
                             Language Coach
                         </Link>
                         <Link
-                            to="/engagement"
+                            to="/analytics"
                             className="text-gray-600 dark:text-gray-300 hover:text-blue-600 font-medium transition-colors"
                         >
                             Analytics
+                        </Link>
+                        <Link
+                            to="/debate"
+                            className="text-red-500 hover:text-red-700 font-bold transition-all animate-pulse"
+                        >
+                            <i className="fas fa-fire-alt mr-1"></i>
+                            Debate
                         </Link>
 
                         <Button asChild className="rounded-full px-6 bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-700 hover:to-indigo-700 border-0 shadow-lg shadow-indigo-500/20">

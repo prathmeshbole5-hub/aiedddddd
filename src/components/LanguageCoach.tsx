@@ -1,11 +1,21 @@
 import { INDIAN_LANGUAGES } from '../data/languages.js'
 import React, { useState, useEffect } from 'react'
 
+import { useCoachStore } from '../state/coachStore'
+
 const LanguageCoach = () => {
-    const [targetLanguage, setTargetLanguage] = useState('hi')
-    const [inputText, setInputText] = useState('')
+    // Persistent State
+    const targetLanguage = useCoachStore((state: any) => state.targetLanguage)
+    const inputText = useCoachStore((state: any) => state.inputText)
+    const feedback = useCoachStore((state: any) => state.feedback)
+
+    // Actions
+    const setTargetLanguage = useCoachStore((state: any) => state.setTargetLanguage)
+    const setInputText = useCoachStore((state: any) => state.setInputText)
+    const setFeedback = useCoachStore((state: any) => state.setFeedback)
+    const resetCoach = useCoachStore((state: any) => state.resetCoach)
+
     const [listening, setListening] = useState(false)
-    const [feedback, setFeedback] = useState(null)
     const [loading, setLoading] = useState(false)
 
 
@@ -86,6 +96,17 @@ const LanguageCoach = () => {
                     <p className="text-xl text-slate-600 max-w-2xl mx-auto">
                         Master any of India's 22 official languages with real-time feedback.
                     </p>
+                    {/* Reset Button */}
+                    <button
+                        onClick={() => {
+                            if (window.confirm("Are you sure you want to reset current progress?")) {
+                                resetCoach();
+                            }
+                        }}
+                        className="mt-4 text-xs font-bold text-red-500 hover:text-red-700 bg-red-50 px-3 py-1 rounded-full border border-red-100 transition-all"
+                    >
+                        <i className="fas fa-trash-alt mr-1"></i> Reset Progress
+                    </button>
                 </div>
 
                 <div className="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden max-w-5xl mx-auto">
@@ -157,8 +178,8 @@ const LanguageCoach = () => {
                                     <button
                                         onClick={startListening}
                                         className={`absolute bottom-4 right-4 w-10 h-10 rounded-full flex items-center justify-center transition-all ${listening
-                                                ? 'bg-red-500 text-white animate-pulse'
-                                                : 'bg-white border border-slate-200 text-slate-500 hover:text-slate-900 hover:border-slate-900 shadow-sm'
+                                            ? 'bg-red-500 text-white animate-pulse'
+                                            : 'bg-white border border-slate-200 text-slate-500 hover:text-slate-900 hover:border-slate-900 shadow-sm'
                                             }`}
                                     >
                                         <i className="fas fa-microphone"></i>

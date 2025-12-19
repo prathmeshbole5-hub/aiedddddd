@@ -5,24 +5,32 @@ import { getTopicsForGradeAndSubject } from "../data/ncertIndex";
 import VoiceInputButton from "./ui/VoiceInputButton";
 
 const LessonPlanner = () => {
-  const [subject, setSubject] = useState("mathematics");
-  const [topic, setTopic] = useState("");
-  const [gradeLevel, setGradeLevel] = useState("5");
-  const [lessonLanguage, setLessonLanguage] = useState("English");
-  const [loading, setLoading] = useState(false);
-  const [lesson, setLesson] = useState(null);
-  const [error, setError] = useState(null);
+  // Persistent State
+  const subject = useLessonStore((state: any) => state.subject);
+  const topic = useLessonStore((state: any) => state.topic);
+  const gradeLevel = useLessonStore((state: any) => state.gradeLevel);
+  const lessonLanguage = useLessonStore((state: any) => state.lessonLanguage);
+  const currentLesson = useLessonStore((state: any) => state.currentLesson);
 
+  // Actions
+  const setInputs = useLessonStore((state: any) => state.setInputs);
+  const resetInputs = useLessonStore((state: any) => state.resetInputs);
   const setStoreLesson = useLessonStore((state: any) => state.setLesson);
   const startTeaching = useLessonStore((state: any) => state.startTeaching);
+
+  const [loading, setLoading] = useState(false);
+  // const [lesson, setLesson] = useState(null); // Removed local state
+  const [error, setError] = useState(null);
 
   // Get available topics based on grade and subject
   const availableTopics = getTopicsForGradeAndSubject(gradeLevel, subject);
 
   // Clear topic when grade or subject changes
-  useEffect(() => {
+  // Clear topic when grade or subject changes -- logic moved to manual user control or handled by store reset/updates
+  // Removing auto-clear to support persistence as requested
+  /* useEffect(() => {
     setTopic("");
-  }, [gradeLevel, subject]);
+  }, [gradeLevel, subject]); */
 
   const subjects = [
     { value: "mathematics", label: "Mathematics" },
@@ -33,7 +41,7 @@ const LessonPlanner = () => {
     { value: "geography", label: "Geography" },
   ];
 
-  const grades = ["1", "2", "3", "4", "5", "6", "7", "8"];
+  const grades = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"];
 
   const culturalContexts = {
     mathematics: {
@@ -190,7 +198,7 @@ const LessonPlanner = () => {
 
     setLoading(true);
     setError(null);
-    setLesson(null);
+    // setLesson(null); // Removed local state
 
     try {
       const response = await fetch('/api/generate-lesson', {
@@ -213,11 +221,15 @@ const LessonPlanner = () => {
       }
 
       const data = await response.json();
-      setLesson(data.lesson);
-      setStoreLesson(data.lesson); // Update global store
-    } catch (err) {
-      console.error(err);
-      setError("Failed to generate lesson. Please try again.");
+
+      if (!response.ok) {
+        throw new Error(data.error || "Failed to generate lesson");
+      }
+
+      setStoreLesson(data.lesson);
+    } catch (err: any) {
+      console.error("Error generating lesson:", err);
+      setError(err.message || "Something went wrong");
     } finally {
       setLoading(false);
     }
@@ -251,13 +263,28 @@ const LessonPlanner = () => {
               Plan Your Lesson
             </h3>
 
+            {/* Clear Form Button */}
+            <div className="flex justify-end mb-4">
+              <button
+                onClick={() => {
+                  if (window.confirm("Are you sure you want to clear all fields?")) {
+                    resetInputs();
+                    // setLesson(null);
+                  }
+                }}
+                className="text-sm text-red-500 hover:text-red-700 font-medium flex items-center"
+              >
+                <i className="fas fa-trash-alt mr-2"></i> Clear Form
+              </button>
+            </div>
+
             <div className="space-y-6">
               <div>
                 <label className="block text-sm font-semibold text-slate-700 mb-2">Subject</label>
                 <div className="relative">
                   <select
                     value={subject}
-                    onChange={(e) => setSubject(e.target.value)}
+                    onChange={(e) => setInputs({ subject: e.target.value })}
                     className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-slate-900 transition-all font-medium"
                   >
                     {subjects.map((sub) => (
@@ -277,7 +304,7 @@ const LessonPlanner = () => {
                 <div className="relative">
                   <select
                     value={lessonLanguage}
-                    onChange={(e) => setLessonLanguage(e.target.value)}
+                    onChange={(e) => setInputs({ lessonLanguage: e.target.value })}
                     className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-slate-900 transition-all font-medium"
                   >
                     {INDIAN_LANGUAGES.map((lang) => (
@@ -297,7 +324,7 @@ const LessonPlanner = () => {
                 <div className="relative">
                   <select
                     value={gradeLevel}
-                    onChange={(e) => setGradeLevel(e.target.value)}
+                    onChange={(e) => setInputs({ gradeLevel: e.target.value })}
                     className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-slate-900 transition-all font-medium"
                   >
                     {grades.map((grade) => (
@@ -319,14 +346,14 @@ const LessonPlanner = () => {
                     list="lesson-topics"
                     type="text"
                     value={topic}
-                    onChange={(e) => setTopic(e.target.value)}
+                    onChange={(e) => setInputs({ topic: e.target.value })}
                     placeholder={!gradeLevel || !subject ? "Select grade and subject first" : "Search or type any topic..."}
                     disabled={!gradeLevel || !subject}
                     className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 pr-12 text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900 transition-all font-medium disabled:opacity-50 disabled:cursor-not-allowed"
                   />
                   <div className="absolute right-2 top-1/2 -translate-y-1/2">
                     <VoiceInputButton
-                      onTranscript={(text) => setTopic((prev) => prev ? `${prev} ${text}` : text)}
+                      onTranscript={(text) => setInputs({ topic: topic ? `${topic} ${text}` : text })}
                       language="en-US"
                     />
                   </div>
@@ -361,103 +388,125 @@ const LessonPlanner = () => {
 
           {/* Output Section */}
           <div className="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden min-h-[500px] flex flex-col">
-            {lesson ? (
+            {currentLesson ? (
               <>
-                <div className="p-8 space-y-8 overflow-y-auto max-h-[800px] flex-grow">
-                  <div className="border-b border-slate-200 pb-6">
-                    <h3 className="text-2xl font-bold text-slate-900 mb-3">{lesson.title}</h3>
-                    <div className="flex flex-wrap gap-4 text-sm text-slate-500 font-medium">
-                      <span className="bg-white px-3 py-1 rounded-full border border-slate-200">
-                        <i className="fas fa-clock mr-2"></i>
-                        {lesson.estimatedTime || "45 mins"}
-                      </span>
-                      <span className="bg-white px-3 py-1 rounded-full border border-slate-200">
-                        <i className="fas fa-users mr-2"></i>Grade{" "}
-                        {lesson.gradeLevel}
-                      </span>
-                      <span className="bg-white px-3 py-1 rounded-full border border-slate-200">
-                        <i className="fas fa-book mr-2"></i>
-                        {subject.charAt(0).toUpperCase() + subject.slice(1)}
-                      </span>
+                {currentLesson && (
+                  <div className="bg-white rounded-2xl p-8 border border-slate-100 shadow-sm animate-fade-in relative transition-all duration-300">
+
+                    {/* Header Action Bar */}
+                    <div className="flex justify-between items-start mb-8 pb-6 border-b border-slate-100">
+                      <div>
+                        <h3 className="text-2xl font-bold text-slate-900 mb-2">{currentLesson.title}</h3>
+                        <div className="flex flex-wrap gap-2">
+                          <span className="px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-bold uppercase tracking-wider">
+                            {currentLesson.subject}
+                          </span>
+                          <span className="px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-bold uppercase tracking-wider">
+                            Grade {currentLesson.gradeLevel}
+                          </span>
+                          <span className="px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-bold uppercase tracking-wider">
+                            {currentLesson.estimatedTime}
+                          </span>
+                        </div>
+                      </div>
+
+                      <div className="flex gap-2">
+                        <button
+                          onClick={() => {
+                            const blob = new Blob([JSON.stringify(currentLesson, null, 2)], { type: 'application/json' });
+                            const url = URL.createObjectURL(blob);
+                            const a = document.createElement('a');
+                            a.href = url;
+                            a.download = `lesson-${currentLesson.title.replace(/\s+/g, '-').toLowerCase()}.json`;
+                            a.click();
+                          }}
+                          className="p-2 text-slate-400 hover:text-slate-900 transition-colors"
+                          title="Export JSON"
+                        >
+                          <i className="fas fa-download"></i>
+                        </button>
+                      </div>
                     </div>
-                  </div>
 
-                  {/* Start Teaching Button */}
-                  <button
-                    onClick={handleStartTeaching}
-                    className="w-full bg-white border-2 border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white py-4 rounded-xl font-bold transition-all flex items-center justify-center text-lg group"
-                  >
-                    <i className="fas fa-chalkboard-teacher mr-3 group-hover:scale-110 transition-transform"></i>
-                    Start Teaching This Lesson
-                  </button>
-
-                  <div className="space-y-6">
-                    <div className="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
-                      <h4 className="text-lg font-bold text-slate-900 mb-4 flex items-center">
-                        <i className="fas fa-target mr-3 text-slate-500"></i>Learning Objectives
-                      </h4>
-                      <ul className="space-y-2">
-                        {lesson.objectives &&
-                          lesson.objectives.map((obj, idx) => (
-                            <li key={idx} className="text-slate-600 flex items-start">
-                              <span className="mr-2">•</span> {obj}
+                    <div className="prose prose-slate max-w-none">
+                      <div className="mb-8">
+                        <h4 className="text-lg font-bold text-slate-800 mb-3 flex items-center">
+                          <i className="fas fa-bullseye text-red-500 mr-2"></i> Learning Objectives
+                        </h4>
+                        <ul className="grid md:grid-cols-2 gap-2">
+                          {currentLesson.objectives?.map((obj: string, i: number) => (
+                            <li key={i} className="flex items-start bg-slate-50 p-3 rounded-lg text-sm">
+                              <span className="w-5 h-5 rounded-full bg-white border border-slate-200 flex items-center justify-center mr-2 text-xs font-bold shrink-0">{i + 1}</span>
+                              {obj}
                             </li>
                           ))}
-                      </ul>
-                    </div>
+                        </ul>
+                      </div>
 
-                    <div className="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
-                      <h4 className="text-lg font-bold text-slate-900 mb-4 flex items-center">
-                        <i className="fas fa-play mr-3 text-slate-500"></i>Introduction
-                      </h4>
-                      <p className="text-slate-600 leading-relaxed">
-                        {lesson.introduction}
-                      </p>
-                    </div>
+                      <div className="mb-8 p-6 bg-slate-50 rounded-xl border border-slate-100">
+                        <h4 className="text-lg font-bold text-slate-800 mb-3 flex items-center">
+                          <i className="fas fa-lightbulb text-yellow-500 mr-2"></i> Introduction
+                        </h4>
+                        <p className="text-slate-700 leading-relaxed italic border-l-4 border-yellow-300 pl-4 py-1">
+                          "{currentLesson.introduction}"
+                        </p>
+                      </div>
 
-                    <div className="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
-                      <h4 className="text-lg font-bold text-slate-900 mb-4 flex items-center">
-                        <i className="fas fa-book-open mr-3 text-slate-500"></i>Lesson Content
-                      </h4>
-                      {lesson.content &&
-                        lesson.content.map((section, idx) => (
-                          <div key={idx} className="mb-6 last:mb-0">
-                            <h5 className="text-md font-bold text-slate-800 mb-2">
+                      <div className="space-y-6">
+                        {currentLesson.content?.map((section: any, i: number) => (
+                          <div key={i} className="group hover:bg-slate-50 p-4 rounded-xl transition-colors border border-transparent hover:border-slate-100">
+                            <h4 className="text-lg font-bold text-slate-900 mb-2 flex items-center">
+                              <span className="w-8 h-8 rounded-lg bg-slate-900 text-white flex items-center justify-center mr-3 text-sm">{i + 1}</span>
                               {section.title}
-                            </h5>
-                            <div className="text-slate-600 leading-relaxed whitespace-pre-line">
-                              {section.content}
+                            </h4>
+                            <div className="pl-11">
+                              <p className="text-slate-600 mb-4 leading-relaxed">{section.content}</p>
+                              {section.activity && (
+                                <div className="bg-blue-50 p-4 rounded-lg text-sm border border-blue-100">
+                                  <strong className="text-blue-800 block mb-1 uppercase text-xs tracking-wider">Class Activity</strong>
+                                  <p className="text-blue-700">{section.activity}</p>
+                                </div>
+                              )}
                             </div>
                           </div>
                         ))}
-                    </div>
+                      </div>
 
-                    <div className="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
-                      <h4 className="text-lg font-bold text-slate-900 mb-4 flex items-center">
-                        <i className="fas fa-hands-helping mr-3 text-slate-500"></i>Activities
-                      </h4>
-                      <div className="space-y-4">
-                        {lesson.activities &&
-                          lesson.activities.map((activity, idx) => (
-                            <div key={idx} className="bg-slate-50 p-4 rounded-lg border border-slate-100">
-                              <div className="flex justify-between items-start mb-2">
-                                <h5 className="font-bold text-slate-800">
-                                  {activity.title}
-                                </h5>
-                                <span className="text-xs font-bold text-slate-500 bg-white px-2 py-1 rounded border border-slate-100">
-                                  {activity.duration}
-                                </span>
-                              </div>
-                              <p className="text-sm text-slate-600">
-                                {activity.description}
-                              </p>
+
+                      <div className="mt-8 pt-8 border-t border-slate-100">
+                        <h4 className="text-lg font-bold text-slate-800 mb-4 flex items-center">
+                          <i className="fas fa-tasks text-green-500 mr-2"></i> Assessment
+                        </h4>
+                        <div className="grid md:grid-cols-2 gap-4">
+                          {(Array.isArray(currentLesson.assessment)
+                            ? currentLesson.assessment
+                            : (currentLesson.assessment?.summative || [])
+                          ).map((q: string, i: number) => (
+                            <div key={i} className="flex gap-3 p-4 border border-slate-200 rounded-xl bg-white">
+                              <span className="text-slate-300 font-bold text-xl">Q{i + 1}</span>
+                              <p className="text-sm font-medium text-slate-700 pt-1">{q}</p>
                             </div>
                           ))}
+                        </div>
                       </div>
                     </div>
+
+                    {/* Start Teaching Action */}
+                    <div className="mt-12 sticky bottom-4 z-20 flex justify-center">
+                      <button
+                        onClick={handleStartTeaching}
+                        className="bg-slate-900 text-white px-8 py-4 rounded-full font-bold shadow-2xl hover:bg-slate-800 hover:scale-105 transition-all flex items-center group ring-4 ring-white"
+                      >
+                        <span className="bg-white text-slate-900 w-8 h-8 rounded-full flex items-center justify-center mr-3 group-hover:rotate-12 transition-transform">
+                          <i className="fas fa-chalkboard-teacher"></i>
+                        </span>
+                        Start Teaching This Lesson
+                        <i className="fas fa-arrow-right ml-3 group-hover:translate-x-1 transition-transform"></i>
+                      </button>
+                    </div>
+
                   </div>
-                </div>
-              </>
+                )}          </>
             ) : (
               <div className="h-full flex flex-col items-center justify-center p-8 text-center text-slate-400 space-y-4">
                 <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-sm">

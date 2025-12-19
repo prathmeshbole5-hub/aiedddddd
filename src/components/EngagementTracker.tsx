@@ -1,133 +1,167 @@
-import React, { useState, useEffect } from 'react'
+import React, { useEffect, useRef, useState } from 'react';
+import { Progress } from "@/components/ui/progress";
+import { Brain, Focus, Activity, Eye, Zap } from 'lucide-react';
+import { FaceMesh } from "@mediapipe/face_mesh";
+import { Camera } from "@mediapipe/camera_utils";
 
-const EngagementTracker = () => {
-    const [attention, setAttention] = useState(85)
-    const [interaction, setInteraction] = useState(72)
-    const [progress, setProgress] = useState(68)
+const EngagementTracker: React.FC = () => {
+    // Metrics
+    const [attention, setAttention] = useState(0);
+    const [interaction, setInteraction] = useState(0);
+    const [progress, setProgress] = useState(0);
+    const [aiResponse, setAiResponse] = useState("Initializing AI Witness provided by MediaPipe...");
+    const [isModelLoaded, setIsModelLoaded] = useState(false);
+
+    // Refs
+    const videoRef = useRef<HTMLVideoElement>(null);
+    const canvasRef = useRef<HTMLCanvasElement>(null);
+    const cameraRef = useRef<Camera | null>(null);
+
+    // Heuristics state
+    const attentionScoreRef = useRef(50); // Rolling average
 
     useEffect(() => {
+        const faceMesh = new FaceMesh({
+            locateFile: (file) => {
+                return `https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/${file}`;
+            }
+        });
+
+        faceMesh.setOptions({
+            maxNumFaces: 1,
+            refineLandmarks: true,
+            minDetectionConfidence: 0.5,
+            minTrackingConfidence: 0.5
+        });
+
+        faceMesh.onResults(onResults);
+
+        if (videoRef.current) {
+            cameraRef.current = new Camera(videoRef.current, {
+                onFrame: async () => {
+                    if (videoRef.current) {
+                        try {
+                            await faceMesh.send({ image: videoRef.current });
+                        } catch (e) {
+                            console.error("MediaPipe Error:", e);
+                        }
+                    }
+                },
+                width: 640,
+                height: 480
+            });
+            cameraRef.current.start();
+        }
+
+        return () => {
+            // Cleanup if needed
+        };
+    }, []);
+
+    const onResults = (results: any) => {
+        setIsModelLoaded(true);
+        if (results.multiFaceLandmarks && results.multiFaceLandmarks.length > 0) {
+            const landmarks = results.multiFaceLandmarks[0];
+
+            // 1. Calculate Attention (Based on Header Pose / Gaze Proxy)
+            // Use nose tip (1) relative to ear midpoints (234, 454)
+            // Simple approach: Nose X should be close to 0.5 (center)
+            const nose = landmarks[1];
+            const leftEar = landmarks[234];
+            const rightEar = landmarks[454];
+
+            // Calculate simple yaw (turning left/right)
+            // Midpoint of ears X
+            const earsMidX = (leftEar.x + rightEar.x) / 2;
+            const yaw = nose.x - earsMidX; // roughly 0 if looking straight
+
+            // If yaw is big -> Looking away
+            const isLookingAtCamera = Math.abs(yaw) < 0.15; // Threshold for "centered"
+
+            // Adjust rolling average
+            if (isLookingAtCamera) {
+                attentionScoreRef.current = Math.min(100, attentionScoreRef.current + 2);
+                setAiResponse("Student is FOCUSED (Eyes on Screen)");
+            } else {
+                attentionScoreRef.current = Math.max(0, attentionScoreRef.current - 5); // Draw down faster
+                setAiResponse("Student Looking Away (Attention Dropping)");
+            }
+
+            // 2. Interaction (Fake fluctuation for aliveness + blinking)
+            // Blinking via eye landmarks (Left: 33, 133) (Right: 362, 263)
+            // Just simulate for now based on attention
+            setInteraction(Math.min(100, attentionScoreRef.current * 0.8 + Math.random() * 20));
+
+            setAttention(Math.floor(attentionScoreRef.current));
+
+        } else {
+            // No face found
+            attentionScoreRef.current = Math.max(0, attentionScoreRef.current - 5);
+            setAttention(Math.floor(attentionScoreRef.current));
+            setAiResponse("No Face Detected - Are you there?");
+        }
+    };
+
+    // Progress bar simulation
+    useEffect(() => {
         const interval = setInterval(() => {
-            setAttention(prev => Math.min(100, Math.max(0, prev + (Math.random() - 0.5) * 10)))
-            setInteraction(prev => Math.min(100, Math.max(0, prev + (Math.random() - 0.5) * 10)))
-            setProgress(prev => Math.min(100, Math.max(0, prev + (Math.random() - 0.5) * 5)))
-        }, 3000)
+            if (isModelLoaded) {
+                setProgress(prev => (prev >= 100 ? 0 : prev + 1));
+            }
+        }, 1000);
+        return () => clearInterval(interval);
+    }, [isModelLoaded]);
 
-        return () => clearInterval(interval)
-    }, [])
-
-    const getAIResponse = () => {
-        if (attention > 80) return "I notice the class is highly engaged! Let's maintain this momentum."
-        if (attention > 60) return "I notice the class is engaged! Let me adjust the pace and add some interactive elements."
-        return "Attention is dropping. I'm adding more visual elements and interactive questions."
-    }
 
     return (
-        <section id="engagement-tracker" className="py-24 bg-white">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="bg-slate-50 rounded-2xl shadow-sm border border-slate-200 p-8 md:p-12">
-                    <div className="text-center mb-12">
-                        <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-white border border-slate-200 mb-6 shadow-sm">
-                            <i className="fas fa-eye text-2xl text-slate-900"></i>
+        <div className="h-full bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden flex flex-col p-4">
+            <div className="relative w-40 h-52 mx-auto bg-slate-900 rounded-lg overflow-hidden border-2 border-slate-100 shadow-sm shrink-0">
+                <video
+                    ref={videoRef}
+                    className="absolute inset-0 w-full h-full object-cover"
+                    playsInline
+                />
+
+                {!isModelLoaded && (
+                    <div className="absolute inset-0 flex items-center justify-center bg-slate-900/80 z-10">
+                        <div className="flex flex-col items-center gap-2">
+                            <div className="w-6 h-6 border-2 border-white/20 border-t-white rounded-full animate-spin"></div>
                         </div>
-                        <h3 className="text-3xl font-bold text-slate-900 mb-4">Smart Engagement Tracker</h3>
-                        <p className="text-xl text-slate-600">Watch how our AI adapts to student attention in real-time.</p>
+                    </div>
+                )}
+            </div>
+
+            <div className="p-4 space-y-4">
+                <div className="space-y-3">
+                    <div className="space-y-1">
+                        <div className="flex justify-between text-xs font-semibold text-slate-500 uppercase tracking-wider">
+                            <span>Attention</span>
+                            <span>{attention}%</span>
+                        </div>
+                        <Progress value={attention} className="h-1.5 bg-slate-100" indicatorClassName={attention > 50 ? "bg-slate-900" : "bg-slate-500"} />
                     </div>
 
-                    <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
-                        {/* Visualization placeholder */}
-                        <div className="bg-slate-900 rounded-2xl p-8 min-h-[300px] flex items-center justify-center relative overflow-hidden group">
-                            <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:20px_20px] opacity-20"></div>
-                            <div className="text-center text-white relative z-10">
-                                <i className="fas fa-users text-6xl mb-6 text-slate-200 group-hover:scale-110 transition-transform duration-500"></i>
-                                <p className="text-xl font-bold mb-2">Virtual Classroom</p>
-                                <p className="text-sm text-slate-400">Live Engagement Analysis</p>
-                            </div>
+                    <div className="space-y-1">
+                        <div className="flex justify-between text-xs font-semibold text-slate-500 uppercase tracking-wider">
+                            <span>Engagement</span>
+                            <span>{interaction}%</span>
                         </div>
-
-                        {/* Engagement Metrics */}
-                        <div className="space-y-6">
-                            <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
-                                <h4 className="text-lg font-bold text-slate-900 mb-6 flex items-center">
-                                    <i className="fas fa-chart-line mr-3 text-slate-500"></i>
-                                    Live Metrics
-                                </h4>
-                                <div className="space-y-6">
-                                    <div>
-                                        <div className="flex justify-between mb-2">
-                                            <span className="text-sm font-bold text-slate-700">Attention Level</span>
-                                            <span className="text-sm font-bold text-slate-900">{Math.round(attention)}%</span>
-                                        </div>
-                                        <div className="w-full bg-slate-100 rounded-full h-2">
-                                            <div
-                                                className="bg-slate-900 h-2 rounded-full transition-all duration-500"
-                                                style={{ width: `${attention}%` }}
-                                            ></div>
-                                        </div>
-                                    </div>
-
-                                    <div>
-                                        <div className="flex justify-between mb-2">
-                                            <span className="text-sm font-bold text-slate-700">Interaction Rate</span>
-                                            <span className="text-sm font-bold text-slate-900">{Math.round(interaction)}%</span>
-                                        </div>
-                                        <div className="w-full bg-slate-100 rounded-full h-2">
-                                            <div
-                                                className="bg-slate-600 h-2 rounded-full transition-all duration-500"
-                                                style={{ width: `${interaction}%` }}
-                                            ></div>
-                                        </div>
-                                    </div>
-
-                                    <div>
-                                        <div className="flex justify-between mb-2">
-                                            <span className="text-sm font-bold text-slate-700">Learning Progress</span>
-                                            <span className="text-sm font-bold text-slate-900">{Math.round(progress)}%</span>
-                                        </div>
-                                        <div className="w-full bg-slate-100 rounded-full h-2">
-                                            <div
-                                                className="bg-slate-400 h-2 rounded-full transition-all duration-500"
-                                                style={{ width: `${progress}%` }}
-                                            ></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex items-start">
-                                <div className="flex-shrink-0 mr-4">
-                                    <div className="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center">
-                                        <i className="fas fa-robot text-slate-600"></i>
-                                    </div>
-                                </div>
-                                <div>
-                                    <h4 className="text-sm font-bold text-slate-900 mb-1">AI Response</h4>
-                                    <p className="text-sm text-slate-600 leading-relaxed">{getAIResponse()}</p>
-                                </div>
-                            </div>
-
-                            <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
-                                <h4 className="text-sm font-bold text-slate-900 mb-4">Adaptive Actions</h4>
-                                <ul className="space-y-3">
-                                    <li className="flex items-center text-sm text-slate-600">
-                                        <i className="fas fa-check-circle text-slate-900 mr-3"></i>
-                                        Increased visual elements
-                                    </li>
-                                    <li className="flex items-center text-sm text-slate-600">
-                                        <i className="fas fa-check-circle text-slate-900 mr-3"></i>
-                                        Added interactive questions
-                                    </li>
-                                    <li className="flex items-center text-sm text-slate-600">
-                                        <i className="fas fa-check-circle text-slate-900 mr-3"></i>
-                                        Adjusted speech pace
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
+                        <Progress value={interaction} className="h-1.5 bg-slate-100" indicatorClassName="bg-slate-700" />
                     </div>
                 </div>
-            </div>
-        </section>
-    )
-}
 
-export default EngagementTracker
+                <div className="p-3 bg-slate-50 rounded-lg border border-slate-100">
+                    <div className="flex items-center gap-2 mb-1">
+                        <div className={`w-2 h-2 rounded-full ${attention > 50 ? 'bg-slate-900' : 'bg-slate-400'}`}></div>
+                        <span className="text-xs font-bold text-slate-700 uppercase">Status</span>
+                    </div>
+                    <p className="text-xs text-slate-600 leading-relaxed">
+                        {aiResponse}
+                    </p>
+                </div>
+            </div>
+        </div>
+    );
+};
+
+export default EngagementTracker;

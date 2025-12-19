@@ -8,6 +8,8 @@ import LanguagePage from '@/pages/LanguagePage'
 import EngagementPage from '@/pages/EngagementPage'
 import FeynmanPage from '@/pages/FeynmanPage'
 import LessonPlannerPage from '@/pages/LessonPlannerPage'
+import DebateArena from '@/components/DebateArena'
+import AnalyticsDashboard from '@/components/AnalyticsDashboard'
 
 const App = () => {
     return (
@@ -20,7 +22,8 @@ const App = () => {
                 <Route path="/planner" element={<LessonPlannerPage />} />
                 <Route path="/quiz" element={<QuizPage />} />
                 <Route path="/language" element={<LanguagePage />} />
-                <Route path="/engagement" element={<EngagementPage />} />
+                <Route path="/analytics" element={<AnalyticsDashboard />} />
+                <Route path="/debate" element={<DebateArena />} />
             </Routes>
         </Router>
     )

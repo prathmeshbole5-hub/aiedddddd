@@ -1,6 +1,7 @@
-import { INDIAN_LANGUAGES, getGreeting } from '../data/languages'
 import React, { useState, useEffect, useRef } from 'react'
 import VoiceInputButton from './ui/VoiceInputButton'
+import { useTranslatorStore } from '../state/translatorStore'
+import { INDIAN_LANGUAGES, getGreeting } from '../data/languages'
 
 // Helper to load YouTube API
 const loadYouTubeAPI = () => {
@@ -18,23 +19,37 @@ const loadYouTubeAPI = () => {
 };
 
 const Translator = () => {
-    // Mode: 'text' or 'video'
-    const [mode, setMode] = useState('text')
+    // Persistent State
+    const mode = useTranslatorStore((state: any) => state.mode)
+    const inputText = useTranslatorStore((state: any) => state.inputText)
+    const targetLanguage = useTranslatorStore((state: any) => state.targetLanguage)
+    const translatedText = useTranslatorStore((state: any) => state.translatedText)
+    const videoUrl = useTranslatorStore((state: any) => state.videoUrl)
+    const videoId = useTranslatorStore((state: any) => state.videoId)
+    const transcript = useTranslatorStore((state: any) => state.transcript)
+    const isDubbing = useTranslatorStore((state: any) => state.isDubbing)
 
-    // Text Mode State
-    const [inputText, setInputText] = useState('')
-    const [targetLanguage, setTargetLanguage] = useState('hi')
-    const [translatedText, setTranslatedText] = useState('')
-    const [greeting, setGreeting] = useState(getGreeting('hi'))
+    // Actions
+    const setMode = useTranslatorStore((state: any) => state.setMode)
+    const setInputText = useTranslatorStore((state: any) => state.setInputText)
+    const setTargetLanguage = useTranslatorStore((state: any) => state.setTargetLanguage)
+    const setTranslatedText = useTranslatorStore((state: any) => state.setTranslatedText)
+    const setVideoUrl = useTranslatorStore((state: any) => state.setVideoUrl)
+    const setVideoId = useTranslatorStore((state: any) => state.setVideoId)
+    const setTranscript = useTranslatorStore((state: any) => state.setTranscript)
+    const setIsDubbing = useTranslatorStore((state: any) => state.setIsDubbing)
+    const resetTranslator = useTranslatorStore((state: any) => state.resetTranslator)
+
+    // Local transient state
     const [loading, setLoading] = useState(false)
-
-    // Video Mode State
-    const [videoUrl, setVideoUrl] = useState('')
-    const [videoId, setVideoId] = useState('')
-    const [transcript, setTranscript] = useState(null)
+    const [greeting, setGreeting] = useState(getGreeting('hi')) // Derived state, can remain local or effect
     const [currentLine, setCurrentLine] = useState('')
     const [player, setPlayer] = useState(null)
-    const [isDubbing, setIsDubbing] = useState(false)
+
+    // Update local derived state on mount/change
+    useEffect(() => {
+        setGreeting(getGreeting(targetLanguage))
+    }, [targetLanguage])
 
     const playerRef = useRef(null)
     const intervalRef = useRef(null)
@@ -275,6 +290,21 @@ const Translator = () => {
                     <p className="text-xl text-slate-600 max-w-2xl mx-auto">
                         Translate text or dub videos instantly with AI.
                     </p>
+
+                    {/* Reset Button */}
+                    <button
+                        onClick={() => {
+                            if (window.confirm("Are you sure you want to reset the translator?")) {
+                                resetTranslator();
+                                // Also clear any manual local state if needed, though most is in store
+                                setDebugLogs([]);
+                                setPlayer(null); // Force player cleanup
+                            }
+                        }}
+                        className="mt-4 text-xs font-bold text-red-500 hover:text-red-700 bg-red-50 px-3 py-1 rounded-full border border-red-100 transition-all"
+                    >
+                        <i className="fas fa-trash-alt mr-1"></i> Reset All
+                    </button>
                 </div>
 
                 {/* Mode Toggle */}
@@ -448,7 +478,7 @@ const Translator = () => {
                                                     setVideoUrl('');
                                                     setDebugLogs([]);
                                                 }}
-                                                className="text-sm text-slate-500 hover:text-slate-900 underline self-start"
+                                                className="w-full mt-3 px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-600 rounded-lg text-sm font-bold transition-all border border-slate-200"
                                             >
                                                 Change Video
                                             </button>
@@ -471,7 +501,7 @@ const Translator = () => {
                     </div>
                 </div>
             </div>
-        </section>
+        </section >
     )
 }
 

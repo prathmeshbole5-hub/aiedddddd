@@ -20,6 +20,62 @@ const path = require('path');
 dotenv.config();
 
 const app = express();
+
+// ==========================================
+// EMERGENCY FIX: High Priority In-Memory XP Handler
+// ==========================================
+app.post('/api/score/update/bad_version', (req, res) => {
+    console.log("DEBUG_API: High Priority Handler CALLED");
+    try {
+        const { xp, activityType } = req.body;
+        const userId = 'guest_student';
+
+        // Ensure global store exists
+        global.userScores = global.userScores || {};
+        if (!global.userScores[userId]) {
+            global.userScores[userId] = {
+                userId: 'guest_student',
+                name: "You (Student)",
+                totalXP: 0,
+                level: 1,
+                history: [],
+                quizWins: 0,
+                debateWins: 0
+            };
+        }
+
+        const user = global.userScores[userId];
+        user.totalXP += (xp || 0); // Safety check
+
+        if (activityType === 'quiz') user.quizWins += 1;
+        if (activityType === 'debate') user.debateWins += 1;
+
+        user.history.push({ activityType, score: xp, timestamp: new Date() });
+        user.level = Math.floor(user.totalXP / 100) + 1;
+
+        console.log("DEBUG_API: In-Memory Update SUCCESS. New XP:", user.totalXP);
+
+        res.json({
+            success: true,
+            newXP: user.totalXP,
+            level: user.level,
+            message: `+${xp} XP Gained!`
+        });
+    } catch (error) {
+        console.error('DEBUG_API: High Priority Error:', error);
+        res.status(500).json({ error: 'Failed' });
+    }
+});
+
+app.get('/api/user/score', (req, res) => {
+    global.userScores = global.userScores || {};
+    const user = global.userScores['guest_student'] || {
+        userId: 'guest_student', name: "You (Student)", totalXP: 0, level: 1
+    };
+    res.json(user);
+});
+// ==========================================
+
 const PORT = process.env.PORT || 8080;
 
 // Create HTTP server for Socket.IO
@@ -51,6 +107,61 @@ app.use(cors());
 app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 
+// ==========================================
+// EMERGENCY FIX: High Priority In-Memory XP Handler
+// ==========================================
+app.post('/api/score/update', (req, res) => {
+    console.log("DEBUG_API: High Priority Handler CALLED");
+    try {
+        const { xp, activityType } = req.body;
+        const userId = 'guest_student';
+
+        // Ensure global store exists
+        global.userScores = global.userScores || {};
+        if (!global.userScores[userId]) {
+            global.userScores[userId] = {
+                userId: 'guest_student',
+                name: "You (Student)",
+                totalXP: 0,
+                level: 1,
+                history: [],
+                quizWins: 0,
+                debateWins: 0
+            };
+        }
+
+        const user = global.userScores[userId];
+        user.totalXP += (xp || 0); // Safety check
+
+        if (activityType === 'quiz') user.quizWins += 1;
+        if (activityType === 'debate') user.debateWins += 1;
+
+        user.history.push({ activityType, score: xp, timestamp: new Date() });
+        user.level = Math.floor(user.totalXP / 100) + 1;
+
+        console.log("DEBUG_API: In-Memory Update SUCCESS. New XP:", user.totalXP);
+
+        res.json({
+            success: true,
+            newXP: user.totalXP,
+            level: user.level,
+            message: `+${xp} XP Gained!`
+        });
+    } catch (error) {
+        console.error('DEBUG_API: High Priority Error:', error);
+        res.status(500).json({ error: 'Failed' });
+    }
+});
+
+app.get('/api/user/score', (req, res) => {
+    global.userScores = global.userScores || {};
+    const user = global.userScores['guest_student'] || {
+        userId: 'guest_student', name: "You (Student)", totalXP: 0, level: 1
+    };
+    res.json(user);
+});
+// ==========================================
+
 // Rate limiting with enthusiasm for API protection!
 const limiter = rateLimit({
     windowMs: 15 * 60 * 1000, // 15 minutes
@@ -80,8 +191,7 @@ mongoose.connect(MONGODB_URI, {
         console.log('🎉 Connected to MongoDB with educational enthusiasm!');
     })
     .catch((error) => {
-        console.error('❌ MongoDB connection error:', error);
-        // Continue without database for demo purposes
+        console.warn('⚠️ MongoDB not connected (Expected if local MongoDB is not running). The app will continue using in-memory fallbacks.');
     });
 
 // Enthusiastic API key configurations!
@@ -440,7 +550,7 @@ app.post('/api/contact', async (req, res) => {
 // AI Quiz Generation endpoint
 app.post('/api/quiz', async (req, res) => {
     try {
-        const { studentClass, subject, topic, language = 'English' } = req.body;
+        const { studentClass, subject, topic, language = 'English', numberOfQuestions = 5 } = req.body;
 
         if (!studentClass || !subject || !topic) {
             return res.status(400).json({
@@ -453,7 +563,7 @@ app.post('/api/quiz', async (req, res) => {
         let quiz;
         try {
             if (process.env.GOOGLE_API_KEY || process.env.VITE_GOOGLE_API_KEY) {
-                const prompt = createQuizPrompt(studentClass, subject, topic, language);
+                const prompt = createQuizPrompt(studentClass, subject, topic, language, numberOfQuestions);
 
                 const result = await model.generateContent(`
                     You are an AI assistant that generates educational quizzes. 
@@ -475,7 +585,7 @@ app.post('/api/quiz', async (req, res) => {
         } catch (aiError) {
             console.error('Quiz generation AI Error:', aiError);
             console.log('Using fallback quiz generation with enthusiasm...');
-            quiz = generateFallbackQuiz(studentClass, subject, topic);
+            quiz = generateFallbackQuiz(studentClass, subject, topic, numberOfQuestions);
         }
 
         res.json(quiz);
@@ -489,11 +599,11 @@ app.post('/api/quiz', async (req, res) => {
     }
 });
 
-function createQuizPrompt(studentClass, subject, topic, language) {
+function createQuizPrompt(studentClass, subject, topic, language, numberOfQuestions) {
     return `
 Create a multiple-choice quiz for a ${studentClass} class on the subject of ${subject}, focusing on the topic "${topic}".
 The questions and options MUST be written in ${language}.
-The quiz should contain 5 questions.
+The quiz should contain ${numberOfQuestions} questions.
 Each question should have 4 options.
 Indicate the correct answer for each question.
 Return the quiz as a JSON object with the following structure:
@@ -511,21 +621,20 @@ Return the quiz as a JSON object with the following structure:
 `;
 }
 
-function generateFallbackQuiz(studentClass, subject, topic) {
+function generateFallbackQuiz(studentClass, subject, topic, count = 5) {
+    // Generate 'count' number of fallback questions
+    const questions = [];
+    for (let i = 0; i < count; i++) {
+        questions.push({
+            question: `Fallback question ${i + 1} about ${topic} for ${studentClass}. What is the main concept?`,
+            options: ["Option A", "Option B", "Option C", "Option D"],
+            answer: "Option A"
+        });
+    }
+
     return {
         title: `Quiz on ${topic}`,
-        questions: [
-            {
-                question: `This is a fallback question for ${studentClass} about ${topic}. What is the main concept?`,
-                options: ["Option A", "Option B", "Option C", "Option D"],
-                answer: "Option A"
-            },
-            {
-                question: `Another fallback question. True or False: ${topic} is important for ${subject}.`,
-                options: ["True", "False"],
-                answer: "True"
-            }
-        ]
+        questions: questions
     };
 }
 
@@ -533,6 +642,35 @@ function generateFallbackQuiz(studentClass, subject, topic) {
 app.post('/api/generate-topic-content', async (req, res) => {
     try {
         const { topic, gradeLevel, language = 'English' } = req.body;
+        // Map language code to full language name for internal use
+        const languageMap = {
+            as: 'Assamese',
+            bn: 'Bengali',
+            brx: 'Bodo',
+            doi: 'Dogri',
+            gu: 'Gujarati',
+            hi: 'Hindi',
+            kn: 'Kannada',
+            ks: 'Kashmiri',
+            kok: 'Konkani',
+            mai: 'Maithili',
+            ml: 'Malayalam',
+            mni: 'Manipuri',
+            mr: 'Marathi',
+            ne: 'Nepali',
+            or: 'Odia',
+            pa: 'Punjabi',
+            sa: 'Sanskrit',
+            sat: 'Santali',
+            sd: 'Sindhi',
+            ta: 'Tamil',
+            te: 'Telugu',
+            ur: 'Urdu',
+            en: 'English'
+        };
+        const languageName = languageMap[language] || language;
+        // Use languageName for prompt and fallback generation
+
 
         if (!topic) {
             return res.status(400).json({
@@ -540,25 +678,38 @@ app.post('/api/generate-topic-content', async (req, res) => {
             });
         }
 
+        console.log(`[DEBUG] Topic Content Request Received:`);
+        console.log(`[DEBUG] Topic: "${topic}"`);
+        console.log(`[DEBUG] Grade: ${gradeLevel}`);
+        console.log(`[DEBUG] Language Raw: "${language}"`);
+
         console.log(`📚 Generating educational content for "${topic}" (Grade ${gradeLevel}) in ${language}!`);
 
         let content;
+        // Use mapped language name for content generation
+        const effectiveLanguage = languageName;
         try {
             if (process.env.GOOGLE_API_KEY || process.env.VITE_GOOGLE_API_KEY) {
                 const prompt = `
-You are an educational content generator. Generate comprehensive, clear educational content about "${topic}" for grade ${gradeLevel} students.
+You are an educational content generator for Indian students. Generate comprehensive, clear educational content about "${topic}" for grade ${gradeLevel} students.
 
-The content MUST be written in ${language}.
+TARGET LANGUAGE: ${effectiveLanguage}
+
+CRITICAL INSTRUCTION: 
+1. The user has explicitly selected "${effectiveLanguage}" as the language.
+2. DISREGARD the language of the topic input "${topic}". Even if the topic is in English (e.g., "Chapter 12: Smart Charts"), you MUST generate the content in "${effectiveLanguage}".
+3. TRANSLATE the topic title itself to "${effectiveLanguage}" if it is in English.
+4. All text content (title, definition, keyPoints, examples, funFact, etc.) MUST be written in ${effectiveLanguage}. Do NOT write in English unless the target language is English.
 
 Return a JSON object with the following structure:
 {
-  "title": "Topic Title",
-  "definition": "Clear, concise definition of the topic",
-  "keyPoints": ["Key point 1", "Key point 2", "Key point 3", "Key point 4", "Key point 5"],
+  "title": "Topic Title in ${language}",
+  "definition": "Clear, concise definition of the topic in ${language}",
+  "keyPoints": ["Key point 1 in ${language}", "Key point 2 in ${language}", "Key point 3 in ${language}", "Key point 4 in ${language}", "Key point 5 in ${language}"],
   "formula": "Main formula or equation if applicable (e.g., 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ for photosynthesis)",
-  "diagram": "Text description of a diagram or visual representation",
-  "examples": ["Example 1", "Example 2"],
-  "funFact": "An interesting fact about the topic"
+  "diagram": "Text description of a diagram or visual representation in ${language}",
+  "examples": ["Example 1 in ${language}", "Example 2 in ${language}"],
+  "funFact": "An interesting fact about the topic in ${language}"
 }
 
 Focus on:
@@ -579,8 +730,13 @@ IMPORTANT: Return ONLY valid JSON without any markdown formatting or code blocks
             }
         } catch (aiError) {
             console.error('Topic content generation AI Error:', aiError);
-            console.log('Using fallback content generation...');
-            content = generateFallbackContent(topic, gradeLevel);
+            if (!process.env.GOOGLE_API_KEY && !process.env.VITE_GOOGLE_API_KEY) {
+                console.log('No API Key found, using fallback content generation...');
+                content = generateFallbackContent(topic, gradeLevel, languageName);
+            } else {
+                console.log('Using fallback content generation due to AI error...');
+                content = generateFallbackContent(topic, gradeLevel, languageName);
+            }
         }
 
         res.json({
@@ -598,26 +754,103 @@ IMPORTANT: Return ONLY valid JSON without any markdown formatting or code blocks
     }
 });
 
-function generateFallbackContent(topic, gradeLevel) {
+function generateFallbackContent(topic, gradeLevel, language) {
+    // Map language code to full name if needed
+    const languageMap = {
+        as: 'Assamese',
+        bn: 'Bengali',
+        hi: 'Hindi',
+        ta: 'Tamil',
+        te: 'Telugu'
+        // Add more mappings as needed
+    };
+    const languageName = languageMap[language] || language;
+    // Use languageName to select fallback messages
+
+    // Comprehensive fallback content in different languages
+    const fallbackMessages = {
+        'Assamese': {
+            definition: 'এইটো এটা গুৰুত্বপূৰ্ণ ধাৰণা। (অফলাইন মোড - AI উপলব্ধ নহয়)',
+            keyPoints: [
+                'টোকা: আপোনাৰ ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰক।',
+                'এই বিষয়টো বুজি পোৱাটো প্ৰয়োজনীয়',
+                'বাস্তৱ জগতৰ প্ৰয়োগ আছে',
+                'অনুশীলনে পাৰদৰ্শিতা আনে'
+            ],
+            funFact: 'আপুনি জানেনে? যিকোনো ভাষাত শিকাটো আনন্দদায়ক!'
+        },
+        'Bengali': {
+            definition: 'এটি একটি গুরুত্বপূর্ণ ধারণা। (অফলাইন মোড - AI উপলভ্য নয়)',
+            keyPoints: [
+                'টীকা: আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন।',
+                'এই বিষয়টি বোঝা জরুরি',
+                'বাস্তব জীবনে প্রয়োগ রয়েছে',
+                'অনুশীলন করলে দক্ষতা বাড়ে'
+            ],
+            funFact: 'আপনি কি জানেন? শেখা খুব মজার!'
+        },
+        'Hindi': {
+            definition: 'यह एक महत्वपूर्ण अवधारणा है। (ऑफ़लाइन मोड - AI अनुपलब्ध)',
+            keyPoints: [
+                'नोट: कृपया अपना इंटरनेट कनेक्शन जांचें।',
+                'इस विषय को समझना ज़रूरी है',
+                'वास्तविक दुनिया में इसके उपयोग हैं',
+                'अभ्यास से निपुणता आती है'
+            ],
+            funFact: 'क्या आप जानते हैं? सीखना मज़ेदार है!'
+        },
+        'Tamil': {
+            definition: 'இது ஒரு முக்கியமான கருத்து. (ஆஃப்லைன் பயன்முறை - AI கிடைக்கவில்லை)',
+            keyPoints: [
+                'குறிப்பு: உங்கள் இணைய இணைப்பை சரிபார்க்கவும்.',
+                'இந்த தலைப்பைப் புரிந்துகொள்வது அவசியம்',
+                'உண்மையான உலக பயன்பாடுகள் உள்ளன',
+                'பயிற்சி சிறக்க உதவும்'
+            ],
+            funFact: 'உங்களுக்குத் தெரியுமா? கற்றல் மகிழ்ச்சியானது!'
+        },
+        'Telugu': {
+            definition: 'ఇది ఒక ముఖ్యమైన భావన. (ఆఫ్‌లైన్ మోడ్ - AI అందుబాటులో లేదు)',
+            keyPoints: [
+                'గమనిక: దయచేసి మీ ఇంటర్నెట్ కనెక్షన్ తనిఖీ చేయండి.',
+                'ఈ అంశాన్ని అర్థం చేసుకోవడం ముఖ్యం',
+                'వాస్తవ ప్రపంచ అనువర్తనాలు ఉన్నాయి',
+                'సాధనతో నైపుణ్యం వస్తుంది'
+            ],
+            funFact: 'మీకు తెలుసా? నేర్చుకోవడం సరదాగా ఉంటుంది!'
+        },
+        'default': {
+            definition: `${topic} is an important concept. (Offline Mode - AI unavailable)`,
+            keyPoints: [
+                'Note: Please check your internet connection or API Key.',
+                `Understanding ${topic} is fundamental`,
+                `${topic} has real-world applications`,
+                'Practice helps master this topic'
+            ],
+            funFact: 'Did you know? Learning is fun in any language!'
+        }
+    };
+
+    // Use mapped language name for fallback selection
+    const baseLangName = languageName;
+    const localized = fallbackMessages[baseLangName] || fallbackMessages['default'];
+
     return {
-        title: topic,
-        definition: `${topic} is an important concept in education.`,
-        keyPoints: [
-            `Understanding ${topic} is fundamental`,
-            `${topic} has real-world applications`,
-            `Students in grade ${gradeLevel} should learn this`,
-            `This concept builds on previous knowledge`,
-            `Practice helps master ${topic}`
-        ],
+        title: `${topic} (${languageName})`,
+        definition: localized.definition,
+        keyPoints: localized.keyPoints,
         formula: "N/A",
-        diagram: `A visual representation of ${topic}`,
-        examples: [
-            `Example 1 related to ${topic}`,
-            `Example 2 showing ${topic} in action`
-        ],
-        funFact: `${topic} is fascinating to study!`
+        diagram: `Visual representation of ${topic}`,
+        examples: [`Example related to ${topic}`],
+        funFact: localized.funFact
     };
 }
+// Helper for codes (simplified version of the frontend one)
+const INDIAN_LANGUAGES_CODES = [
+    { code: 'as', name: 'Assamese' },
+    { code: 'bn', name: 'Bengali' },
+    { code: 'hi', name: 'Hindi' }
+];
 
 // AI Quiz Helper endpoint with enthusiastic educational support!
 app.post('/api/quiz-help', async (req, res) => {
@@ -998,91 +1231,7 @@ io.on('connection', (socket) => {
         }
     });
 
-    // Feynman Mirror Endpoint
-    app.post('/api/feynman-evaluate', async (req, res) => {
-        try {
-            const { audioText, currentTopic, language = 'en', previousQuestion } = req.body;
 
-            if (!audioText) {
-                return res.status(400).json({ error: 'Audio text is required' });
-            }
-
-            console.log(`🎤 Feynman Evaluation: "${audioText}" on topic "${currentTopic}"`);
-
-            let responseData;
-            try {
-                if (process.env.GOOGLE_API_KEY || process.env.VITE_GOOGLE_API_KEY) {
-                    let promptContext = '';
-                    if (previousQuestion) {
-                        promptContext = `
-                        CONTEXT: You previously asked the student this question: "${previousQuestion}".
-                        The User (Teacher) is now ANSWERING your question.
-                        Evaluate if their answer is correct and relevant.
-                        `;
-                    } else {
-                        promptContext = `
-                        CONTEXT: The User (Teacher) is explaining the concept: "${currentTopic}".
-                        `;
-                    }
-
-                    const prompt = `
-                    You are a curious 10-year-old child (Avatar) listening to a teacher (User).
-                    ${promptContext}
-                    The User just said: "${audioText}".
-
-                    1. Evaluate response:
-                       - If responding to your question: did they answer it correctly?
-                       - If explaining: is it accurate?
-                    2. Generate a very short, natural response (e.g., "Oh, I see!", "Wait, I'm confused about...").
-                    3. Ask a ONE sentence follow-up question.
-                       - Ask like a curious child (age 10).
-                       - Use simple language but ask deep 'why' or 'how' questions that test understanding.
-                       - Example: "But why doesn't the moon fall down?" instead of "Explain orbital mechanics."
-                    4. Generate SIMPLE SVG CODE that visualizes what the user described. 
-                       - Maximize the svg to fit a 500x500 viewbox.
-                    
-                    Return JSON:
-                    {
-                        "feedback": "Your spoken response here",
-                        "question": "Your follow-up question here",
-                        "emotion": "happy" | "confused" | "thinking" | "amazed",
-                        "svg": "<svg viewBox='0 0 500 500' ...>...</svg>" 
-                    }
-                    
-                    IMPORTANT: Return ONLY valid JSON. No markdown.
-                `;
-
-                    const result = await model.generateContent(prompt);
-                    const response = result.response;
-                    const text = response.text().replace(/```json|```/g, '').trim();
-                    responseData = JSON.parse(text);
-                } else {
-                    throw new Error('API key not configured');
-                }
-            } catch (aiError) {
-                console.error('Feynman AI Error:', aiError);
-                responseData = {
-                    feedback: "I'm having trouble visualizing that, but I think I understand!",
-                    question: "Can you explain that in a different way?",
-                    emotion: "thinking",
-                    svg: "<svg viewBox='0 0 500 500'><text x='50' y='250' font-size='30'>Visuals Unavailable</text></svg>"
-                };
-            }
-
-            res.json({
-                success: true,
-                ...responseData,
-                timestamp: new Date().toISOString()
-            });
-
-        } catch (error) {
-            console.error('Feynman evaluation error:', error);
-            res.status(500).json({
-                error: 'Evaluation failed',
-                details: error.message
-            });
-        }
-    });
 
     // Handle lesson generation requests
     socket.on('lesson-request', async (data) => {
@@ -1114,6 +1263,290 @@ io.on('connection', (socket) => {
     socket.on('disconnect', () => {
         console.log(`👋 User disconnected with enthusiasm! Socket ID: ${socket.id}`);
     });
+});
+
+// Feynman Mirror Endpoint
+app.post('/api/feynman-evaluate', async (req, res) => {
+    try {
+        const { audioText, currentTopic, language = 'en', previousQuestion } = req.body;
+
+        if (!audioText) {
+            return res.status(400).json({ error: 'Audio text is required' });
+        }
+
+        console.log(`🎤 Feynman Evaluation: "${audioText}" on topic "${currentTopic}"`);
+
+        let responseData;
+        try {
+            if (process.env.GOOGLE_API_KEY || process.env.VITE_GOOGLE_API_KEY) {
+                let promptContext = '';
+                if (previousQuestion) {
+                    promptContext = `
+                    CONTEXT: You previously asked the student this question: "${previousQuestion}".
+                    The User (Teacher) is now ANSWERING your question.
+                    Evaluate if their answer is correct and relevant.
+                    `;
+                } else {
+                    promptContext = `
+                    CONTEXT: The User (Teacher) is explaining the concept: "${currentTopic}".
+                    `;
+                }
+
+                const prompt = `
+                You are a curious 10-year-old child (Avatar) listening to a teacher (User).
+                ${promptContext}
+                The User just said: "${audioText}".
+
+                1. Evaluate response:
+                   - If responding to your question: did they answer it correctly?
+                   - If explaining: is it accurate?
+                2. Generate a very short, natural response (e.g., "Oh, I see!", "Wait, I'm confused about...").
+                3. Ask a ONE sentence follow-up question.
+                   - Ask like a curious child (age 10).
+                   - Use simple language but ask deep 'why' or 'how' questions that test understanding.
+                   - Example: "But why doesn't the moon fall down?" instead of "Explain orbital mechanics."
+                4. Generate SIMPLE SVG CODE that visualizes what the user described. 
+                   - Maximize the svg to fit a 500x500 viewbox.
+                
+                Return JSON:
+                {
+                    "feedback": "Your spoken response here",
+                    "question": "Your follow-up question here",
+                    "emotion": "happy" | "confused" | "thinking" | "amazed",
+                    "svg": "<svg viewBox='0 0 500 500' ...>...</svg>" 
+                }
+                
+                IMPORTANT: Return ONLY valid JSON. No markdown.
+            `;
+
+                const result = await model.generateContent(prompt);
+                const response = result.response;
+                const text = response.text().replace(/```json|```/g, '').trim();
+                responseData = JSON.parse(text);
+            } else {
+                throw new Error('API key not configured');
+            }
+        } catch (aiError) {
+            console.error('Feynman AI Error:', aiError);
+            responseData = {
+                feedback: "I'm having trouble visualizing that, but I think I understand!",
+                question: "Can you explain that in a different way?",
+                emotion: "thinking",
+                svg: "<svg viewBox='0 0 500 500'><text x='50' y='250' font-size='30'>Visuals Unavailable</text></svg>"
+            };
+        }
+
+        res.json({
+            success: true,
+            ...responseData,
+            timestamp: new Date().toISOString()
+        });
+
+    } catch (error) {
+        console.error('Feynman evaluation error:', error);
+        res.status(500).json({
+            error: 'Evaluation failed',
+            details: error.message
+        });
+    }
+});
+
+// ==========================================
+// DEBATE MODE ENDPOINTS
+// ==========================================
+
+const fs = require('fs');
+const logError = (msg, err) => {
+    const log = `${new Date().toISOString()} - ${msg}: ${err.message}\n${err.stack}\n\n`;
+    fs.appendFileSync('server_debug.log', log);
+    console.error(msg, err);
+};
+
+app.post('/api/debate-start', async (req, res) => {
+    try {
+        const { topic } = req.body;
+        console.log(`Starting debate on: ${topic}`);
+
+        const prompt = `
+        You are a skilled, polite, but firm Devil's Advocate debater.
+        The user wants to debate the topic: "${topic}".
+        
+        Your Goal:
+        1. Immediately take the OPPOSITE stance to the user (or the controversial stance).
+        2. Provide a short, provocative opening argument (2-3 sentences max) to start the debate.
+        3. Be challenging but safe for a general audience.
+
+        Output strictly valid JSON:
+        {
+          "stance": "Your stance description",
+          "openingArgument": "Your opening statement...",
+          "emotion": "confident"
+        }
+        `;
+
+        // Helper to extract JSON from potential markdown text
+        const extractJSON = (text) => {
+            try {
+                // Find first '{' and last '}'
+                const start = text.indexOf('{');
+                const end = text.lastIndexOf('}');
+                if (start === -1 || end === -1) throw new Error('No JSON found');
+                return JSON.parse(text.substring(start, end + 1));
+            } catch (e) {
+                console.error("Failed to parse AI response:", text);
+                throw e;
+            }
+        };
+
+        const result = await model.generateContent(prompt);
+        const response = await result.response;
+        const text = response.text();
+
+        console.log("AI Debate Response (Raw):", text);
+        const data = extractJSON(text);
+
+        res.json(data);
+    } catch (error) {
+        logError('Debate start error', error);
+        // Fallback to unblock user
+        res.json({
+            stance: "Opposing view (AI Fallback)",
+            openingArgument: "I have a strong counter-argument, but my connection is fuzzy. Let's assume I disagree with you entirely! Proceed with your point.",
+            emotion: "confused"
+        });
+    }
+});
+
+app.post('/api/debate-turn', async (req, res) => {
+    try {
+        const { topic, userArgument, history } = req.body;
+
+        const historyContext = history.map(h => `${h.speaker}: ${h.text}`).join('\n');
+
+        const prompt = `
+        You are a professional debater in a friendly hackathon competition.
+        Topic: "${topic}"
+        Context: 
+        ${historyContext}
+        
+        User's latest argument: "${userArgument}"
+
+        Tasks:
+        1. Analyze the user's logic and grammar.
+        2. Formulate a counter-argument (rebuttal). It should be witty, logical, and slightly intense.
+        3. Rate their logical consistency (0-100) and grammar accuracy (0-100).
+        4. Choose an emotion for your avatar (skeptical, confident, amazed, thinking).
+
+        Output strictly valid JSON:
+        {
+          "rebuttal": "Your counter-argument here...",
+          "logicScore": 85,
+          "grammarScore": 90,
+          "grammarFeedback": "Short tip on grammar if needed, else 'Good'",
+          "winningStatus": "ai" | "user" | "tie" (who is winning so far?),
+          "emotion": "skeptical"
+        }
+        `;
+
+        // Helper to extract JSON from potential markdown text
+        const extractJSON = (text) => {
+            try {
+                // Find first '{' and last '}'
+                const start = text.indexOf('{');
+                const end = text.lastIndexOf('}');
+                if (start === -1 || end === -1) throw new Error('No JSON found');
+                return JSON.parse(text.substring(start, end + 1));
+            } catch (e) {
+                console.error("Failed to parse AI response:", text);
+                throw e;
+            }
+        };
+
+        const result = await model.generateContent(prompt);
+        const response = await result.response;
+        const text = response.text();
+
+        console.log("AI Debate Turn Response (Raw):", text);
+        const data = extractJSON(text);
+
+        res.json(data);
+
+    } catch (error) {
+        logError('Debate turn error', error);
+        // Fallback to unblock user
+        res.json({
+            rebuttal: "That's an interesting point. I need a moment to think deeper, but I still believe my original premise holds true because...",
+            logicScore: 75,
+            grammarScore: 85,
+            grammarFeedback: "Good structure.",
+            winningStatus: "tie",
+            emotion: "thinking"
+        });
+    }
+});
+
+// ==========================================
+// ENGAGEMENT TRACKER ENDPOINTS
+// ==========================================
+// [DEPRECATED] - Engagement analysis is now handled client-side via MediaPipe Face Mesh.
+// This approach is faster, free (no API cost), and works without an API key. 
+// Old endpoint removed to prevent 404/Quota errors.
+
+// TOPIC CONTENT GENERATOR (Multilingual Support)
+app.post('/api/generate-topic-content', async (req, res) => {
+    try {
+        const { topic, gradeLevel, language } = req.body;
+        console.log(`DEBUG_API: /api/generate-topic-content CALLED`);
+        console.log(`DEBUG_API: Payload: Topic=${topic}, Grade=${gradeLevel}, Lang=${language}`);
+
+        // Check if model is available
+        if (!model) throw new Error("Generative AI Model is not initialized");
+
+        // Prompt for Gemini
+        const prompt = `
+        You are an expert teacher helping a Grade ${gradeLevel} student.
+        Topic: "${topic}"
+        Target Language: ${language}
+
+        Please explain this topic clearly in ${language}. 
+        If the language is an Indian language (e.g. Hindi, Assamese), use the native script.
+
+        Output strictly valid JSON (no markdown) with this structure:
+        {
+          "title": "Topic Title in ${language}",
+          "definition": "A clear, simple 1-2 sentence definition in ${language}",
+          "keyPoints": [
+            "Key point 1 in ${language}", 
+            "Key point 2 in ${language}", 
+            "Key point 3 in ${language}",
+            "Key point 4 in ${language}"
+          ],
+          "formula": "Relevant formula (if math/science) or 'N/A'. Keep universal symbols/English for formulas if standard.",
+          "funFact": "One surprising/fun fact about this topic in ${language}"
+        }
+        `;
+
+        const result = await model.generateContent(prompt);
+        const response = await result.response;
+        const text = response.text();
+
+        // Helper to extract JSON
+        const extractJSON = (text) => {
+            const start = text.indexOf('{');
+            const end = text.lastIndexOf('}');
+            if (start === -1 || end === -1) return null;
+            return JSON.parse(text.substring(start, end + 1));
+        };
+
+        const data = extractJSON(text);
+        if (!data) throw new Error("Failed to parse JSON response");
+
+        res.json({ content: data });
+
+    } catch (error) {
+        console.error("Content Generation Error:", error);
+        res.status(500).json({ error: "Failed to generate content" });
+    }
 });
 
 // Enthusiastic helper functions for maximum educational impact!
@@ -1605,6 +2038,91 @@ app.get('/', (req, res) => {
     res.sendFile(path.join(__dirname, 'index.html'));
 });
 
+// ==========================================
+// GAMIFICATION ENDPOINTS (In-Memory Fallback)
+// ==========================================
+// Global fallback store
+global.userScores = global.userScores || {
+    'guest_student': { userId: 'guest_student', name: "You (Student)", totalXP: 0, level: 1, history: [], quizWins: 0, debateWins: 0 }
+};
+const UserScore = null; // Disable DB model for endpoints that check it
+
+
+// Get Leaderboard (Top 10)
+app.get('/api/leaderboard', async (req, res) => {
+    try {
+        // Find top 10 users sorted by totalXP descending
+        // If DB is empty, return mock data for immediate UI feedback
+        let leaderboard = await UserScore.find().sort({ totalXP: -1 }).limit(10);
+
+        if (leaderboard.length === 0) {
+            // Mock data for "happy" UI
+            leaderboard = [
+                { name: "Aarav Sharma", totalXP: 15400, level: 12, badge: "🚀" },
+                { name: "Priya Patel", totalXP: 14200, level: 11, badge: "⭐" },
+                { name: "Rohan Gupta", totalXP: 12800, level: 10, badge: "🔥" },
+                { name: "Ishaan Kumar", totalXP: 11500, level: 9, badge: "💡" },
+                { name: "Ananya Singh", totalXP: 9800, level: 8, badge: "🎓" }
+            ];
+        }
+        res.json(leaderboard);
+    } catch (error) {
+        console.error('Leaderboard error:', error);
+        res.status(500).json({ error: 'Failed to fetch leaderboard' });
+    }
+});
+
+// Get Current User Score
+app.get('/api/user/score', async (req, res) => {
+    try {
+        const userId = 'guest_student'; // Default for single user mode
+        let userScale = await UserScore.findOne({ userId });
+
+        if (!userScale) {
+            userScale = new UserScore({ userId, name: "You (Student)", totalXP: 0, level: 1 });
+            await userScale.save();
+        }
+        res.json(userScale);
+    } catch (error) {
+        res.status(500).json({ error: 'Failed to fetch score' });
+    }
+});
+
+// Update Score
+app.post('/api/score/update', async (req, res) => {
+    console.log("DEBUG_API: /api/score/update CALLED");
+    console.log("DEBUG_API: Body:", req.body);
+    try {
+        const { xp, activityType } = req.body;
+        const userId = 'guest_student';
+
+        let userScore = await UserScore.findOne({ userId });
+        if (!userScore) {
+            console.log("DEBUG_API: Creating new user score record");
+            userScore = new UserScore({ userId, name: "You (Student)", totalXP: 0 });
+        }
+
+        userScore.totalXP = (userScore ? userScore.totalXP : 0) + xp;
+        if (activityType === 'quiz') userScore.quizWins = (userScore.quizWins || 0) + 1;
+        if (activityType === 'debate') userScore.debateWins = (userScore.debateWins || 0) + 1;
+
+        userScore.history.push({ activityType, score: xp, timestamp: new Date() });
+
+        await userScore.save();
+        console.log("DEBUG_API: Score updated. New XP:", userScore.totalXP);
+
+        res.json({
+            success: true,
+            newXP: userScore.totalXP,
+            level: userScore.level,
+            message: `+${xp} XP Gained!`
+        });
+    } catch (error) {
+        console.error('DEBUG_API: Score update error:', error);
+        res.status(500).json({ error: 'Failed to update score', details: error.message });
+    }
+});
+
 // Handle 404 with enthusiastic error message!
 app.use('*', (req, res) => {
     res.status(404).json({
@@ -1628,10 +2146,10 @@ app.use((error, req, res, next) => {
 });
 
 // Start the enthusiastic server!
-const port = process.env.PORT || 8080;
+const port = 8080;
 server.listen(port, () => {
     console.log('🎉 AI Avatar Teacher Server is running with maximum enthusiasm!');
-    console.log(`🚀 Server running on http://localhost:${PORT}`);
+    console.log(`🚀 Server running on http://localhost:${port}`);
     console.log('📚 Ready to revolutionize education with AI magic!');
     console.log('🌟 Features enabled:');
     console.log('   - Real-time multilingual translation');
@@ -1653,6 +2171,79 @@ server.listen(port, () => {
     console.log('   - GET  /api/analytics - Analytics data');
     console.log('');
     console.log('🎯 Ready to empower education with enthusiasm!');
+});
+
+
+
+// Get Leaderboard (Top 10)
+app.get('/api/leaderboard', async (req, res) => {
+    try {
+        // Find top 10 users sorted by totalXP descending
+        // If DB is empty, return mock data for immediate UI feedback
+        let leaderboard = await UserScore.find().sort({ totalXP: -1 }).limit(10);
+
+        if (leaderboard.length === 0) {
+            // Mock data for "happy" UI
+            leaderboard = [
+                { name: "Aarav Sharma", totalXP: 15400, level: 12, badge: "🚀" },
+                { name: "Priya Patel", totalXP: 14200, level: 11, badge: "⭐" },
+                { name: "Rohan Gupta", totalXP: 12800, level: 10, badge: "🔥" },
+                { name: "Ishaan Kumar", totalXP: 11500, level: 9, badge: "💡" },
+                { name: "Ananya Singh", totalXP: 9800, level: 8, badge: "🎓" }
+            ];
+        }
+        res.json(leaderboard);
+    } catch (error) {
+        console.error('Leaderboard error:', error);
+        res.status(500).json({ error: 'Failed to fetch leaderboard' });
+    }
+});
+
+// Get Current User Score
+app.get('/api/user/score', async (req, res) => {
+    try {
+        const userId = 'guest_student'; // Default for single user mode
+        let userScale = await UserScore.findOne({ userId });
+
+        if (!userScale) {
+            userScale = new UserScore({ userId, name: "You (Student)", totalXP: 0, level: 1 });
+            await userScale.save();
+        }
+        res.json(userScale);
+    } catch (error) {
+        res.status(500).json({ error: 'Failed to fetch score' });
+    }
+});
+
+// Update Score
+app.post('/api/score/update', async (req, res) => {
+    try {
+        const { xp, activityType } = req.body;
+        const userId = 'guest_student';
+
+        let userScore = await UserScore.findOne({ userId });
+        if (!userScore) {
+            userScore = new UserScore({ userId, name: "You (Student)", totalXP: 0 });
+        }
+
+        userScore.totalXP += xp;
+        if (activityType === 'quiz') userScore.quizWins += 1;
+        if (activityType === 'debate') userScore.debateWins += 1;
+
+        userScore.history.push({ activityType, score: xp });
+
+        await userScore.save();
+
+        res.json({
+            success: true,
+            newXP: userScore.totalXP,
+            level: userScore.level,
+            message: `+${xp} XP Gained!`
+        });
+    } catch (error) {
+        console.error('Score update error:', error);
+        res.status(500).json({ error: 'Failed to update score' });
+    }
 });
 
 // Graceful shutdown with enthusiasm!
