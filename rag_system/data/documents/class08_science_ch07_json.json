@@ -1,0 +1,721 @@
+{
+  "documents": [
+    {
+      "id": "hecu107_001",
+      "source": "hecu107.pdf",
+      "page": 1,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "title": "Particulate Nature of Matter",
+        "chapter_number": "7",
+        "code": "68770197",
+        "section": "Probe and ponder",
+        "questions": [
+          "Why is it possible to pile up stones or sand, but not a liquid like water?",
+          "Why does water take shape of folded hands but lose that shape when released?",
+          "We cannot see air, so how does it add weight to inflated balloon?",
+          "Is air we breathe today same that existed thousands of years ago?",
+          "Share your questions"
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry"
+      }
+    },
+    {
+      "id": "hecu107_002",
+      "source": "hecu107.pdf",
+      "page": 2,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "context": "You might have collected pebbles and stones from sand while playing on riverbank or beach. Where do these pebbles, stones, and sand come from?",
+        "geological_process": "In mountains, rocks gradually break down due to erosion. Rivers flowing through these regions carry along eroded rock pieces. As rivers flow, they continue to break down rocks further into pebbles, stones, sand; and transport large quantities to plains.",
+        "further_breakdown": "Bigger rocks are eventually broken down into finer grains of sand and clay.",
+        "fundamental_question": "Is this grain smallest unit of bigger rock or can these grains of sand and clay be broken down further?",
+        "section": "7.1 What Is Matter Composed of?",
+        "activity_7.1": {
+          "title": "Let us explore",
+          "materials": ["Stick of chalk", "Mortar and pestle", "Magnifying glass"],
+          "procedure": [
+            "Take stick of chalk and break into two pieces",
+            "Continue breaking chalk till difficult to break further by hand",
+            "Grind small pieces of chalk using mortar and pestle",
+            "Observe fine powder of chalk with magnifying glass"
+          ],
+          "observation": "Each tiny grain observed is still speck of chalk.",
+          "questions": [
+            "Is every speck of fine chalk powder still composed of same substance, or has it changed into something else on breaking or grinding?",
+            "Recall: Is grinding chalk physical change or chemical change?"
+          ],
+          "conclusion": "Chalk does not change into new substance on grinding. It is physical change in which only size of each speck of chalk has reduced further.",
+          "figures": [
+            "Fig. 7.1: (a) Stick of chalk",
+            "Fig. 7.1: (b) Chalk stick broken into two pieces",
+            "Fig. 7.1: (c) Piece of chalk ground into fine powder",
+            "Fig. 7.1: (d) Close-up view of chalk powder under magnifying glass"
+          ]
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "Particulate nature"
+      }
+    },
+    {
+      "id": "hecu107_003",
+      "source": "hecu107.pdf",
+      "page": 3,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "thought_experiment": "These specks of chalk powder can be broken further into smaller particles by further grinding. Imagine this process continues. Eventually, we would reach stage where chalk particles cannot be broken down any further.",
+        "fundamental_question": "Are units of chalk obtained in this manner considered smallest units of chalk?",
+        "constituent_particles": "Tiny units obtained at this stage are basic building blocks that chalk was made up of. Whole piece of chalk was made up of large number of smaller units.",
+        "definition": "Constituent particle is basic unit that makes up larger piece of substance or material.",
+        "generalization": "Just like chalk, grains of sand and clay are not smallest units of bigger rocks. These are also made up of large number of their constituent particles.",
+        "connection": "Recall dissolution of sugar into water to form solution. What happens to sugar when dissolved in water?",
+        "activity_7.2": {
+          "title": "Let us perform",
+          "safety_first": "Perform activity under supervision of teacher or adult. Never eat or drink anything unless asked to.",
+          "materials": ["Glass tumbler", "Drinking water", "Sugar", "Spoon"],
+          "procedure": [
+            "Fill glass tumbler with drinking water",
+            "Put two teaspoons of sugar into it",
+            "Do not stir water",
+            "Taste small spoonful of water from top layer of glass",
+            "Now stir water until sugar dissolves completely",
+            "Again taste spoonful of water from top layer"
+          ],
+          "questions": [
+            "Does water taste sweet before stirring?",
+            "What difference in taste do you notice after dissolving sugar? Does it taste sweet?"
+          ],
+          "observation": "Top layer of water tastes sweet after dissolving sugar, so sugar must be present in solution.",
+          "question": "Do you observe any sugar particles in solution?",
+          "answer": "Sugar particles can no longer be observed but presence can be sensed by taste.",
+          "explanation": "When sugar dissolves in water, it breaks up into its constituent particles which cannot be broken down further. Each tiny grain of sugar is made up of millions and millions of such constituent particles.",
+          "figure": "Fig. 7.2: Dissolving sugar in water"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "Constituent particles"
+      }
+    },
+    {
+      "id": "hecu107_004",
+      "source": "hecu107.pdf",
+      "page": 4,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "conclusion_from_activities": "Activities 7.1 and 7.2 support idea that matter is composed of large number of extremely small particles. These particles are so small that they cannot be seen even through ordinary microscope.",
+        "question": "Where did sugar go?",
+        "explanation": "Tiny sugar particles separate and occupy available spaces between water particles.",
+        "definition": "Spaces between particles are known as interparticle spaces.",
+        "fundamental_question": "How are constituent particles held together to form solid pieces we see?",
+        "section": "7.2 What Decides Different States of Matter?",
+        "interparticle_forces": "Constituent particles of matter are held together through forces which are attractive in nature. These forces are called interparticle attractions.",
+        "factors_affecting_forces": [
+          "Strength depends on nature of substance",
+          "Strength depends on interparticle distance",
+          "Even slight increase in distance decreases interparticle forces drastically"
+        ],
+        "key_conclusion": "Strength of these forces ultimately decides physical state of substances.",
+        "our_scientific_heritage": {
+          "title": "Ancient Indian concept of atom",
+          "content": "Since ancient times, people have been thinking about how far things could be broken down and what matter is made up of? Acharya Kanad, ancient Indian philosopher, first spoke about idea of Parmanu (atom). He believed that matter is made up of tiny, indivisible eternal particles called Parmanu. This idea was written in his work called Vaisheshika Sutras."
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "States of matter"
+      }
+    },
+    {
+      "id": "hecu107_005",
+      "source": "hecu107.pdf",
+      "page": 5,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "section": "7.2.1 Solid state",
+        "question": "How are constituent particles held together in solids?",
+        "activity_7.3": {
+          "title": "Let us find out",
+          "materials": ["Solid objects: piece of iron/iron nail, piece of rock salt, stone, piece of wood, key, piece of aluminium"],
+          "tasks": [
+            "Collect few solid objects",
+            "Observe their shapes and sizes",
+            "Try hammering them",
+            "In which objects do particles seem strongly held together?"
+          ],
+          "figure": "Fig. 7.3: Some solid objects"
+        },
+        "solid_properties": [
+          "All these objects are solids",
+          "They have definite shape and volume"
+        ],
+        "solid_structure_explanation": "In solids, particles are tightly packed and interparticle attractions are very strong. These strong forces hold particles in fixed positions, preventing them from moving freely.",
+        "particle_motion_in_solids": "Particles can only move to and fro about their positions (vibrate or oscillate) but cannot move past each other.",
+        "heating_effect": "When solids are heated, particles vibrate more vigorously.",
+        "melting_process": "Stage is reached when vibrations become so vigorous that particles start leaving their position. Interparticle forces get weakened and solid gets converted into liquid state.",
+        "melting_point_definition": "Temperature at which this happens is melting point of solid.",
+        "figures": [
+          "Fig. 7.4a: Solid (particles tightly packed)",
+          "Fig. 7.4b: Particles with increased vibrations",
+          "Fig. 7.4c: Liquid (particles moving past each other)"
+        ],
+        "question": "In solid state, is there any way to move these particles apart?"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "Solid state"
+      }
+    },
+    {
+      "id": "hecu107_006",
+      "source": "hecu107.pdf",
+      "page": 6,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "melting_point_definition_complete": "Minimum temperature at which solid melts to become liquid at atmospheric pressure is called its melting point.",
+        "liquid_state_comparison": "Generally, in liquid state, particles are somewhat farther away from each other compared to those in solid state (ice is exception—its particles are farther apart than those in water).",
+        "melting_points_variation": "Some solids have weak interparticle forces, so melting points are low. Others have strong attractive forces and have high melting points.",
+        "examples_table": {
+          "title": "Melting points of some solids",
+          "columns": ["S.No.", "Material", "Melting point"],
+          "rows": [
+            {"sno": "1", "material": "Ice", "melting_point": "0 °C"},
+            {"sno": "2", "material": "Urea", "melting_point": "133 °C"},
+            {"sno": "3", "material": "Iron", "melting_point": "1538 °C"}
+          ]
+        },
+        "question": "Solids have definite volume; what about liquids and gases?"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "Melting points"
+      }
+    },
+    {
+      "id": "hecu107_007",
+      "source": "hecu107.pdf",
+      "page": 7,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "section": "7.2.2 Liquid state",
+        "activity_7.4": {
+          "title": "Let us try and find out",
+          "materials": ["Three clean dry containers of different shapes (A, B, C)", "Water", "Marker or thin strip of paper"],
+          "procedure": [
+            "Mark 200 mL level in each container",
+            "Fill Container A with water up to marked level",
+            "Carefully transfer water from Container A to Container B without spilling",
+            "Observe shape and level of water",
+            "Transfer same water from Container B to Container C",
+            "Observe shape and level again"
+          ],
+          "observation": "Water takes shape of container into which it is poured.",
+          "conclusion": "Liquids do not have fixed shape and take shape of container they are kept in.",
+          "volume_observation": "In all three containers, water level remains at 200 mL and no change in volume is observed.",
+          "key_property": "Liquids have definite volume.",
+          "note": "If container is not clean, some water may stick to walls, causing water level in next container to be slightly less than 200 mL.",
+          "figure": "Fig. 7.5: Water placed in containers of different shapes"
+        },
+        "inference_from_activity": "Particles of liquids can move freely, but only within limited space.",
+        "liquid_properties": "Liquids have no fixed shape but have fixed volume.",
+        "comparison_activity": "Take some water in shallow vessel and try to move finger through it.",
+        "comparison_observation": "You can move finger through water without breaking or cutting it permanently, which cannot be done with solids.",
+        "explanation": "When you try this, you temporarily displace water. As soon as you remove finger, position of water is restored.",
+        "conclusion": "In liquids, interparticle attractions are slightly weaker than in solids, but still strong enough to keep particles close together."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "Liquid state"
+      }
+    },
+    {
+      "id": "hecu107_008",
+      "source": "hecu107.pdf",
+      "page": 8,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "boiling_recall": "Recall Curiosity, Grade 6 chapter 'Temperature and Its Measurement', where you observed temperature of boiling water.",
+        "boiling_process": "When liquid is heated, stage comes when it starts boiling.",
+        "boiling_point_definition": "Temperature at which liquid boils and turns into vapour at atmospheric pressure is called its boiling point.",
+        "boiling_mechanism": "Movement of particles becomes so vigorous that they move apart from each other, resulting in decrease in interparticle forces. Eventually, constituent particles can escape from liquid state.",
+        "state_change": "Liquid is converted into vapour or gaseous state.",
+        "bubble_formation": "At boiling point, formation of vapour is very fast and occurs not only at surface but also within liquid. This is observed as bubble formation.",
+        "evaporation": "Vapour formation occurs at all temperatures, even below boiling point, though slowly and only at surface. This slower process is known as evaporation.",
+        "section": "7.2.3 Gaseous state",
+        "question": "Do gases also have fixed volume?",
+        "activity_7.5": {
+          "title": "Let us investigate",
+          "safety_first": "Be careful while burning incense stick.",
+          "materials": ["Two transparent gas jars or glass tumblers (A and B)", "Incense stick", "Glass plate"],
+          "procedure": [
+            "Create smoke by burning incense stick",
+            "Hold Gas Jar A upside down over smoke",
+            "Gas jar should trap smoke inside",
+            "Turn it over and cover with glass plate",
+            "Hold Gas Jar B upside down and gently place over glass plate covering Gas Jar A",
+            "Remove glass plate slowly",
+            "Ensure both gas jars are close enough with no gap for smoke to escape",
+            "Observe how smoke spreads inside Gas Jar B"
+          ]
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "Gaseous state"
+      }
+    },
+    {
+      "id": "hecu107_009",
+      "source": "hecu107.pdf",
+      "page": 9,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "activity_7.5_observation": "Smoke fills entire space in Gas Jar B.",
+        "conclusion": "Gases do not have fixed volume and tend to occupy entire available space.",
+        "similarity_to_liquids": "Like liquids, gases also acquire shape of vessel they are in.",
+        "gas_particle_motion": "Particles in gases move freely in all directions and interparticle attractions are negligible.",
+        "gas_properties": "Gases do not have fixed shape or volume.",
+        "smoke_explanation": "In this activity, smoke is used to represent gaseous state. Tiny particles of smoke suspended in air are constantly hit by invisible particles of gases, and their movement helps us observe motion of gas particles.",
+        "alternative_demonstration": "This activity can also be demonstrated using iodine vapour instead of smoke from incense sticks.",
+        "safety_note": "Be careful while using solid iodine. Vapours of iodine can cause irritation.",
+        "iodine_vapour_method": "Iodine vapour can be obtained by placing some solid iodine in closed gas jar for some time.",
+        "fluid_classification": "Both liquids and gases flow and do not retain fixed shape. These properties distinguish them from solids and classify them as fluids.",
+        "figure": "Fig. 7.8: Iodine vapour spread freely inside gas jar"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "Gas properties"
+      }
+    },
+    {
+      "id": "hecu107_010",
+      "source": "hecu107.pdf",
+      "page": 10,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "section": "7.3 How Does Interparticle Spacing Differ in Three States of Matter?",
+        "question": "What role does interparticle spacing play in determining properties of each state (solid, liquid, gas)?",
+        "activity_7.6": {
+          "title": "Let us experiment",
+          "materials": ["Syringe without needle"],
+          "procedure": [
+            "Pull plunger of syringe outwards in fully extended position",
+            "Place thumb over open end of syringe to prevent air from escaping",
+            "Push plunger slowly and steadily inward"
+          ],
+          "figures": [
+            "Fig. 7.9a: Pulling plunger outwards",
+            "Fig. 7.9b: Placing thumb over open end",
+            "Fig. 7.9c: Pushing plunger inwards"
+          ],
+          "observation": "Volume of air inside syringe decreases.",
+          "question": "What can we say about behaviour of gas in syringe?",
+          "explanation": "When you compress air by pushing plunger, particles are forced to come closer. This shows gas particles have lot of space between them in natural state, and space can be reduced by applying external pressure.",
+          "additional_observation": "If you stop pushing plunger, gas particles spread, and plunger moves back to original position.",
+          "extension": "Repeat activity using water and observe.",
+          "water_observation": "Water is practically incompressible."
+        },
+        "next_activity_introduction": "Let us perform another activity to learn about interparticle spaces in liquids."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "Interparticle spacing"
+      }
+    },
+    {
+      "id": "hecu107_011",
+      "source": "hecu107.pdf",
+      "page": 11,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "activity_7.7": {
+          "title": "Let us observe",
+          "materials": ["Glass vessel", "Water", "Sugar", "Glass rod"],
+          "procedure": [
+            "Fill glass vessel about half with water, mark level A",
+            "Add two teaspoons of sugar",
+            "Mark new water level B",
+            "Stir water with glass rod to dissolve sugar",
+            "Predict whether water level will increase or decrease with respect to mark B",
+            "Mark water level again as C"
+          ],
+          "figures": [
+            "Fig. 7.10a: Glass vessel with water at level A",
+            "Fig. 7.10b: Water with sugar at level B",
+            "Fig. 7.10c: Dissolving sugar in water",
+            "Fig. 7.10d: Sugar dissolved showing level C"
+          ],
+          "observation": "Initially, when sugar is added, water level increases, but after dissolution, it may decrease to some extent.",
+          "analysis": "Volume of solution is less than sum of volumes of water and sugar.",
+          "conclusion": "There is space between water particles. Particles of dissolved substance occupy these spaces.",
+          "figure": "Fig. 7.11: Magnified schematic picture of distribution of sugar particles in water"
+        },
+        "extension_activity": "Repeat Activity 7.7 with other soluble solids (common salt, glucose) and insoluble solids (sand, stone pieces).",
+        "questions": [
+          "What do you observe in each case?",
+          "Do sand particles dissolve?",
+          "Does volume of water in vessel change after mixing, and why?"
+        ],
+        "comparative_question": "Sugar and sand are both solids. Why does sugar dissolve in water but sand does not?"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "Dissolution"
+      }
+    },
+    {
+      "id": "hecu107_012",
+      "source": "hecu107.pdf",
+      "page": 12,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "sand_observation": "Sand is solid that does not dissolve in water. When added to water, sand particles settle down and occupy some space in container, causing total volume to increase.",
+        "question": "What do you think about interparticle spacing in solids?",
+        "solid_structure_recap": "Constituent particles in solids are held together by strong forces of attraction. Particles do not move from one place to another and are closely packed.",
+        "important_clarification": "Despite close packing, some space is left between particles. They contain nothing at all (not filled with air).",
+        "summary_figure": "Fig. 7.12 summarises packing of particles and interparticle spacing in three states of matter: (a) Solid, (b) Liquid, (c) Gas",
+        "a_step_further": {
+          "title": "Meaning of 'particle'",
+          "content": "Often, term 'particle' is used in different contexts. Meaning changes with context. Example: While talking about air pollution, term Suspended Particulate Matter (SPM) is used. This refers to tiny dust particles suspended in air and not constituent particles of matter which are extremely small compared to dust particles. In fact, even tiny dust particles are made up of very large number of constituent particles, i.e., atoms and molecules."
+        },
+        "section": "7.4 How Particles Move in Different States of Matter?",
+        "activity_7.8": {
+          "title": "Let us experiment",
+          "safety_first": "Do not touch potassium permanganate with hands. Use spoon or spatula.",
+          "materials": ["Glass tumbler", "Water", "Few grains of potassium permanganate"],
+          "procedure": ["Take glass tumbler containing water", "Put few grains of potassium permanganate into it"],
+          "observation": "Initially, some streaks of pink colour spread out from grain. With passage of time, entire bulk of water acquires uniform pink colour.",
+          "question": "Why does this happen?",
+          "explanation": "Water particles are in constant motion. First they pull out particles of potassium permanganate from grain, later hit these particles so they spread throughout liquid.",
+          "solubility_explanation": "In case of many substances, constituent particles are held together strongly that water particles are unable to pull these out. Such substances, like sand, are insoluble in water."
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "Particle motion"
+      }
+    },
+    {
+      "id": "hecu107_013",
+      "source": "hecu107.pdf",
+      "page": 13,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "think_like_a_scientist": {
+          "title": "Temperature effect investigation",
+          "procedure": [
+            "Take three clean glass tumblers",
+            "Pour hot water in one, water at room temperature in second, ice-cold water in third",
+            "Drop small grain of potassium permanganate into each",
+            "Watch carefully and compare"
+          ],
+          "observation": "Water particles move faster in hot water compared to water at room temperature, and even slower in ice-cold water.",
+          "result": "Potassium permanganate spreads fastest in hot water, less quickly in water at room temperature, and slowest in ice-cold water.",
+          "conclusion": "Movement of particles increases when heat is provided.",
+          "task": "Try to depict it by drawing diagram."
+        },
+        "question": "How can we demonstrate movement of gas particles that cannot be seen with naked eye?",
+        "activity_7.9": {
+          "title": "Let us find out",
+          "materials": ["Incense stick"],
+          "procedure": ["Light incense stick in one corner of room", "Wait few minutes and observe"],
+          "question": "Do you notice fragrance from distance?"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "Diffusion"
+      }
+    },
+    {
+      "id": "hecu107_014",
+      "source": "hecu107.pdf",
+      "page": 14,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "activity_7.9_observation": "When incense stick is burnt in one corner of room, initially fragrance is felt only around incense stick. Shortly, you can smell fragrance throughout room.",
+        "explanation": "Particles of fragrance spread, filling entire room. This shows particles of air are moving constantly. Air particles hit particles of fragrance and help them spread throughout room.",
+        "realization": "Oh! Now I know why and how fragrance of perfume reaches us.",
+        "prompt": "Can you share few other real-life situations where you have experienced movement of gas particles?",
+        "ever_heard_of": {
+          "title": "Soap cleaning mechanism",
+          "content": "Particulate nature of matter plays crucial role in many everyday processes. Example: When we wash clothes stained with oil using soap, numerous soap particles surround oil particles on fabric. One end of soap particle attaches to oil, and other mixes with water, thus helping lift oil off and wash it away.",
+          "figure": "Fig. 7.15: Particles of soap help in cleaning"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "Practical applications"
+      }
+    },
+    {
+      "id": "hecu107_015",
+      "source": "hecu107.pdf",
+      "page": 15,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "chapter_summary": "Based on learnings, matter is made up of small particles held together by force of attraction.",
+        "key_relationships": [
+          "Strength of attractive forces depends on distance between particles",
+          "Distance depends on thermal (heat) energy of particles",
+          "Thermal energy determines physical state of matter"
+        ],
+        "state_explanations": {
+          "solid_state": "Thermal energy low, particles remain close, strong interparticle forces restrict motion to small vibrations",
+          "melting": "At melting point, thermal energy used to overcome attractive forces, allowing solid to change into liquid",
+          "liquid_state": "Particles move away from fixed positions, interparticle distance increases slightly, strength reduces allowing movement within limited space",
+          "gaseous_state": "Particles have enough energy to overcome forces of attraction, move freely in all directions"
+        },
+        "future_learning": "You will learn more about particles that constitute matter in higher grades.",
+        "wrap_up_summary": {
+          "title": "Particle nature of three states of matter",
+          "states": {
+            "solid": {
+              "interparticle_spacing": "minimum",
+              "packing": "closely packed",
+              "attraction": "maximum",
+              "movement": "negligible (only vibrations)"
+            },
+            "liquid": {
+              "interparticle_spacing": "little more than in solids",
+              "packing": "little loosely packed than in solids",
+              "attraction": "slightly weaker than in solids",
+              "movement": "restricted to limited space"
+            },
+            "gas": {
+              "interparticle_spacing": "maximum",
+              "packing": "free",
+              "attraction": "minimum (negligible)",
+              "movement": "in all available space"
+            }
+          }
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "key_concept": "States summary"
+      }
+    },
+    {
+      "id": "hecu107_016",
+      "source": "hecu107.pdf",
+      "page": 16,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "section": "Snapshots",
+        "key_points": [
+          "Matter is composed of extremely small particles",
+          "Particles are held together by interparticle forces of attractions",
+          "Interparticle attractions strongest in solids, little weaker in liquids, weakest in gases",
+          "Solids have fixed shape and size due to strong interparticle attraction, minimum interparticle space, and no free movement of constituent particles",
+          "Interparticle attraction in liquids slightly weaker than in solids, enabling particles to move within particular space with little more interparticle spacing. Therefore, liquids have definite volume but no fixed shape",
+          "Interparticle attractions in gases negligible, making particles completely free to move from one place to another with maximum interparticle space. Therefore, gases have no fixed shape and volume"
+        ],
+        "section": "Keep the curiosity alive",
+        "question_1": {
+          "type": "multiple_choice",
+          "question": "Primary difference between solids and liquids is that constituent particles are:",
+          "options": [
+            "closely packed in solids, while stationary in liquids",
+            "far apart in solids and have fixed position in liquids",
+            "always moving in solids and have fixed position in liquids",
+            "closely packed in solids and move past each other in liquids"
+          ]
+        },
+        "question_2": {
+          "type": "true_false_correction",
+          "instructions": "Which statements are true? Correct false statements.",
+          "statements": [
+            "Melting ice into water is example of transformation of solid into liquid",
+            "Melting process involves decrease in interparticle attractions during transformation",
+            "Solids have fixed shape and fixed volume",
+            "Interparticle interactions in solids very strong, and interparticle spaces very small",
+            "When we heat camphor in one corner of room, fragrance reaches all corners of room",
+            "On heating, we add energy to camphor, and energy is released as smell"
+          ]
+        },
+        "prompt": "Prepare some questions based on your learnings so far..."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "section": "Summary and exercises"
+      }
+    },
+    {
+      "id": "hecu107_017",
+      "source": "hecu107.pdf",
+      "page": 17,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "question_3": {
+          "type": "multiple_choice",
+          "question": "If we could remove all constituent particles from chair, what would happen?",
+          "options": [
+            "Nothing will change",
+            "Chair will weigh less due to lost particles",
+            "Nothing of chair will remain"
+          ],
+          "instruction": "Choose correct answer with justification."
+        },
+        "question_4": {
+          "type": "explanation",
+          "question": "Why do gases mix easily, while solids do not?"
+        },
+        "question_5": {
+          "type": "justification",
+          "question": "When spilled on table, milk in glass tumbler flows and spreads out, but glass tumbler stays in same shape. Justify this statement."
+        },
+        "question_6": {
+          "type": "diagrammatic",
+          "question": "Represent diagrammatically changes in arrangement of particles as ice melts and transforms into water vapour."
+        },
+        "question_7": {
+          "type": "drawing",
+          "question": "Draw picture representing particles present in: (i) Aluminium foil (ii) Glycerin (iii) Methane gas"
+        },
+        "question_8": {
+          "type": "matching",
+          "question": "Observe Fig. 7.16a which shows image of candle that was just extinguished after burning for some time. Identify different states of wax in figure and match them with Fig. 7.16b showing arrangement of particles."
+        },
+        "question_9": {
+          "type": "explanation",
+          "question": "Why does water in ocean taste salty, even though salt is not visible? Explain."
+        },
+        "question_10": {
+          "type": "analysis",
+          "question": "Grains of rice and rice flour take shape of container when placed in different jars. Are they solids or liquids? Explain."
+        },
+        "reflection_prompt": "Reflect on questions framed by your friends and try to answer..."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "section": "Exercises"
+      }
+    },
+    {
+      "id": "hecu107_018",
+      "source": "hecu107.pdf",
+      "page": 18,
+      "chapter": "Particulate Nature of Matter",
+      "chapter_number": 7,
+      "content": {
+        "section": "Discover, design, and debate",
+        "projects": [
+          {
+            "title": "Balloon experiment",
+            "description": "Fix balloon over neck of bottle and put bottle in hot water. Explore what will happen?"
+          },
+          {
+            "title": "Particle models",
+            "description": "Design and create simple models to represent particles of solids, liquids, and gases showing interparticle spacing using clay balls, beads, etc."
+          },
+          {
+            "title": "Role play/dance",
+            "description": "Pretend to be particles of solids, liquids, and gases at different temperatures—create and perform role play/dance showing particles in motion."
+          },
+          {
+            "title": "Debate",
+            "description": "Debate in class: 'Gases can spread and fill all available space'. Is this property of gases beneficial or harmful?"
+          }
+        ],
+        "a_step_further": {
+          "title": "Atoms and molecules",
+          "content": "Tiny particles that make up all matter are atoms and molecules. Example: iron made up of iron atoms, gold made up of gold atoms. Atoms of many elements like hydrogen, oxygen, sulfur not able to exist independently. In such cases, certain number of atoms of same element combine to form molecule. Example: two hydrogen atoms combine to form molecule of hydrogen. Water molecule made up of two hydrogen atoms and one oxygen atom. You will learn about atoms and molecules in higher grades."
+        },
+        "interdisciplinary_projects": {
+          "subjects": ["Society", "Science"],
+          "type": "Inter-disciplinary Projects"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Chemistry",
+        "section": "Projects"
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 18,
+    "textbook": "Curiosity - Grade 8 Science",
+    "chapter": "Particulate Nature of Matter",
+    "chapter_number": 7,
+    "pages_covered": "1-18",
+    "topics": ["States of Matter", "Particles", "Interparticle Forces", "Diffusion"],
+    "subjects": ["Chemistry"],
+    "format": "JSON for RAG implementation"
+  }
+}

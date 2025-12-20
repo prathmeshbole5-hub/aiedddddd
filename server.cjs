@@ -19,6 +19,13 @@ const path = require('path');
 // Load environment variables with enthusiasm!
 dotenv.config();
 
+// ==========================================
+// RAG SYSTEM INTEGRATION
+// ==========================================
+const { ragClient, ragWithFallback } = require('./rag-client.cjs');
+console.log('🤖 RAG System Client initialized!');
+// ==========================================
+
 const app = express();
 
 // ==========================================
@@ -547,7 +554,7 @@ app.post('/api/contact', async (req, res) => {
     }
 });
 
-// AI Quiz Generation endpoint
+// AI Quiz Generation endpoint with RAG integration
 app.post('/api/quiz', async (req, res) => {
     try {
         const { studentClass, subject, topic, language = 'English', numberOfQuestions = 5 } = req.body;
@@ -560,32 +567,74 @@ app.post('/api/quiz', async (req, res) => {
 
         console.log(`🧠 Generating quiz for class ${studentClass} on "${topic}" in ${subject} (${language}) with enthusiasm!`);
 
+        // Map language to code
+        const langCode = getLanguageCode(language);
+        
+        // Parse grade level from studentClass (e.g., "Class 8" -> 8)
+        const gradeLevel = parseInt(studentClass.toString().replace(/\D/g, '')) || 8;
+
+        // Get language display name for better prompt clarity
+        const languageDisplay = language === 'English' ? 'English' : language;
+        const langInstruction = language === 'English' ? '' : ` Write all questions and options in ${languageDisplay}.`;
+        
+        // Try RAG with fallback to LLM
+        const result = await ragWithFallback(
+            {
+                query: `Generate ${numberOfQuestions} NCERT-based multiple choice quiz questions for Class ${gradeLevel} ${subject} students on the topic "${topic}". Base all questions strictly on NCERT textbook curriculum content. Include exactly 4 options (A, B, C, D) per question and mark the correct answer. Questions should be grade-appropriate and curriculum-aligned.${langInstruction}`,
+                grade_level: gradeLevel,
+                language: langCode,
+                subject: subject,
+                temperature: 0.7,
+                max_sources: 5,
+                use_reranking: true,
+                prompt_type: 'quiz',
+                topic: topic,
+                num_questions: numberOfQuestions
+            },
+            async () => {
+                // Fallback: Use LLM directly
+                console.log('🔄 Using Fallback LLM for quiz generation');
+                if (process.env.GOOGLE_API_KEY || process.env.VITE_GOOGLE_API_KEY) {
+                    const prompt = createQuizPrompt(studentClass, subject, topic, language, numberOfQuestions);
+
+                    const geminiResult = await model.generateContent(`
+                        You are an AI assistant that generates educational quizzes. 
+                        Create a quiz with multiple-choice questions. 
+                        The output should be a JSON object with a 'title' and a 'questions' array. 
+                        Each question object should have 'question', 'options', and 'answer'.
+                        
+                        ${prompt}
+                        
+                        IMPORTANT: Return ONLY valid JSON without any markdown formatting or code blocks.
+                    `);
+
+                    const response = geminiResult.response;
+                    const text = response.text().replace(/```json|```/g, '').trim();
+                    return JSON.parse(text);
+                } else {
+                    return generateFallbackQuiz(studentClass, subject, topic, numberOfQuestions);
+                }
+            },
+            `QUIZ Generation (${subject} - ${topic})`
+        );
+
         let quiz;
-        try {
-            if (process.env.GOOGLE_API_KEY || process.env.VITE_GOOGLE_API_KEY) {
-                const prompt = createQuizPrompt(studentClass, subject, topic, language, numberOfQuestions);
-
-                const result = await model.generateContent(`
-                    You are an AI assistant that generates educational quizzes. 
-                    Create a quiz with multiple-choice questions. 
-                    The output should be a JSON object with a 'title' and a 'questions' array. 
-                    Each question object should have 'question', 'options', and 'answer'.
-                    
-                    ${prompt}
-                    
-                    IMPORTANT: Return ONLY valid JSON without any markdown formatting or code blocks.
-                `);
-
-                const response = result.response;
-                const text = response.text().replace(/```json|```/g, '').trim();
-                quiz = JSON.parse(text);
-            } else {
-                throw new Error('API key not configured');
-            }
-        } catch (aiError) {
-            console.error('Quiz generation AI Error:', aiError);
-            console.log('Using fallback quiz generation with enthusiasm...');
-            quiz = generateFallbackQuiz(studentClass, subject, topic, numberOfQuestions);
+        if (result.source === 'RAG') {
+            // Debug: Log RAG response format
+            console.log('📋 RAG Response (first 500 chars):', result.content.substring(0, 500));
+            
+            // Parse RAG response into quiz format
+            quiz = parseQuizFromRAG(result.content, topic, numberOfQuestions);
+            quiz._ragMetadata = {
+                source: 'RAG',
+                sources: result.sources,
+                confidence: result.metadata?.validation?.confidence
+            };
+        } else {
+            quiz = result.content;
+            quiz._ragMetadata = {
+                source: 'FALLBACK_LLM'
+            };
         }
 
         res.json(quiz);
@@ -638,7 +687,219 @@ function generateFallbackQuiz(studentClass, subject, topic, count = 5) {
     };
 }
 
-// Topic Content Generation endpoint for blackboard display
+// Helper: Parse quiz from RAG response
+function parseQuizFromRAG(ragResponse, topic, numberOfQuestions) {
+    try {
+        // Remove markdown code blocks if present
+        let cleanResponse = ragResponse.replace(/```json\s*/g, '').replace(/```\s*/g, '').trim();
+        
+        // Try to parse as JSON
+        const parsed = JSON.parse(cleanResponse);
+        if (parsed.title && parsed.questions && Array.isArray(parsed.questions)) {
+            // Validate that questions have proper structure
+            const validQuestions = parsed.questions.filter(q => 
+                q.question && 
+                Array.isArray(q.options) && 
+                q.options.length === 4 &&
+                q.answer &&
+                !q.options.includes("Option A") && // Exclude placeholder options
+                !q.options.includes("Option B")
+            );
+            
+            if (validQuestions.length > 0) {
+                return {
+                    title: parsed.title,
+                    questions: validQuestions.slice(0, numberOfQuestions)
+                };
+            }
+        }
+    } catch (e) {
+        console.log('⚠️ Failed to parse RAG response as JSON:', e.message);
+        // Continue to text parsing fallback
+    }
+
+    console.log('📝 Parsing quiz from text format...');
+    
+    // More robust parsing - handle inline options in question text
+    const questions = [];
+    
+    // First try: Look for **Question N:** patterns and extract everything until next question or end
+    const questionPattern = /\*\*Question \d+:\*\*\s*(.+?)(?=\*\*Question \d+:\*\*|$)/gis;
+    const questionMatches = [...ragResponse.matchAll(questionPattern)];
+    
+    if (questionMatches.length === 0) {
+        // Fallback: Split by double newline or numbered questions
+        const blocks = ragResponse.split(/\n\n+|\d+\.\s+/).filter(s => s.trim().length > 20);
+        
+        for (const block of blocks) {
+            const parsed = parseQuestionBlock(block);
+            if (parsed) questions.push(parsed);
+        }
+    } else {
+        for (const match of questionMatches) {
+            const parsed = parseQuestionBlock(match[1]);
+            if (parsed) questions.push(parsed);
+        }
+    }
+    
+    function parseQuestionBlock(block) {
+        block = block.trim();
+        
+        // Find where the question text ends (before first A) or B) pattern)
+        const optionsStartMatch = block.search(/\n?[A-D]\)\s/);
+        if (optionsStartMatch === -1) return null;
+        
+        const questionText = block.substring(0, optionsStartMatch).trim();
+        const optionsBlock = block.substring(optionsStartMatch);
+        
+        // Extract all options - match "A) text" until we hit next letter or end
+        const options = [];
+        const optionRegex = /([A-D])\)\s*(.+?)(?=\s*[A-D]\)|\*\*Correct|Correct answer|\n\n|$)/gs;
+        let match;
+        
+        while ((match = optionRegex.exec(optionsBlock)) !== null && options.length < 4) {
+            const optionText = match[2].trim();
+            if (optionText.length > 0) {
+                options.push(optionText);
+            }
+        }
+        
+        if (options.length < 4) return null;
+        
+        // Extract correct answer
+        const answerMatch = block.match(/\*\*Correct answer:\*\*\s*([A-D])\)|Correct answer:\s*([A-D])/i);
+        let correctAnswer = options[0]; // Default to first
+        
+        if (answerMatch) {
+            const letter = (answerMatch[1] || answerMatch[2]).toUpperCase();
+            const index = letter.charCodeAt(0) - 65;
+            correctAnswer = options[index] || options[0];
+        }
+        
+        return {
+            question: questionText,
+            options: options,
+            answer: correctAnswer
+        };
+    }
+
+    // If we successfully parsed questions, return them
+    if (questions.length > 0) {
+        console.log(`✅ Successfully parsed ${questions.length} questions from text format`);
+        return {
+            title: `Quiz on ${topic}`,
+            questions: questions.slice(0, numberOfQuestions)
+        };
+    }
+
+    // Last resort fallback - extract whatever we can
+    console.log('⚠️ Using last resort fallback parsing');
+    const fallbackQuestions = [];
+    const contentChunks = ragResponse.split(/[.!?]+/).filter(s => s.trim().length > 20);
+    
+    for (let i = 0; i < Math.min(numberOfQuestions, contentChunks.length); i++) {
+        fallbackQuestions.push({
+            question: `Based on the content: ${contentChunks[i].trim()}`,
+            options: ["Option A", "Option B", "Option C", "Option D"],
+            answer: "Option A"
+        });
+    }
+
+    return {
+        title: `Quiz on ${topic}`,
+        questions: fallbackQuestions
+    };
+}
+
+// Helper: Get language code from name
+function getLanguageCode(languageName) {
+    const languageMap = {
+        'Assamese': 'as', 'Bengali': 'bn', 'Bodo': 'brx', 'Dogri': 'doi',
+        'Gujarati': 'gu', 'Hindi': 'hi', 'Kannada': 'kn', 'Kashmiri': 'ks',
+        'Konkani': 'kok', 'Maithili': 'mai', 'Malayalam': 'ml', 'Manipuri': 'mni',
+        'Marathi': 'mr', 'Nepali': 'ne', 'Odia': 'or', 'Punjabi': 'pa',
+        'Sanskrit': 'sa', 'Santali': 'sat', 'Sindhi': 'sd', 'Tamil': 'ta',
+        'Telugu': 'te', 'Urdu': 'ur', 'English': 'en'
+    };
+    
+    return languageMap[languageName] || 
+           Object.keys(languageMap).find(key => key.toLowerCase() === languageName.toLowerCase()) ||
+           'en';
+}
+
+// Helper: Parse topic content from RAG response
+function parseTopicContentFromRAG(ragResponse, topic) {
+    try {
+        // Try to parse as JSON first
+        const parsed = JSON.parse(ragResponse);
+        if (parsed.title || parsed.definition) {
+            return {
+                title: parsed.title || topic,
+                definition: parsed.definition || '',
+                keyPoints: parsed.keyPoints || parsed.key_points || [],
+                formula: parsed.formula || '',
+                diagram: parsed.diagram || '',
+                examples: parsed.examples || [],
+                funFact: parsed.funFact || parsed.fun_fact || ''
+            };
+        }
+    } catch (e) {
+        // Not JSON, parse from text
+    }
+
+    // Extract structured content from text
+    const lines = ragResponse.split('\n').filter(l => l.trim());
+    const content = {
+        title: topic,
+        definition: '',
+        keyPoints: [],
+        formula: '',
+        diagram: '',
+        examples: [],
+        funFact: ''
+    };
+
+    let currentSection = 'definition';
+    
+    for (const line of lines) {
+        const trimmed = line.trim();
+        
+        if (trimmed.match(/^(Definition|What is)/i)) {
+            currentSection = 'definition';
+            content.definition = trimmed.replace(/^(Definition|What is)[:\s]*/i, '');
+        } else if (trimmed.match(/^(Key Points?|Important Points?)/i)) {
+            currentSection = 'keyPoints';
+        } else if (trimmed.match(/^(Formula|Equation)/i)) {
+            currentSection = 'formula';
+            content.formula = trimmed.replace(/^(Formula|Equation)[:\s]*/i, '');
+        } else if (trimmed.match(/^(Example|For example)/i)) {
+            currentSection = 'examples';
+            const example = trimmed.replace(/^(Example|For example)[:\s\d.]*/i, '');
+            if (example) content.examples.push(example);
+        } else if (trimmed.match(/^(Fun Fact|Did you know|Interesting)/i)) {
+            currentSection = 'funFact';
+            content.funFact = trimmed.replace(/^(Fun Fact|Did you know|Interesting)[:\s]*/i, '');
+        } else if (trimmed.match(/^[\-\*•]\s/) && currentSection === 'keyPoints') {
+            content.keyPoints.push(trimmed.replace(/^[\-\*•]\s*/, ''));
+        } else if (trimmed.match(/^\d+[\.)]\s/) && currentSection === 'keyPoints') {
+            content.keyPoints.push(trimmed.replace(/^\d+[\.)]\s*/, ''));
+        } else if (currentSection === 'definition' && !content.definition) {
+            content.definition = trimmed;
+        }
+    }
+
+    // Ensure we have at least some content
+    if (!content.definition && lines.length > 0) {
+        content.definition = lines[0];
+    }
+    if (content.keyPoints.length === 0 && lines.length > 1) {
+        content.keyPoints = lines.slice(1, 6);
+    }
+
+    return content;
+}
+
+// Topic Content Generation endpoint for blackboard display with RAG integration
 app.post('/api/generate-topic-content', async (req, res) => {
     try {
         const { topic, gradeLevel, language = 'English' } = req.body;
@@ -685,12 +946,25 @@ app.post('/api/generate-topic-content', async (req, res) => {
 
         console.log(`📚 Generating educational content for "${topic}" (Grade ${gradeLevel}) in ${language}!`);
 
-        let content;
-        // Use mapped language name for content generation
-        const effectiveLanguage = languageName;
-        try {
-            if (process.env.GOOGLE_API_KEY || process.env.VITE_GOOGLE_API_KEY) {
-                const prompt = `
+        // Parse grade level
+        const grade = parseInt(gradeLevel?.toString().replace(/\D/g, '')) || 8;
+        const langCode = getLanguageCode(languageName);
+
+        // Try RAG with fallback to LLM
+        const result = await ragWithFallback(
+            {
+                query: `Explain the concept of "${topic}" using NCERT Class ${grade} curriculum content. Include the NCERT textbook definition, key points from the curriculum, relevant formulas or diagrams mentioned in textbooks, practical examples suitable for Indian students, and an interesting fact. Structure the explanation according to NCERT teaching standards.`,
+                grade_level: grade,
+                language: langCode,
+                subject: 'Science',
+                temperature: 0.7,
+                use_reranking: true
+            },
+            async () => {
+                // Fallback: Use LLM directly
+                const effectiveLanguage = languageName;
+                if (process.env.GOOGLE_API_KEY || process.env.VITE_GOOGLE_API_KEY) {
+                    const prompt = `
 You are an educational content generator for Indian students. Generate comprehensive, clear educational content about "${topic}" for grade ${gradeLevel} students.
 
 TARGET LANGUAGE: ${effectiveLanguage}
@@ -721,13 +995,37 @@ Focus on:
 IMPORTANT: Return ONLY valid JSON without any markdown formatting or code blocks.
 `;
 
-                const result = await model.generateContent(prompt);
-                const response = result.response;
-                const text = response.text().replace(/```json|```/g, '').trim();
-                content = JSON.parse(text);
-            } else {
-                throw new Error('API key not configured');
-            }
+                    const geminiResult = await model.generateContent(prompt);
+                    const response = geminiResult.response;
+                    const text = response.text().replace(/```json|```/g, '').trim();
+                    return JSON.parse(text);
+                } else {
+                    throw new Error('API key not configured');
+                }
+            },
+            `TOPIC Content (${topic})`
+        );
+
+        let content;
+        if (result.source === 'RAG') {
+            // Parse RAG response into structured content
+            content = parseTopicContentFromRAG(result.content, topic);
+            content._ragMetadata = {
+                source: 'RAG',
+                sources: result.sources,
+                confidence: result.metadata?.validation?.confidence
+            };
+        } else {
+            content = result.content;
+            content._ragMetadata = {
+                source: 'FALLBACK_LLM'
+            };
+        }
+
+        // Fallback generation moved to catch block
+        let fallbackUsed = false;
+        try {
+            // Content already set above
         } catch (aiError) {
             console.error('Topic content generation AI Error:', aiError);
             if (!process.env.GOOGLE_API_KEY && !process.env.VITE_GOOGLE_API_KEY) {
@@ -1265,7 +1563,7 @@ io.on('connection', (socket) => {
     });
 });
 
-// Feynman Mirror Endpoint
+// Feynman Mirror Endpoint with RAG integration
 app.post('/api/feynman-evaluate', async (req, res) => {
     try {
         const { audioText, currentTopic, language = 'en', previousQuestion } = req.body;
@@ -1275,6 +1573,21 @@ app.post('/api/feynman-evaluate', async (req, res) => {
         }
 
         console.log(`🎤 Feynman Evaluation: "${audioText}" on topic "${currentTopic}"`);
+
+        // Try RAG for fact-checking the explanation
+        const ragQuery = `Is this explanation correct: "${audioText}" about ${currentTopic}`;
+        const ragCheck = await ragWithFallback(
+            {
+                query: ragQuery,
+                language: language,
+                max_sources: 3,
+                temperature: 0.3  // Lower temperature for fact-checking
+            },
+            async () => {
+                return null;  // Will use LLM directly below
+            },
+            `FEYNMAN Fact-Check (${currentTopic})`
+        );
 
         let responseData;
         try {
@@ -1292,9 +1605,16 @@ app.post('/api/feynman-evaluate', async (req, res) => {
                     `;
                 }
 
+                // Add RAG fact-check context if available
+                let factCheckContext = '';
+                if (ragCheck.source === 'RAG' && ragCheck.content) {
+                    factCheckContext = `\n                    FACT-CHECK FROM CURRICULUM: ${ragCheck.content.substring(0, 500)}
+                    Use this to verify if the user's explanation is accurate according to the curriculum.`;
+                }
+
                 const prompt = `
                 You are a curious 10-year-old child (Avatar) listening to a teacher (User).
-                ${promptContext}
+                ${promptContext}${factCheckContext}
                 The User just said: "${audioText}".
 
                 1. Evaluate response:
@@ -1364,12 +1684,32 @@ const logError = (msg, err) => {
 
 app.post('/api/debate-start', async (req, res) => {
     try {
-        const { topic } = req.body;
+        const { topic, grade = 8 } = req.body;
         console.log(`Starting debate on: ${topic}`);
+
+        // Try RAG to get factual background on the topic
+        const result = await ragWithFallback(
+            {
+                query: `Provide a balanced overview of ${topic} with key facts and perspectives`,
+                grade_level: grade,
+                language: 'en',
+                temperature: 0.6
+            },
+            async () => {
+                return null;  // Will use LLM directly below
+            },
+            `DEBATE Background (${topic})`
+        );
+
+        let topicContext = '';
+        if (result.source === 'RAG' && result.content) {
+            topicContext = `\n        CURRICULUM FACTS ABOUT THIS TOPIC: ${result.content.substring(0, 800)}
+        Use these facts to make evidence-based arguments.`;
+        }
 
         const prompt = `
         You are a skilled, polite, but firm Devil's Advocate debater.
-        The user wants to debate the topic: "${topic}".
+        The user wants to debate the topic: "${topic}".${topicContext}
         
         Your Goal:
         1. Immediately take the OPPOSITE stance to the user (or the controversial stance).
@@ -1398,8 +1738,8 @@ app.post('/api/debate-start', async (req, res) => {
             }
         };
 
-        const result = await model.generateContent(prompt);
-        const response = await result.response;
+        const geminiResult = await model.generateContent(prompt);
+        const response = await geminiResult.response;
         const text = response.text();
 
         console.log("AI Debate Response (Raw):", text);
@@ -2053,7 +2393,7 @@ app.get('/api/leaderboard', async (req, res) => {
     try {
         // Find top 10 users sorted by totalXP descending
         // If DB is empty, return mock data for immediate UI feedback
-        let leaderboard = await UserScore.find().sort({ totalXP: -1 }).limit(10);
+        let leaderboard = UserScore ? await UserScore.find().sort({ totalXP: -1 }).limit(10) : [];
 
         if (leaderboard.length === 0) {
             // Mock data for "happy" UI

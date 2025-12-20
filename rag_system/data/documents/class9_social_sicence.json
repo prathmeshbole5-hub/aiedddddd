@@ -1,0 +1,1194 @@
+{
+    "Chapters": [
+        {
+            "chapter_number": "1",
+            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+            "topics": [
+                {
+                    "topic": "Overview",
+                    "content": "What is democracy? What are its features? This chapter builds on a simple definition of democracy. Step by step, we work out the meaning of the terms involved in this definition. The aim here is to understand clearly the bare minimum features of a democratic form of government. After going through this chapter we should be able to distinguish a democratic form of government from a non-democratic government. Towards the end of this chapter, we step beyond this minimal objective and introduce a broader idea of democracy.\nDemocracy is the most prevalent form of government in the world today and it is expanding to more countries. But why is it so? What makes it better than other forms of government? That is the second big question that we take up in this chapter.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1",
+                            "section_title": "Overview",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class 9",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "What is Democracy?",
+                    "content": "You have already read about different forms of government. On the basis of your understanding of democracy so far, mentioning a few examples write down some common features of:\n■ Democratic governments\n■ Non-democratic governments\n\nWhy define democracy?\nBefore we proceed further, let us first take note of an objection by Merry. She does not like this way of defining democracy and wants to ask some basic questions.\nHer teacher Matilda Lyngdoh responds to her questions, as other classmates join the discussion:\nMerry: Ma'am, I don't like this idea. First we spend time discussing democracy and then we want to find out the meaning of democracy. I mean logically shouldn't we have approached it the other way round? Shouldn't the meaning have come first and then the example?\nLyngdoh Madam: I can see your point. But that is not how we reason in everyday life. We use words like pen, rain or love. Do we wait to have a definition of these words before we use them? Come to think of it, do we have clear definition of these words? It is only by using a word that we understand its meaning.\nMerry: But then why do we need definitions at all?\nLyngdoh Madam: We need a definition only when we come across a difficulty in the use of a word. We need a definition of rain only when we wish to distinguish it from, say, drizzle or cloudburst. The same is true for democracy. We need a clear definition only because people use it for different purposes, because very different kinds of governments call themselves democracy.\nRibiang: But why do we need to work on a definition? The other day you quoted Abraham Lincoln to us: \"Democracy is government of the people, by the people and for the people\". We in Meghalaya always ruled ourselves. That is accepted by everyone. Why do we need to change that?\nLyngdoh Madam: I am not saying we need to change it. I too find this definition very beautiful.\nBut we don't know if this is the best way of defining unless we think about it ourselves. We must not accept something just because it is famous, just because everyone accepts it.\nYolanda: Ma'am, can I suggest something? We don't need to look for any definition. I read somewhere that the word democracy comes from a Greek word 'Demokratia'. In Greek 'demos' means people and 'kratia' means rule. So democracy is rule by the people. This is the correct meaning. Where is the need to debate?\nLyngdoh Madam: That is also a very helpful way of thinking about this matter. I would just say that this does not always work. A word does not remain tied to its origin. Just think of computers. Originally they were used for computing, that is to say calculating, very difficult mathematical sums. These were very powerful calculators. But nowadays very few people use computers for computing sums. They use it for writing, for designing, for listening to music and for watching films. Words remain the same but their meaning can change with time. In that case it is not very useful to look at the origins of a word.\nMerry: Ma'am, so basically what you are saying is that there is no shortcut to our thinking about the matter ourselves. We have to think about its meaning and evolve a definition.\nLyngdoh Madam: You got me right. Let us get on with it now.\n\nA simple definition\nLet us get back to our discussion on similarities and differences among governments that are called democracies. One simple factor common to all democracies is: the government is chosen by the people. We could thus start with a simple definition: democracy is a form of government in which the rulers are elected by the people.\nThis is a useful starting point. This definition allows us to separate democracy from forms of government that are clearly not democratic. The army rulers of Myanmar were not elected by the people. Those who happened to be in control of the army became the rulers of the country. People had no say in this decision. Dictators like Pinochet (Chile) are not elected by the people. This also applies to monarchies. The kings of Saudi Arabia rule not because the people have chosen them to do so but because they happen to be born into the royal family.\nThis simple definition is not adequate. It reminds us that democracy is people's rule. But if we use this definition in an unthinking manner, we would end up calling almost every government that holds an election a democracy. That would be very misleading. As we shall find out in Chapter 3, every government in contemporary world wants to be called a democracy, even if it is not so. That is why we need to carefully distinguish between a government that is a democracy and one that pretends to be one. We can do so by understanding each word in this definition carefully and spelling out the features of a democratic government.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.1",
+                            "section_title": "WHAT IS DEMOCRACY?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class 9",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory|definition",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Features of Democracy",
+                    "content": "We have started with a simple definition that democracy is a form of government in which the rulers are elected by the people. This raises many questions:\n■Who are the rulers in this definition? Which officials must be elected for any government to be called a democracy? Which decisions may be taken by non-elected officials in a democracy?\n■ What kind of election constitutes a democratic election? What conditions must be fulfilled for an election to be considered democratic?\n■ Who are the people who can elect the rulers or get elected as rulers? Should this include every citizen on an equal basis? Can a democracy deny some citizens this right?\n■ Finally, what kind of a form of government is democracy? Can elected rulers do whatever they want in a democracy? Or must a democratic government function with some limits? Is it necessary for a democracy to respect some rights of the citizens?\n\nLet us consider each of these questions with the help of some examples.\n\nMajor decisions by elected leaders\nIn Pakistan, General Pervez Musharraf led a military coup in October 1999. He overthrew a democratically elected government and declared himself the 'Chief Executive' of the country. Later he changed his designation to President and in 2002 held a referendum in the country that granted him a five-year extension. Pakistani media, human rights organisations and democracy activists said that the referendum was based on malpractices and fraud. In August 2002 he issued a 'Legal Framework Order' that amended the Constitution of Pakistan. According to this Order, the President can dismiss the national and provincial assemblies. The work of the civilian cabinet is supervised by a National Security Council which is dominated by military officers. After passing this law, elections were held to the national and provincial assemblies. So Pakistan has had elections, elected representatives have some powers. But the final power rested with military officers and General Musharraf himself.\nClearly, there are many reasons why Pakistan under General Musharraf should not be called a democracy. But let us focus on one of these. Can we say that the rulers are elected by the people in Pakistan? Not quite. People may have elected their representatives to the national and provincial assemblies but those elected representatives were not really the rulers. They cannot take the final decisions. The power to take final decision rested with army officials and with General Musharraf, and none of them were elected by the people. This happens in many dictatorships and monarchies. They formally have an elected parliament and government but the real power is with those who are not elected.\nIn a few countries, the real power was with some external powers and not with locally elected representatives. This cannot be called people's rule.\nThis gives us the first feature. In a democracy the final decision-making power must rest with those elected by the people.\n\nFree and fair electoral competition\nIn China, elections are regularly held after every five years for electing the country's parliament, called Quanguo Renmin Daibiao Dahui (National People's Congress). The National People's Congress has the power to appoint the President of the country. It has nearly 3,000 members elected from all over China. Some members are elected by the army. Before contesting elections, a candidate needs the approval of the Chinese Communist Party. Only those who are members of the Chinese Communist Party or eight smaller parties allied to it were allowed to contest elections held in 2002-03. The government is always formed by the Communist Party.\nSince its independence in 1930, Mexico holds elections after every six years to elect its President. The country has never been under a military or dictator's rule. But until 2000 every election was won by a party called PRI (Institutional Revolutionary Party). Opposition parties did contest elections, but never managed to win. The PRI was known to use many dirty tricks to win elections. All those who were employed in government offices had to attend its party meetings. Teachers of government schools used to force parents to vote for the PRI. Media largely ignored the activities of opposition political parties except to criticise them. Sometimes the polling booths were shifted from one place to another in the last minute, which made it difficult for people to cast their votes. The PRI spent a large sum of money in the campaign for its candidates. Should we consider the elections described above as examples of people electing their rulers? Reading these examples we get a sense that we cannot. There are many problems here. In China the elections do not offer the people any serious choice. They have to choose the ruling party and the candidates approved by it. Can we call this a choice? In the Mexican example, people seemed to really have a choice but in practice they had no choice. There was no way the ruling party could be defeated, even if people were against it. These are not fair elections.\nWe can thus add a second feature to our understanding of democracy. Holding elections of any kind is not sufficient. The elections must offer a real choice between political alternatives. And it should be possible for people to use this choice to remove the existing rulers, if they wish so. So, a democracy must be based on a free and fair election where those currently in power have a fair chance of losing. We shall find out more about a democratic election in Chapter 3.\n\nOne person, one vote, one value\nEarlier, we read about how the struggle for democracy was linked to the demand for universal adult franchise. This principle has now come to be accepted almost all over the world. Yet there are many instances of denial of equal right to vote.\n■ Until 2015, in Saudi Arabia women did not have the right to vote.\n■ Estonia has made its citizenship rules in such a way that people belonging to Russian minority find it difficult to get the right to vote.\n■ In Fiji, the electoral system is such that the vote of an indigenous Fiji has more value than that of an Indian-Fijian.\nDemocracy is based on a fundamental principle of political equality. That gives us the third feature of democracy: in a democracy, each adult citizen must have one vote and each vote must have one value. We shall read more about it in Chapter 3.\n\nRule of law and respect for rights\nZimbabwe attained independence from White minority rule in 1980. Since then the country has been ruled by ZANU-PF, the party that led the freedom struggle. Its leader, Robert Mugabe, ruled the country since independence. Elections were held regularly and always won by ZANU-PF. President Mugabe was popular but also used unfair practices in elections. Over the years his government changed the constitution several times to increase the powers of the President and make him less accountable. Opposition party workers were harassed and their meeting disrupted. Public protests and demonstrations against the government were declared illegal. There was a law that limited the right to criticise the President. Television and radio were controlled by the government and gave only the ruling party's version. There were independent newspapers but the government harassed those journalists who went against it. The government ignored some court judgments that went against it and pressurised judges. He was forced out of office in 2017.\nThe example of Zimbabwe shows that popular approval of the rulers is necessary in a democracy, but it is not sufficient. Popular governments can be undemocratic. Popular leaders can be autocratic. If we wish to assess a democracy, it is important to look at the elections. But it is equally important to look before and after the elections. There should be sufficient room for normal political activity, including political opposition, in the period before elections. This requires that the state should respect some basic rights of the citizen. They should be free to think, to have opinions, to express these in public, to form associations, to protest and take other political actions. Everyone should be equal in the eyes of law. These rights must be protected by an independent judiciary whose orders are obeyed by everyone. We shall read more about these rights in Chapter 5.\nSimilarly, there are some conditions that apply to the way a government is run after the elections. A democratic government cannot do whatever it likes, simply because it has won an election. It has to respect some basic rules. In particular it has to respect some guarantees to the minorities. Every major decision has to go through a series of consultations. Every office bearer has certain rights and responsibilities assigned by the constitution and the law. Each of these is accountable not only to the people but also to other independent officials. We shall read more about this in Chapter 4.\nBoth these aspects give us the fourth and final feature of democracy: a democratic government rules within limits set by constitutional law and citizens' rights.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.2",
+                            "section_title": "FEATURES OF DEMOCRACY",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class 9",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory|definition",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Broader Meanings of Democracy",
+                    "content": "In this chapter we have considered the meaning of democracy in a limited and descriptive sense. We have understood democracy as a form of government. This way of defining democracy helps us to identify a clear set of minimal features that a democracy must have. The most common form that democracy takes in our times is that of a representative democracy. You have already read about this in the previous classes. In the countries we call democracy, all the people do not rule. A majority is allowed to take decisions on behalf of all the people. Even the majority does not rule directly. The majority of people rule through their elected representatives. This become necessary because:\n■ Modern democracies involve such a large number of people that it is physically impossible for them to sit together and take a collective decision.\n■ Even if they could, the citizen does not have the time, the desire or the skills to take part in all the decisions.\nThis gives us a clear but minimal understanding of democracy. This clarity helps us to distinguish democracies from non-democracies. But it does not allow us to distinguish between a democracy and a good democracy. It does not allow us to see the operation of democracy beyond government. For this we need to turn to broader meanings of democracy.\nSometimes we use democracy for organisations other than the government. Just read these statements:\n■ “We are a very democratic family. Whenever a decision has to be taken, we all sit down and arrive at a consensus. My opinion matters as much as my father's.”\n■ \"I don't like teachers who do not allow students to speak and ask questions in the class. I would like to have teachers with democratic temperament.\"\n■ \"One leader and his family members decide everything in this party. How can they talk of democracy?\"\nThese ways of using the word democracy go back to its basic sense of a method of taking decisions. A democratic decision involves consultation with and consent of all those who are affected by that decision. Those who are not powerful have the same say in taking the decision as those who are powerful. This can apply to a government or a family or any other organisation. Thus democracy is also a principle that can be applied to any sphere of life.\nSometimes we use the word democracy not to describe any existing government but to set up an ideal standard that all democracies must aim to become:\n■ \"True democracy will come to this country only when no one goes hungry to bed.\"\n■ \"In a democracy every citizen must be able to play equal role in decision making. For this you don't need just an equal right to vote. Every citizen needs to have equal information, basic education, equal resources and a lot of commitment.\"\nIf we take these ideals seriously, then no country in the world is a democracy. Yet an understanding of democracy as an ideal reminds us of why we value democracy. It enables us to judge an existing democracy and identify its weaknesses. It helps us to distinguish between a minimal democracy and a good democracy.\nIn this book we do not deal much with this expanded notion of democracy. Our focus here is with some core institutional features of democracy as a form of government. Next year you will read more about a democratic society and ways of evaluating our democracy. At this stage we just need to note that democracy can apply to many spheres of life and that democracy can take many forms. There can be various ways of taking decisions in a democratic manner, as long as the basic principle of consultation on an equal basis is accepted. The most common form of democracy in today's world is rule through people's elected representatives. We shall read more about that in Chapter 3. But if the community is small, there can be other ways of taking democratic decisions. All the people can sit together and take decisions directly. This is how Gram Sabha should work in a village. Can you think of some other democratic ways of decision making?",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.4",
+                            "section_title": "BROADER MEANINGS OF DEMOCRACY",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class 9",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory|definition",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "chapter_number": "2",
+            "chapter_title": "Constitutional Design",
+            "topics": [
+                {
+                    "section_number": "2.1",
+                    "section_title": "Democratic Constitution in South Africa",
+                    "content": "Apartheid was the name of a system of racial discrimination unique to South Africa. The white Europeans imposed this system on South Africa. During the seventeenth and eighteenth centuries, the trading companies from Europe occupied it with arms and force, in the way they occupied India. But unlike India, a large number of 'whites' had settled in South Africa and became the local rulers. The system of apartheid divided the people and labelled them on the basis of their skin colour. The native people of South Africa are black in colour. They made up about three-fourth of the population and were called ‘blacks'. Besides these two groups, there were people of mixed races who were called 'coloured' and people who migrated from India. The white rulers treated all non-whites as inferiors. The non-whites did not have voting rights. The apartheid system was particularly oppressive for the blacks. They were forbidden from living in white areas. They could work in white areas only if they had a permit. Trains, buses, taxis, hotels, hospitals, schools and colleges, libraries, cinema halls, theatres, beaches, swimming pools, public toilets, were all separate for the whites and blacks. This was called segregation. They could not even visit the churches where the whites worshipped. Blacks could not form associations or protest against the terrible treatment. Since 1950, the blacks, coloured and Indians fought against the apartheid system. They launched protest marches and strikes. The African National Congress (ANC) was the umbrella organisation that led the struggle against the policies of segregation. This included many workers' unions and the Communist Party. Many sensitive whites also joined the ANC to oppose apartheid and played a leading role in this struggle. Several countries denounced apartheid as unjust and racist. But the white racist government continued to rule by detaining, torturing and killing thousands of black and coloured people. As protests and struggles against apartheid had increased, the government realised that they could no longer keep the blacks under their rule through repression. The white regime changed its policies. Discriminatory laws were repealed. Ban on political parties and restrictions on the media were lifted. After 28 years of imprisonment, Nelson Mandela walked out of the jail as a free man. Finally, at the midnight of 26 April 1994, the new national flag of the Republic of South Africa was unfurled marking the newly born democracy in the world. The apartheid government came to an end, paving way for the formation of a multi-racial government. Historical enemies succeeded in negotiating a peaceful transition from apartheid to democracy exactly because we were prepared to accept the inherent capacity for goodness in the other. My wish is that South Africans never give up on the belief in goodness, that they cherish that faith in human beings is the cornerstone of our democracy. After the emergence of the new democratic South Africa, black leaders appealed to fellow blacks to forgive the whites for the atrocities they had committed while in power. They said let us build a new South Africa based on equality of all races and men and women, on democratic values, social justice and human rights. The party that ruled through oppression and brutal killings and the party that led the freedom struggle sat together to draw up a common constitution. After two years of discussion and debate they came out with one of the finest constitutions the world has ever had. This constitution gave to its citizens the most extensive rights available in any country. Together, they decided that in the search for a solution to the problems, nobody should be excluded, no one should be treated as a demon. They agreed that everybody should become part of the solution, whatever they might have done or represented in the past. The preamble to the South African Constitution sums up this spirit. The South African constitution inspires democrats all over the world. A state denounced by the entire world till 1994 as the most undemocratic one is now seen as a model of democracy. What made this change possible was the determination of the people of South Africa to work together, to transform bitter experiences into the binding glue of a rainbow nation. Speaking on the South African Constitution, Mandela said: 'The Constitution of South Africa speaks of both the past and the future. On the one hand, it is a solemn pact in which we, as South Africans, declare to one another that we shall never permit a repetition of our racist, brutal and repressive past. But it is more than that. It is also a charter for the transformation of our country into one which is truly shared by all its people — a country which in the fullest sense belongs to all of us, black and white, women and men.'",
+                    "figure_table_number": "Figure 2.1, Figure 2.2"
+                },
+                {
+                    "section_number": "2.2",
+                    "section_title": "Why do we need a Constitution?",
+                    "content": "The South African example is a good way to understand why we need a constitution and what do constitutions do. The oppressor and the oppressed in this new democracy were planning to live together as equals. It was not going to be easy for them to trust each other. They had their fears. They wanted to safeguard their interests. The black majority was keen to ensure that the democratic principle of majority rule was not compromised. They wanted substantial social and economic rights. The white minority was keen to protect its privileges and property. After long negotiations both parties agreed to a compromise. The whites agreed to the principle of majority rule and that of one person one vote. They also agreed to accept some basic rights for the poor and the workers. The blacks agreed that majority rule would not be absolute. They agreed that the majority would not take away the property of the white minority. This compromise was not easy. How was this compromise going to be implemented? Even if they managed to trust each other, what was the guarantee that this trust will not be broken in future? The only way to build and maintain trust in such a situation is to write down some rules of the game that everyone would abide by. These rules lay down how the rulers are to be chosen in future. These rules also determine what the elected governments are empowered to do and what they cannot do. Finally these rules decide the rights of the citizen. These rules will work only if the winner cannot change them very easily. This is what the South Africans did. They agreed on some basic rules. They also agreed that these rules will be supreme, that no government will be able to ignore these. This set of basic rules is called a constitution. Thus, the constitution of a country is a set of written rules that are accepted by all people living together in a country. Constitution is the supreme law that determines the relationship among people living in a territory (called citizens) and also the relationship between the people and government. A constitution does many things: First, it generates a degree of trust and coordination that is necessary for different kind of people to live together; Second, it specifies how the government will be constituted, who will have power to take which decisions; Third, it lays down limits on the powers of the government and tells us what the rights of the citizens are; and Fourth, it expresses the aspirations of the people about creating a good society. All countries that have constitutions are not necessarily democratic. But all countries that are democratic will have constitutions. After the War of Independence against Great Britain, the Americans gave themselves a constitution. After the Revolution, the French people approved a democratic constitution. Since then it has become a practice in all democracies to have a written constitution. Any association needs to have its constitution. It could be a club in your area, a cooperative society or a political party, they all need a constitution.",
+                    "figure_table_number": ""
+                },
+                {
+                    "section_number": "2.3",
+                    "section_title": "Making of the Indian Constitution",
+                    "content": "Like South Africa, India's Constitution was also drawn up under very difficult circumstances. The making of the constitution for a huge and diverse country like India was not an easy affair. At that time the people of India were emerging from the status of subjects to that of citizens. The country was born through a partition on the basis of religious differences. This was a traumatic experience for the people of India and Pakistan. Atleast ten lakh people were killed on both sides of the border in partition related violence. There was another problem. The British had left it to the rulers of the princely states to decide whether they wanted to merge with India or with Pakistan or remain independent. The merger of these princely states was a difficult and uncertain task. When the constitution was being written, the future of the country did not look as secure as it does today. The makers of the constitution had anxieties about the present and the future of the country. Despite all these difficulties, there was one big advantage for the makers of the Indian Constitution. Unlike South Africa, they did not have to create a consensus about what a democratic India should look like. Much of this consensus had evolved during the freedom struggle. Our national movement was not merely a struggle against a foreign rule. It was also a struggle to rejuvenate our country and to transform our society and politics. There were sharp differences of opinion within the freedom struggle about the path India should take after Independence. Such differences exist even today. Yet some basic ideas had come to be accepted by almost everyone. As far back as in 1928, Motilal Nehru and eight other Congress leaders drafted a constitution for India. In 1931, the resolution at the Karachi session of the Indian National Congress dwelt on how independent India's constitution should look like. Both these documents were committed to the inclusion of universal adult franchise, right to freedom and equality and to protecting the rights of minorities in the constitution of independent India. Thus some basic values were accepted by all leaders much before the Constituent Assembly met to deliberate on the Constitution. The familiarity with political institutions of colonial rule also helped develop an agreement over the institutional design. The British rule had given voting rights only to a few. On that basis the British had introduced very weak legislatures. Elections were held in 1937 to Provincial Legislatures and Ministries all over British India. These were not fully democratic governments. But the experience gained by Indians in the working of the legislative institutions proved to be very useful for the country in setting up its own institutions and working in them. That is why the Indian constitution adopted many institutional details and procedures from colonial laws like the Government of India Act, 1935. Years of thinking and deliberation on the framework of the constitution had another benefit. Our leaders gained confidence to learn from other countries, but on our own terms. Many of our leaders were inspired by the ideals of French Revolution, the practice of parliamentary democracy in Britain and the Bill of Rights in the US. The socialist revolution in Russia had inspired many Indians to think of shaping a system based on social and economic equality. Yet they were not simply imitating what others had done. At each step they were questioning whether these things suited our country. All these factors contributed to the making of our Constitution. The Constituent Assembly Who, then, were the makers of the Indian Constitution? You will find here very brief sketch of some of the leaders who played an important role in making the Constitution. The drafting of the document called the constitution was done by an assembly of elected representatives called the Constituent Assembly. Elections to the Constituent Assembly were held in July 1946. Its first meeting was held in December 1946. Soon after, the country was divided into India and Pakistan. The Constituent Assembly was also divided into the Constituent Assembly of India and that of Pakistan. The Constituent Assembly that wrote the Indian constitution had 299 members. The Assembly adopted the Constitution on 26 November 1949 but it came into effect on 26 January 1950. To mark this day we celebrate January 26 as Republic Day every year. Why should we accept the Constitution made by this Assembly more than seven decades ago? We have already noted one reason above. The Constitution does not reflect the views of its members alone. It expresses a broad consensus of its time. Many countries of the world have had to rewrite their Constitution afresh because the basic rules were not acceptable to all major social groups or political parties. In some other countries, the Constitution exists as a mere piece of paper. No one actually follows it. The experience of our Constitution is different. Over the last half a century, several groups have questioned some provisions of the Constitution. But no large social group or political party has ever questioned the legitimacy of the Constitution itself. This is an unusual achievement for any constitution. The second reason for accepting the Constitution is that the Constituent Assembly represented the people of India. There was no universal adult franchise at that time. So the Constituent Assembly could not have been chosen directly by all the people of India. It was elected mainly by the members of the existing Provincial Legislatures that we mentioned above. This ensured a fair geographical share of members from all the regions of the country. The Assembly was dominated by the Indian National Congress, the party that led India's freedom struggle. But the Congress itself included a variety of political groups and opinions. The Assembly had many members who did not agree with the Congress. In social terms too, the Assembly represented members from different language groups, castes, classes, religions and occupations. Even if the Constituent Assembly was elected by universal adult franchise, its composition would not have been very different. Finally, the manner in which the Constituent Assembly worked gives sanctity to the Constitution. The Constituent Assembly worked in a systematic, open and consensual manner. First some basic principles were decided and agreed upon. Then a Drafting Committee chaired by Dr. B.R. Ambedkar prepared a draft constitution for discussion. Several rounds of thorough discussion took place on the Draft Constitution, clause by clause. More than two thousand amendments were considered. The members deliberated for 114 days spread over three years. Every document presented and every word spoken in the Constituent Assembly has been recorded and preserved. These are called ‘Constituent Assembly Debates'. When printed, these debates are 12 bulky volumes! These debates provide the rationale behind every provision of the Constitution. These are used to interpret the meaning of the Constitution.",
+                    "figure_table_number": "Figure 2.3, Figure 2.4, Figure 2.5, Figure 2.6, Figure 2.7, Figure 2.8, Figure 2.9"
+                },
+                {
+                    "section_number": "2.4",
+                    "section_title": "Guiding Values of the Indian Constitution",
+                    "content": "Values that inspired and guided the freedom struggle and were in turn nurtured by it, formed the foundation for India's democracy. These values are embedded in the Preamble of the Indian Constitution. They guide all the articles of the Indian Constitution. The Constitution begins with a short statement of its basic values. This is called the Preamble to the constitution. Taking inspiration from American model, most countries in the contemporary world have chosen to begin their constitutions with a preamble. WE, THE PEOPLE OF INDIA, having solemnly resolved to constitute India into a SOVEREIGN, SOCIALIST, SECULAR DEMOCRATIC REPUBLIC and to secure to all its citizens: JUSTICE, social, economic and political; LIBERTY of thought, expression, belief, faith and worship; EQUALITY of status and of opportunity; and to promote among them all FRATERNITY assuring the dignity of the individual and the unity and integrity of the Nation; IN OUR CONSTITUENT ASSEMBLY this twenty-sixth day of November, 1949, do HEREBY ADOPT, ENACT AND GIVE TO OURSELVES THIS CONSTITUTION. The Preamble of the Constitution reads like a poem on democracy. It contains the philosophy on which the entire Constitution has been built. It provides a standard to examine and evaluate any law and action of government, to find out whether it is good or bad. It is the soul of the Indian Constitution. SOVEREIGN: People have supreme right to make decisions on internal as well as external matters. No external power can dictate the government of India. SOCIALIST: Wealth is generated socially and should be shared equally by society. Government should regulate the ownership of land and industry to reduce socio-economic inequalities. SECULAR: Citizens have complete freedom to follow any religion. But there is no official religion. Government treats all religious beliefs and practices with equal respect. DEMOCRATIC: A form of government where people enjoy equal political rights, elect their rulers and hold them accountable. The government is run according to some basic rules. REPUBLIC: The head of the state is an elected person and not a hereditary position. JUSTICE: Citizens cannot be discriminated on the grounds of caste, religion and gender. Social inequalities have to be reduced. Government should work for the welfare of all, especially of the disadvantaged groups. LIBERTY: There are no unreasonable restrictions on the citizens in what they think, how they wish to express their thoughts and the way they wish to follow up their thoughts in action. EQUALITY: All are equal before the law. The traditional social inequalities have to be ended. The government should ensure equal opportunity for all. FRATERNITY: All of us should behave as if we are members of the same family. No one should treat a fellow citizen as inferior.",
+                    "figure_table_number": "Figure 2.10, Figure 2.11"
+                },
+                {
+                    "section_number": "",
+                    "section_title": "Institutional design",
+                    "content": "A constitution is not merely a statement of values and philosophy. As we noted above, a constitution is mainly about embodying these values into institutional arrangements. Much of the document called Constitution of India is about these arrangements. It is a very long and detailed document. Therefore it needs to be amended quite regularly to keep it updated. Those who crafted the Indian Constitution felt that it has to be in accordance with people's aspirations and changes in society. They did not see it as a sacred, static and unalterable law. So, they made provisions to incorporate changes from time to time. These changes are called constitutional amendments. The Constitution describes the institutional arrangements in a very legal language. If you read the Constitution for the first time, it can be quite difficult to understand. Yet the basic institutional design is not very difficult to understand. Like any Constitution, the Indian Constitution lays down a procedure for choosing persons to govern the country. It defines who will have how much power to take which decisions. And it puts limits to what the government can do by providing some rights to the citizen that cannot be violated. The remaining three chapters in this book are about these three aspects of the working of Indian constitution. We shall look at some key constitutional provisions in each chapter and understand how they work in democratic politics. But this textbook will not cover all the salient features of the institutional design in the Indian Constitution. Some other aspects will be covered in your textbook next year.",
+                    "figure_table_number": ""
+                }
+            ],
+            "metadata_of_chapter": {
+                "educational_context": {
+                    "grade": "9",
+                    "subject": "Social Science",
+                    "curriculum_board": "NCERT",
+                    "chapter_number": "2",
+                    "chapter_title": "Constitutional Design"
+                },
+                "source_information": {
+                    "ncert": {
+                        "source": "NCERT",
+                        "book_title": "Social Science Textbook Class 9",
+                        "publisher": "NCERT",
+                        "language": "English",
+                        "content_type": "theory|definition",
+                        "exercise_type": ""
+                    }
+                }
+            }
+        },
+        {
+            "chapter_number": "3",
+            "chapter_title": "Electoral Politics",
+            "topics": [
+                {
+                    "section_title": "OVERVIEW",
+                    "content": "In Chapter 1 we have seen that in a democracy it is neither possible nor necessary for people to govern directly. The most common form of democracy in our times is for the people to govern through their representatives. In this chapter we will look at how these representatives are elected. We begin by understanding why elections are necessary and useful in a democracy. We try to understand how electoral competition among parties serves the people. We then go on to ask what makes an election democratic. The basic idea here is to distinguish democratic elections from non-democratic elections.\nThe rest of the chapter tries to assess elections in India in the light of this yardstick. We take a look at each stage of elections, from the drawing of boundaries of different constituencies to the declaration of results. At each stage we ask what should happen and what does happen in elections. Towards the end of the chapter, we turn to an assessment of whether elections in India are free and fair. Here we also examine the role of the Election Commission in ensuring free and fair elections.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.0",
+                            "section_title": "OVERVIEW",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "Assembly Election in Haryana",
+                    "content": "The time is after midnight. An expectant crowd sitting for the past five hours in a chowk of the town is waiting for its leader to come. The organisers assure and reassure the crowd that he would be here any moment. The crowd stands up whenever a passing vehicle comes that way. It arouses hopes that he has come.\nThe leader is Mr. Devi Lal, chief of the Haryana Sangharsh Samiti, who was to address a meeting in Karnal on Thursday night. The 76-year-old leader, is a very busy man these days. His day starts at 8 a.m. and ends after 11 p.m. he had already addressed nine election meetings since morning... been constantly addressing public meetings for the past 23 months and preparing for this election.\nThis newspaper report is about the State assembly election in Haryana in 1987. The State had been ruled by a Congress party led government since 1982. Chaudhary Devi Lal, then an opposition leader, led a movement called 'Nyaya Yudh' (Struggle for Justice) and formed a new party, Lok Dal. His party joined other opposition parties to form a front against the Congress in the elections. In the election campaign, Devi Lal said that if his party won the elections, his government would waive the loans of farmers and small businessmen. He promised that this would be the first action of his government.\nThe people were unhappy with the existing government. They were also attracted by Devi Lal's promise. So, when elections were held, they voted overwhelmingly in favour of Lok Dal and its allies. Lok Dal and its partners won 76 out of 90 seats in the State Assembly. Lok Dal alone won 60 seats and thus had a clear majority in the Assembly. The Congress could win only 5 seats.\nOnce the election results were announced, the sitting Chief Minister resigned. The newly elected Members of Legislative Assembly (MLAs) of Lok Dal chose Devi Lal as their leader. The Governor invited Devi Lal to be the new Chief Minister. Three days after the election results were declared, he became the Chief Minister. As soon as he became the Chief Minister, his Government issued a Government Order waiving the outstanding loans of small farmers, agricultural labourers and small businessmen. His party ruled the State for four years. The next elections were held in 1991. But this time his party did not win popular support. The Congress won the election and formed the government.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.1",
+                            "section_title": "Why Elections?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "example",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "Why do we need elections?",
+                    "content": "Elections take place regularly in any democracy. There are more than one hundred countries in the world in which elections take place to choose people's representatives. We also read that elections are held in many countries that are not democratic.\nBut why do we need elections? Let us try to imagine a democracy without elections. A rule of the people is possible without any elections if all the people can sit together everyday and take all the decisions. But as we have already seen in Chapter 1, this is not possible in any large community. Nor is it possible for everyone to have the time and knowledge to take decisions on all matters. Therefore in most democracies people rule through their representatives.\nIs there a democratic way of selecting representatives without elections? Let us think of a place where representatives are selected on the basis of age and experience. Or a place where they are chosen on the basis of education or knowledge. There could be some difficulty in deciding on who is more experienced or knowledgable. But let us say the people can resolve these difficulties. Clearly, such a place does not require elections.\nBut can we call this place a democracy? How do we find out if the people like their representatives or not? How do we ensure that these representatives rule as per the wishes of the people? How to make sure that those who the people don't like do not remain their representatives? This requires a mechanism by which people can choose their representatives at regular intervals and change them if they wish to do so. This mechanism is called election. Therefore, elections are considered essential in our times for any representative democracy.\nIn an election the voters make many choices:\n■ They can choose who will make laws for them.\n■ They can choose who will form the government and take major decisions.\n■ They can choose the party whose policies will guide the government and law making.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.1",
+                            "section_title": "Why Elections?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "What makes an election democratic?",
+                    "content": "Elections can be held in many ways. All democratic countries hold elections. But most non-democratic countries also hold some kind of elections. How do we distinguish democratic elections from any other election? We have discussed this question briefly in Chapter 1. We discussed many examples of countries where elections are held but they can't really be called democratic elections. Let us recall what we learnt there and start with a simple list of the minimum conditions of a democratic election:\n■ First, everyone should be able to choose. This means that everyone should have one vote and every vote should have equal value.\n■ Second, there should be something to choose from. Parties and candidates should be free to contest elections and should offer some real choice to the voters.\n■ Third, the choice should be offered at regular intervals. Elections must be held regularly after every few years.\n■ Fourth, the candidate preferred by the people should get elected.\n■ Fifth, elections should be conducted in a free and fair manner where people can choose as they really wish.\nThese might look like very simple and easy conditions. But there are many countries where these are not fulfilled. In this chapter we will apply these conditions to the elections held in our own country to see if we can call these democratic elections.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.1",
+                            "section_title": "Why Elections?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "Is it good to have political competition?",
+                    "content": "Elections are thus all about political competition. This competition takes various forms. The most obvious form is the competition among political parties. At the constituency level, it takes the form of competition among several candidates. If there is no competition, elections will become pointless.\nBut is it good to have political competition? Clearly, an electoral competition has many demerits. It creates a sense of disunity and ‘factionalism' in every locality. You would have heard of people complaining of ‘party-politics' in your locality. Different political parties and leaders often level allegations against one another. Parties and candidates often use dirty tricks to win elections. Some people say that this pressure to win electoral fights does not allow sensible long-term policies to be formulated. Some good people who may wish to serve the country do not enter this arena. They do not like the idea of being dragged into unhealthy competition.\nOur Constitution makers were aware of these problems. Yet they opted for free competition in elections as the way to select our future leaders. They did so because this system works better in the long run. In an ideal world all political leaders know what is good for the people and are motivated only by a desire to serve them. Political competition is not necessary in such an ideal world. But that is not what happens in real life. Political leaders all over the world, like all other professionals, are motivated by a desire to advance their political careers. They want to remain in power or get power and positions for themselves.They may wish to serve the people as well, but it is risky to depend entirely on their sense of duty. Besides even when they wish to serve the people, they may not know what is required to do so, or their ideas may not match what the people really want.\nHow do we deal with this real life situation? One way is to try and improve the knowledge and character of political leaders. The other and more realistic way is to set up a system where political leaders are rewarded for serving the people and punished for not doing so. Who decides this reward or punishment? The simple answer is: the people. This is what electoral competition does. Regular electoral competition provides incentives to political parties and leaders. They know that if they raise issues that people want to be raised, their popularity and chances of victory will increase in the next elections. But if they fail to satisfy the voters with their work they will not be able to win again.\nSo if a political party is motivated only by desire to be in power, even then it will be forced to serve the people. This is a bit like the way market works. Even if a shopkeeper is interested only in his profit, he is forced to give good service to the customers. If he does not, the customer will go to some other shop. Similarly, political competition may cause divisions and some ugliness, but it finally helps to force political parties and leaders to serve the people.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.1",
+                            "section_title": "Why Elections?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "WHAT IS OUR SYSTEM OF ELECTIONS?",
+                    "content": "Can we say that Indian elections are democratic? To answer this question, let us take a look at how elections are held in India. Lok Sabha and Vidhan Sabha (Assembly) elections are held regularly after every five years. After five years the term of all the elected representatives comes to an end. The Lok Sabha or Vidhan Sabha stands 'dissolved'. Elections are held in all constituencies at the same time, either on the same day or within a few days. This is called a general election. Sometimes election is held only for one constitutency to fill the vacancy caused by death or resignation of a member. This is called a by-election. In this chapter we will focus on general elections.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.2",
+                            "section_title": "What is Our System of Elections?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "Electoral constituencies",
+                    "content": "You read about the people of Haryana electing 90 MLAs. You may have wondered how they did that. Did every person in Haryana vote for all the 90 MLAs? You perhaps know that this is not the case. In our country we follow an area based system of representation. The country is divided into different areas for purposes of elections. These areas are called electoral constituencies. The voters who live in an area elect one representative.\nFor Lok Sabha elections, the country is divided into 543 constituencies. The representative elected from each constituency is called a Member of Parliament or an MP. One of the features of a democratic election is that every vote should have equal value. That is why our Constitution requires that each constituency should have a roughly equal population living within it.\nSimilarly, each state is divided into a specific number of Assembly constituencies. In this case, the elected representative is called the Member of Legislative Assembly or an MLA. Each Parliamentary constituency has within it several assembly constituencies. The same principle applies for Panchayat and Municipal elections. Each village or town is divided into several 'wards' that are like constituencies. Each ward elects one member of the village or the urban local body. Sometimes these constituencies are counted as 'seats', for each constituency represents one seat in the assembly. When we say that 'Lok Dal won 60 seats' in Haryana, it means that candidates of Lok Dal won in 60 assembly constituencies in the state and thus Lok Dal had 60 MLAs in the state assembly.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.2",
+                            "section_title": "What is Our System of Elections?",
+                            "figure_table_number": "Figure 3.1, Figure 3.2"
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory|figure",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "Reserved Constituencies",
+                    "content": "Our Constitution entitles every citizen to elect her/his representative and to be elected as a representative. The Constitution makers, however, were worried that in an open electoral competition, certain weaker sections may not stand a good chance to get elected to the Lok Sabha and the state Legislative Assemblies. They may not have the required resources, education and contacts to contest and win elections against others. Those who are influential and resourceful may prevent them from winning elections. If that happens, our Parliament and Assemblies would be deprived of the voice of a significant section of our population. That would make our democracy less representative and less democratic.\nSo, the makers of our Constitution thought of a special system of reserved constituencies for the weaker sections. Some constituencies are reserved for people who belong to the Scheduled Castes [SC] and Scheduled Tribes [ST]. In a reserved constituency only someone who belongs to the Scheduled Castes can stand for election. Similarly only those belonging to the Scheduled Tribes can contest an election from a constituency reserved for ST. Currently, in the Lok Sabha, 84 seats are reserved for the Scheduled Castes and 47 for the Scheduled Tribes (as on 26 January 2019). This number is in proportion to their share in the total population. Thus the reserved seats for SC and ST do not take away the legitimate share of any other social group.\nThis system of reservation was extended later to other weaker sections at the district and local level. In many states, seats in rural (panchayat) and urban (municipalities and corporations) local bodies are now reserved for Other Backward Classes (OBC) as well. However, the proportion of seats reserved varies from state to state. Similarly, one-third of the seats are reserved in rural and urban local bodies for women candidates.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.2",
+                            "section_title": "What is Our System of Elections?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "Voters’ list",
+                    "content": "Once the constituencies are decided, the next step is to decide who can and who cannot vote. This decision cannot be left to anyone till the last day. In a democratic election, the list of those who are eligible to vote is prepared much before the election and given to everyone. This list is officially called the Electoral Roll and is commonly known as the Voters' List.\nThis is an important step for it is linked to the first condition of a democratic election: everyone should get an equal opportunity to choose representatives. Earlier, we read about the principle of universal adult franchise. In practice it means that everyone should have one vote and each vote should have equal value. No one should be denied the right to vote without a good reason. Different citizens differ from one another in many ways: some are rich, some are poor; some are highly educated, some are not so educated or not educated at all; some are kind, others are not so kind. But all of them are human beings with their own needs and views. That is why all of them deserve to have an equal say in decisions that affect them.\nIn our country, all the citizens aged 18 years and above can vote in an election. Every citizen has the right to vote, regardless of his or her caste, religion or gender. Some criminals and persons with unsound mind can be denied the right to vote, but only in rare situations. It is the responsibility of the government to get the names of all the eligible voters put on the voters' list. As new persons attain voting age names are added to the voters' list. Names of those who move out of a place or those who are dead are deleted. A complete revision of the list takes place every five years. This is done to ensure that it remains up to date.\nIn the last few years a new system of Election Photo Identity Card [EPIC] has been introduced. The government has tried to give this card to every person on the voters list. The voters are required to carry this card when they go out to vote, so that no one can vote for someone else. But the card is not yet compulsory for voting. For voting, the voters can show many other proofs of identity like the ration card or the driving licence.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.2",
+                            "section_title": "What is Our System of Elections?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "Nomination of candidates",
+                    "content": "We noted above that in a democratic election people should have a real choice. This happens only when there are almost no restrictions on anyone to contest an election. This is what our system provides. Anyone who can be a voter can also become a candidate in elections. The only difference is that in order to be a candidate the minimum age is 25 years, while it is only 18 years for being a voter. There are some other restrictions on criminals etc. but these apply in very extreme cases. Political parties nominate their candidates who get the party symbol and support. Party's nomination is often called party ‘ticket'.\nEvery person who wishes to contest an election has to fill a 'nomination form' and give some money as 'security deposit'.\nRecently, a new system of declaration has been introduced on direction from the Supreme Court. Every candidate has to make a legal declaration, giving full details of :\n■ Serious criminal cases pending against the candidate;\n■ Details of the assets and liabilities of the candidate and his or her family; and\n■ Educational qualifications of the candidate.\nThis information has to be made public. This provides an opportunity to the voters to make their decision on the basis of the information provided by the candidates.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.2",
+                            "section_title": "What is Our System of Elections?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "Educational qualifications for candidates",
+                    "content": "Why is there no educational qualification for holding such an important position when some kind of educational qualification is needed for any other job in the country?\n■ Educational qualifications are not relevant to all kinds of jobs. The relevant qualification for selection to the Indian cricket team, for example, is not the attainment of educational degrees but the ability to play cricket well. Similarly the relevant qualification for being an MLA or an MP is the ability to understand people's concerns, problems and to represent their interests. Whether they can do so or not is examined by lakhs of examiners — their voters — after every five years.\n■ Even if education was relevant, it should be left to the people to decide how much importance they give to educational qualifications.\n■ In our country putting an educational qualification would go against the spirit of democracy for yet another reason. It would mean depriving a majority of the country's citizens the right to contest elections. If, for example, a graduate degree like B.A., B.Com or B.Sc was made compulsory for candidates, more than 90 per cent of the citizens will become ineligible to contest elections.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.2",
+                            "section_title": "What is Our System of Elections?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "Election Result in Gulbarga",
+                    "content": "Let us go back to our example of Gulbarga. In 2014, a total of 8 candidates contested elections in that constituency. The total eligible voters were 17.21 lakhs. Of these 9.98 lakh voters had cast their votes. The candidate of the Congress party, Mallikarjun Kharge secured about 5.07 lakh votes. This was 50.82 percent of the total votes polled. But since he had secured more votes than anyone else, he was declared elected a Member of Parliament from Gulbarga Lok Sabha constituency.\nElection Result of Gulbarga constituency, GENERAL ELECTION TO LOK SABHA, 2014\nCANDIDATE\nPARTY\nVOTES POLLED\n% OF VOTES\nD.G. Sagar\nJD(S)\n15690\n1.57\nMallikarjun Kharge\nINC\n507193\n50.82\nDanni Mahadev B.\nBSP\n11428\n1.14\nRevunaik Belamagi\nBJP\n432460\n43.33\nB.T. Lalitha Naik\nAAAP\n9074\n0.91\nS.M. Sharma\nSUCI\n4943\n0.50\nShankar Jadhav\nBHPP\n2877\n0.29\nRamu\nIND\n4085\n0.41\nNone of the Above\nNOTA\n9888\n0.99\nEarlier the voters used to indicate who they wanted to vote for by putting a stamp on the ballot paper. A ballot paper is a sheet of paper on which the names of the contesting candidates along with party name and symbols are listed. Nowadays electronic voting machines (EVM) are used to record votes. The machine shows the names of the candidates and the party symbols. Independent candidates too have their own symbols, allotted by election commission. All that the voter has to do is to press the button against the name of the candidate she wants to give her vote.\nOnce the polling is over, all the EVMs are sealed and taken to a secure place. A few days later, on a fixed date, all the EVMs from a constituency are opened and the votes secured by each candidate are counted. The agents of all candidates are present there to ensure that the counting is done properly. The candidate who secures the highest number of votes from a constituency is declared elected. In a general election, usually the counting of votes in all the constituencies takes place at the same time, on the same day. Television channels, radio and newspapers report this event. Within a few hours of counting, all the results are declared and it becomes clear as to who will form the next government.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.2",
+                            "section_title": "What is Our System of Elections?",
+                            "figure_table_number": "Table 3.1"
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "example|theory|table",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "WHAT MAKES ELECTIONS IN INDIA DEMOCRATIC?",
+                    "content": "We get to read a lot about unfair practices in elections. Newspapers and television reports often refer to such allegations. Most of these reports are about the following:\n■ Inclusion of false names and exclusion of genuine names in the voters' list;\n■ Misuse of government facilities and officials by the ruling party;\n■ Excessive use of money by rich candidates and big parties; and\n■ Intimidation of voters and rigging on the polling day.\nMany of these reports are correct. We feel unhappy when we read or see such reports. But fortunately they are not on such a scale so as to defeat the very purpose of elections. This becomes clear if we ask a basic question: Can a party win an election and come to power not because it has popular support but through electoral malpractices? This is a vital question. Let us carefully examine various aspects of this question.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.3",
+                            "section_title": "What Makes Elections in India Democratic?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "Independent Election Commission",
+                    "content": "One simple way of checking whether elections are fair or not is to look at who conducts the elections. Are they independent of the government? Or can the government or the ruling party influence or pressurise them? Do they have enough powers to be able to conduct free and fair elections? Do they actually use these powers?\nThe answer to all these questions is quite positive for our country. In our country elections are conducted by an independent and very powerful Election Commission (EC). It enjoys the same kind of independence that the judiciary enjoys. The Chief Election Commissioner (CEC) is appointed by the President of India. But once appointed, the Chief Election Commissioner is not answerable to the President or the government. Even if the ruling party or the government does not like what the Commission does, it is virtually impossible for it to remove the CEC. Very few election commissions in the world have such wide-ranging powers as the Election Commission of India.\n■ EC takes decisions on every aspect of conduct and control of elections from the announcement of elections to the declaration of results.\n■ It implements the Code of Conduct and punishes any candidate or party that violates it.\n■ During the election period, the EC can order the government to follow some guidelines, to prevent use and misuse of governmental power to enhance its chances to win elections, or to transfer some government officials.\n■ When on election duty, government officers work under the control of the EC and not the government.\nIn the last 25 years or so, the Election Commission has begun to exercise all its powers and even expand them. It is very common now for the Election Commission to reprimand the government and administration for their lapses. When election officials come to the opinion that polling was not fair in some booths or even an entire constituency, they order a repoll. The ruling parties often do not like what the EC does. But they have to obey. This would not have happened if the EC was not independent and powerful.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.3",
+                            "section_title": "What Makes Elections in India Democratic?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "Popular participation",
+                    "content": "Another way to check the quality of the election process is to see whether people participate in it with enthusiasm. If the election process is not free or fair, people will not continue to participate in the exercise. Now, read these charts and draw some conclusions about participation in India:\n1 People's participation in election is usually measured by voter turnout figures. Turnout indicates the per cent of eligible voters who actually cast their vote. Over the last fifty years, the turnout in Europe and North America has declined. In India the turnout has either remained stable or actually gone up.\n2 In India the poor, illiterate and underprivileged people vote in larger proportion as compared to the rich and privileged sections. This is in contrast to western democracies. For example in the United States of America, poor people, African Americans and Hispanics vote much less than the rich and the white people.\n3 Common people in India attach a lot of importance to elections. They feel that through elections they can bring pressure on political parties to adopt policies and programmes favourable to them. They also feel that their vote matters in the way things are run in the country.\n4 The interest of voters in election-related activities has been increasing over the years. During the 2004 elections, more than one-third voters took part in a campaign-related activities. More than half of the people identified themselves as being close to one or the other political party. One out of every seven voters is a member of a political party.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.3",
+                            "section_title": "What Makes Elections in India Democratic?",
+                            "figure_table_number": "Figure 3.3, Figure 3.4, Figure 3.5"
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory|figure",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "Acceptance of election outcome",
+                    "content": "One final test of the free and fairness of election has in the outcome itself. If elections are not free or fair, the outcome always favours the powerful. In such a situation, the ruling parties do not lose elections. Usually, the losing party does not accept the outcome of a rigged election.\nThe outcome of India's elections speaks for itself:\n■ The ruling parties routinely lose elections in India both at the national and state level. In fact in every two out of the three elections held in the last 25 years, the ruling party lost.\n■ In the US, an incumbent or 'sitting' elected representative rarely loses an election. In India about half of the sitting MPs or MLAs lose elections.\n■ Candidates who are known to have spent a lot of money on 'buying votes' and those with known criminal connections often lose elections.\n■ Barring very few disputed elections, the electoral outcomes are usually accepted as 'people's verdict' by the defeated party.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.3",
+                            "section_title": "What Makes Elections in India Democratic?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "section_title": "Challenges to free and fair elections",
+                    "content": "All this leads to a simple conclusion: elections in India are basically free and fair. The party that wins an election and forms government does so because people have chosen it over its rivals. This may not be true for every constituency. A few candidates may win purely on the basis of money power and unfair means. But the overall verdict of a general election still reflects popular preference. There are very few exceptions to this rule in the last 60 years in our country. This is what makes Indian elections democratic.\nYet the picture looks different if we ask deeper questions: Are people's preferences based on real knowledge? Are the voters getting a real choice? Is election really level playing field for everyone? Can an ordinary citizen hope to win elections?\n■ Candidates and parties with a lot of money may not be sure of their victory but they do enjoy a big and unfair advantage over smaller parties and independents.\n■ In some parts of the country, candidates with criminal connection have been able to push others out of the electoral race and to secure a ‘ticket' from major parties.\n■ Some families tend to dominate political parties; tickets are distributed to relatives from these families.\n■ Very often elections offer little choice to ordinary citizens, for both the major parties are quite similar to each other both in policies and practice.\n■ Smaller parties and independent candidates suffer a huge disadvantage compared to bigger parties.\nThese challenges exist not just in India but also in many established democracies. These deeper issues are a matter of concern for those who believe in democracy. That is why citizens, social activists and organisations have been demanding reforms in our electoral system. Can you think of some reforms? What can an ordinary citizen do to face these challenges?",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "3",
+                            "chapter_title": "Electoral Politics",
+                            "section_number": "3.3",
+                            "section_title": "What Makes Elections in India Democratic?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics - Class IX",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "chapter_number": "4",
+            "chapter_title": "WORKING OF INSTITUTIONS",
+            "topics": [
+                {
+                    "topic": "OVERVIEW",
+                    "content": "Democracy is not just about people electing their rulers. In a democracy the rulers have to follow some rules and procedures. They have to work with and within institutions. This chapter is about the working of such institutions in a democracy. We try to understand this by looking at the manner in which major decisions are taken and implemented in our country. We also look at how disputes regarding these decisions are resolved. In this process we come across three institutions that play a key role in major decisions – legislature, executive and judiciary.\nYou have already read something about these institutions in earlier classes. Here we shall quickly summarise those and move on to asking larger questions. In the case of each institution we ask: What does this institution do? How is this institution connected to other institutions? What makes its functioning more or less democratic? The basic objective here is to understand how all these institutions together carry on the work of government. Sometimes we compare these with similar institutions in other democracies. In this chapter we take our examples from the working of the national level government called Central Government, Union Government, or just Government of India. While reading this chapter, you can think of and discuss examples from the working of the government in your state.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Sicence",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "4",
+                            "chapter_title": "WORKING OF INSTITUTIONS",
+                            "section_number": "4",
+                            "section_title": "OVERVIEW",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Social Sicence_Textbook_Class_9",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "How is a Major Policy Decision Taken?",
+                    "content": "On August 13, 1990, the Government of India issued an Order. It was called an Office Memorandum. Like all government orders, it had a number and is known by that: O. M. No. 36012/31/90-Est (SCT), dated 13.8.1990. The Joint Secretary, an officer in the Department of Personnel and Training in the Ministry of Personnel, Public Grievances and Pensions, signed the Order. It was quite short, barely one page. It looked like any ordinary circular or notice that you may have seen in school. The government issues hundreds of orders every day on different matters. But this one was very important and became a source of controversy for several years. Let us see how the decision was taken and what happened later.\n\nThis Order announced a major policy decision. It said that 27 per cent of the vacancies in civil posts and services under the Government of India are reserved for the Socially and Educationally Backward Classes (SEBC). SEBC is another name for all those people who belong to castes that are considered backward by the government. The benefit of job reservation was till then available only to Scheduled Castes and Scheduled Tribes. Now a new third category called SEBC was introduced. Only persons who belong to backward classes were eligible for this quota of 27 per cent jobs. Others could not compete for these jobs.\n\nThis Office Memorandum was the culmination of a long chain of events. The Government of India had appointed the Second Backward Classes Commission in 1979. It was headed by B.P. Mandal. Hence it was popularly called the Mandal Commission. It was asked to determine the criteria to identify the socially and educationally backward classes in India and recommend steps to be taken for their advancement. The Commission gave its Report in 1980 and made many recommendations. One of these was that 27 per cent of government jobs be reserved for the socially and educationally backward classes.\nThe Report and recommendations were discussed in the Parliament. For several years, many parliamentarians and parties kept demanding the implementation of the Commission's recommendations. Then came the Lok Sabha election of 1989. In its election manifesto, the Janata Dal promised that if voted to power, it would implement the Mandal Commission report. The Janata Dal did form the government after this election. Its leader V. P. Singh became the Prime Minister. Several developments took place after that:\n■ The President of India in his address to the Parliament announced the intention of the government to implement the recommendations of the Mandal Commission.\n■ On 6 August 1990, the Union Cabinet took a formal decision to implement the recommendations.\n■ Next day Prime Minister V.P. Singh informed the Parliament about this decision through a statement in both the Houses of Parliament.\n■ The decision of the Cabinet was sent to the Department of Personnel and Training. The senior officers of the Department drafted an order in line with the Cabinet decision and took the minister's approval. An officer signed the order on behalf of the Union Government. This was how O.M. No. 36012/31/90 was born on 13 August 1990.\nFor the next few months, this was the most hotly debated issue in the country. Newspapers and magazines were full of different views and opinions on this issue. It led to widespread protests and counter-protests, some of which were violent. People reacted strongly because this decision affected thousands of job opportunities. Some felt that existence of inequalities among people of different castes in India necessitated job reservations. They felt, this would give a fair opportunity to those communities who so far had not adequately been represented in government employment.\nOthers felt that this was unfair as it would deny equality of opportunity to those who did not belong to backward communities. They would be denied jobs even though they could be more qualified. Some felt that this would perpetuate caste feelings among people and hamper national unity. In this chapter we won't discuss whether the decision was good or not. We only take this example to understand how major decisions are taken and implemented in the country.\nWho resolved this dispute? You know that the Supreme Court and the High Courts in India settle disputes arising out of governmental decisions. Some persons and associations opposed to this order filed a number of cases in the courts. They appealed to the courts to declare the order invalid and stop its implementation. The Supreme Court of India bunched all these cases together. This case was known as the 'Indira Sawhney and others Vs Union of India case'. Eleven judges of the Supreme Court heard arguments of both sides. By a majority, the Supreme Court judges in 1992 declared that this order of the Government of India was valid. At the same time the Supreme Court asked the government to modify its original order. It said that well-to-do persons among the backward classes should be excluded from getting the benefit of reservation. Accordingly, the Department of Personnel and Training issued another Office Memorandum on 8 September 1993. The dispute thus came to an end and this policy has been followed since then.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Sicence",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "4",
+                            "chapter_title": "WORKING OF INSTITUTIONS",
+                            "section_number": "4.1",
+                            "section_title": "How is a Major Policy Decision Taken?",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Social Sicence_Textbook_Class_9",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory|example",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "The Decision Makers",
+                    "content": "Who decided to issue this Memorandum? Clearly, such a big decision could not have been taken by the person who signed that document. The officer was merely implementing the instructions given by the Minister of Personnel, Public Grievances and Pensions, of which the Department was a part. We can guess that such a major decision would have involved other major functionaries in our country. You have already read in the previous class about some of them. Let us go over some of the main points that you covered then:\n■ President is the head of the state and is the highest formal authority in the country.\n■ Prime Minister is the head of the government and actually exercises all governmental powers. He takes most of the decisions in the Cabinet meetings.\n■ Parliament consists of the President and two Houses, Lok Sabha and Rajya Sabha. The Prime Minister must have the support of a majority of Lok Sabha members.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Sicence",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "4",
+                            "chapter_title": "WORKING OF INSTITUTIONS",
+                            "section_number": "4.1",
+                            "section_title": "The Decision Makers",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Social Sicence_Textbook_Class_9",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Need for Political Institutions",
+                    "content": "We have seen one example of how the government works. Governing a country involves various such activities. For example, the government is responsible for ensuring security to the citizens and providing facilities for education and health to all. It collects taxes and spends the money thus raised on administration, defence and development programmes. It formulates and implements several welfare schemes. Some persons have to take decisions on how to go about these activities. Others have to implement these decisions. If disputes arise on these decisions or in their implementation, there should be someone to determine what is right and what is wrong. It is important that everyone should know who is responsible for doing what. It is also important that these activities keep taking place even if the persons in key positions change.\nSo, to attend to all these tasks, several arrangements are made in all modern democracies. Such arrangements are called institutions. A democracy works well when these institutions perform functions assigned to them. The Constitution of any country lays down basic rules on the powers and functions of each institution. In the example above, we saw several such institutions at work.\n■ The Prime Minister and the Cabinet are institutions that take all important policy decisions.\n■ The Civil Servants, working together, are responsible for taking steps to implement the ministers' decisions.\n■ Supreme Court is an institution where disputes between citizens and the government are finally settled.\nWorking with institutions is not easy. Institutions involve rules and regulations. This can bind the hands of leaders. Institutions involve meetings, committees and routines. This often leads to delays and complications. Therefore dealing with institutions can be frustrating. One might feel that it is much better to have one person take all decisions without any rules, procedures and meetings. But that is not the spirit of democracy. Some of the delays and complications introduced by institutions are very useful. They provide an opportunity for a wider set of people to be consulted in any decision. Institutions make it difficult to have a good decision taken very quickly. But they also make it equally difficult to rush through a bad decision. That is why democratic governments insist on institutions.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Sicence",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "4",
+                            "chapter_title": "WORKING OF INSTITUTIONS",
+                            "section_number": "4",
+                            "section_title": "Need for Political Institutions",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Social Sicence_Textbook_Class_9",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "PARLIAMENT",
+                    "content": "In the example of the Office Memorandum, do you remember the role of Parliament? Perhaps not. Since this decision was not taken by Parliament, you might think that Parliament had no role in it. But let us go back to the story and see whether Parliament figures in it.\nThe decision was not directly taken in Parliament. But Parliamentary discussions on the Report influenced and shaped the decision of the government. They brought pressure on the government to act on the Mandal recommendation. Parliament was not in favour of this decision, the Government could not have gone ahead with it.\nWhy do we need a Parliament?\nIn all democracies, an assembly of elected representatives exercises supreme political authority on behalf of the people. In India such a national assembly of elected representatives is called Parliament. At the state level this is called Legislature or Legislative Assembly. The name may vary in different countries, but such an assembly exists in every democracy. It exercises political authority on behalf of the people in many ways:\n1 Parliament is the final authority for making laws in any country. This task of law making or legislation is so crucial that these assemblies are called legislatures. Parliaments all over the world can make new laws, change existing laws, or abolish existing laws and make new ones in their place.\n2 Parliaments all over the world exercise some control over those who run the government. In some countries like India this control is direct and full. Those who run the government can take decisions only so long as they enjoy support of Parliament.\n3 Parliaments control all the money that governments have. In most countries the public money can be spent only when Parliament sanctions it.\n4 Parliament is the highest forum of discussion and debate on public issues and national policy in any country. Parliament can seek information about any matter.\nTwo Houses of Parliament\nSince Parliament plays a central role in modern democracies, most large countries divide the role and powers of Parliament in two parts. They are called Chambers or Houses. One House is usually directly elected by the people and exercises the real power on behalf of the people. The second House is usually elected indirectly and performs some special functions. The most common work for the second House is to look after the interests of various states, regions or federal units.\nIn our country, Parliament consists of two Houses. The two Houses are known as the Council of States (Rajya Sabha) and the House of the People (Lok Sabha). The President of India is a part of Parliament, although she is not a member of either House. That is why all laws made in the Houses come into force only after they receive the assent of the President.\nWhich of the two Houses is more powerful? It might appear that the Rajya Sabha is more powerful, for sometimes it is called the ‘Upper Chamber' and the Lok Sabha the 'Lower Chamber'. But this does not mean that Rajya Sabha is more powerful than Lok Sabha. This is just an old style of speaking and not the language used in our Constitution.\nOur Constitution does give the Rajya Sabha some special powers over the states. But on most matters, the Lok Sabha exercises supreme power. Let us see how:\n1 Any ordinary law needs to be passed by both the Houses. But if there is a difference between the two Houses, the final decision is taken in a joint session in which members of both the Houses sit together. Because of the larger number of members, the view of the Lok Sabha is likely to prevail in such a meeting.\n2 Lok Sabha exercises more powers in money matters. Once the Lok Sabha passes the budget of the government or any other money related law, the Rajya Sabha cannot reject it. The Rajya Sabha can only delay it by 14 days or suggest changes in it. The Lok Sabha may or may not accept these changes.\n3 Most importantly, the Lok Sabha controls the Council of Ministers. Only a person who enjoys the support of the majority of the members in the Lok Sabha is appointed the Prime Minister. If the majority of the Lok Sabha members say they have ‘no confidence' in the Council of Ministers, all ministers including the Prime Minister, have to quit. The Rajya Sabha does not have this power.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Sicence",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "4",
+                            "chapter_title": "WORKING OF INSTITUTIONS",
+                            "section_number": "4.2",
+                            "section_title": "PARLIAMENT",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Social Sicence_Textbook_Class_9",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "A day in the life of the Lok Sabha",
+                    "content": "7 December 2004 was an ordinary day in the life of the Fourteenth Lok Sabha. Let us take a look at what happened in the course of that day. Identify the role and powers of the parliament on the basis of the proceedings for the day as given below. You can also enact this day in your classroom.\n11:00 Various ministries gave written answers to about 250 questions that were asked by members. These included:\n■ What is the government's policy on talking to militant groups in Kashmir?\n■What are the figures of atrocities against Scheduled Tribes, including those inflicted by the police?\n■What is the government doing about over-pricing of medicines by big companies?\n12:00 A large number of official documents were presented and were available for discussion. These included:\n■ Recruitment rules for the Indo-Tibetan Border Police Force\n■ Annual Report of the Indian Institute of Technology, Kharagpur\n■ Report and accounts of Rashtriya Ispat Nigam Limited, Visakhapatnam\n12:02 The Minister of Development of North Eastern Region made a statement regarding Revitalisation of the North Eastern Council.\nThe Minister of State for Railways presented a statement showing the grant needed by the Railways in addition to that sanctioned in the Railway Budget.\nThe Minister of Human Resource Development introduced the National Commission for Minority Educational Institutions Bill, 2004. He also gave a statement explaining why the government had to bring an ordinance for this.\n12:14 Several members highlighted some issues, including:\n■ The vindictiveness of the Central Bureau of Investigation (CBI) in registering cases against some leaders in the Tehelka case.\n■ Need to include Rajasthani as an official language in the Constitution.\n■ Need to renew the insurance policies of farmers and agricultural workers of Andhra Pradesh.\n2:26 Two bills proposed by the government were considered and passed. These were:\n■ The Securities Laws (Amendment) Bill\n■ The Enforcement of Security Interest and Recovery of Debts Laws (Amendment) Bill\n4:00 Finally, there was a long discussion regarding the foreign policy of the government and the need to continue an independent foreign policy in the context of the situation in Iraq.\n7:17 Discussion concluded. House adjourned for next day.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Sicence",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "4",
+                            "chapter_title": "WORKING OF INSTITUTIONS",
+                            "section_number": "4.2",
+                            "section_title": "A day in the life of the Lok Sabha",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Social Sicence_Textbook_Class_9",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "POLITICAL EXECUTIVE",
+                    "content": "Do you remember the story of the Office Memorandum with which we started this chapter? We found out that the person who signed the document did not take this decision. He was only executing the policy decision taken by someone else. We noted the role of the Prime Minister in taking that decision. But we also know that he could not have taken that decision if he did not have support from the Lok Sabha. In that sense he was only executing the wishes of the Parliament.\nThus, at different levels of any government we find functionaries who take day-to-day decisions but do not exercise supreme power on behalf of the people. All those functionaries are collectively known as the executive. They are called executive because they are in charge of the 'execution' of the policies of the government. Thus, when we talk about 'the government' we usually mean the executive.\nPolitical and Permanent Executive\nIn a democratic country, two categories make up the executive. One that is elected by the people for a specific period, is called the political executive. Political leaders who take the big decisions fall in this category. In the second category, people are appointed on a long-term basis. This is called the permanent executive or civil services. Persons working in civil services are called civil servants. They remain in office even when the ruling party changes. These officers work under political executive and assist them in carrying out the day-to-day administration. Can you recall the role of political and non-political executive in the case of the Office Memorandum?\nYou might ask: Why does the political executive have more power than the non-political executive? Why is the minister more powerful than the civil servant? The civil servant is usually more educated and has more expert knowledge of the subject. The advisors working in the Finance Ministry know more about economics than the Finance Minister. Sometimes the ministers may know very little about the technical matters that come under their ministry. This could easily happen in ministries like Defence, Industry, Health, Science and Technology, Mines, etc. Why should the minister have the final say on these matters?\nThe reason is very simple. In a democracy the will of the people is supreme. The minister is an elected representative of the people and thus empowered to exercise the will of the people on their behalf. She is finally answerable to the people for all the consequences of her decision. That is why the minister takes all the final decisions. The minister decides the overall framework and objectives in which decisions on policy should be made. The minister is not, and is not expected to be, an expert in the matters of her ministry. The minister takes the advice of experts on all technical matters. But very often experts hold different opinions or place before her more than one option. Depending on what the overall objective is, the minister decides.\nActually this happens in any large organisation. Those who understand the overall picture take the most important decisions, not the experts. The experts can tell the route, but someone with a larger view decides the destination. In a democracy elected ministers perform this role.\nPrime Minister and Council of Ministers\nPrime Minister is the most important political institution in the country. Yet there is no direct election to the post of the Prime Minister. The President appoints the Prime Minister. But the President cannot appoint anyone she likes. The President appoints the leader of the majority party or the coalition of parties that commands a majority in the Lok Sabha, as Prime Minister. In case no single party or alliance gets a majority, the President appoints the person most likely to secure a majority support. The Prime Minister does not have a fixed tenure. He continues in power so long as he remains the leader of the majority party or coalition.\nAfter the appointment of the Prime Minister, the President appoints other ministers on the advice of the Prime Minister. The Ministers are usually from the party or the coalition that has the majority in the Lok Sabha. The Prime Minister is free to choose ministers, as long as they are members of Parliament. Sometimes, a person who is not a member of Parliament can also become a minister. But such a person has to get elected to one of the Houses of Parliament within six months of appointment as minister.\nCouncil of Ministers is the official name for the body that includes all the Ministers. It usually has 60 to 80 Ministers of different ranks.\n■ Cabinet Ministers are usually top-level leaders of the ruling party or parties who are in charge of the major ministries. Usually the Cabinet Ministers meet to take decisions in the name of the Council of Ministers. Cabinet is thus the inner ring of the Council of Ministers. It comprises about 25 ministers.\n■ Ministers of State with independent charge are usually in-charge of smaller Ministries. They participate in the Cabinet meetings only when specially invited.\n■ Ministers of State are attached to and required to assist Cabinet Ministers.\nSince it is not practical for all ministers to meet regularly and discuss everything, the decisions are taken in Cabinet meetings. That is why parliamentary democracy in most countries is often known as the Cabinet form of government. The Cabinet works as a team. The ministers may have different views and opinions, but everyone has to own up to every decision of the Cabinet.\nNo minister can openly criticise any decision of the government, even if it is about another Ministry or Department. Every ministry has secretaries, who are civil servants. The secretaries provide the necessary background information to the ministers to take decisions. The Cabinet as a team is assisted by the Cabinet Secretariat. This includes many senior civil servants who try to coordinate the working of different ministries.\nPowers of the Prime Minister\nThe Constitution does not say very much about the powers of the Prime Minister or the ministers or their relationship with each other. But as head of the government, the Prime Minister has wide ranging powers. He chairs Cabinet meetings. He coordinates the work of different Departments. His decisions are final in case disagreements arise between Departments. He exercises general supervision of different ministries. All ministers work under his leadership. The Prime Minister distributes and redistributes work to the ministers. He also has the power to dismiss ministers. When the Prime Minister quits, the entire ministry quits.\nThus, if the Cabinet is the most powerful institution in India, within the Cabinet it is the Prime Minister who is the most powerful. The powers of the Prime Minister in all parliamentary democracies of the world have increased so much in recent decades that parliamentary democracies are some times seen as Prime Ministerial form of government. As political parties have come to play a major role in politics, the Prime Minister controls the Cabinet and Parliament through the party. The media also contributes to this trend by making politics and elections as a competition between top leaders of parties. In India too we have seen such a tendency towards the concentration of powers in the hands of the Prime Minister. Jawaharlal Nehru, the first Prime Minister of India, exercised enormous authority because he had great influence over the public. Indira Gandhi was also a very powerful leader compared to her colleagues in the Cabinet. Of course, the extent of power wielded by a Prime Minister also depends on the personality of the person holding that position.\nHowever, in recent years the rise of coalition politics has imposed certain constraints on the power of the Prime Minister. The Prime Minister of a coalition government cannot take decisions as he likes. He has to accommodate different groups and factions in his party as well as among alliance partners. He also has to heed to the views and positions of the coalition partners and other parties, on whose support the survival of the government depends.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Sicence",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "4",
+                            "chapter_title": "WORKING OF INSTITUTIONS",
+                            "section_number": "4.3",
+                            "section_title": "POLITICAL EXECUTIVE",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Social Sicence_Textbook_Class_9",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "The President",
+                    "content": "While the Prime Minister is the head of the government, the President is the head of the State. In our political system the head of the State exercises only nominal powers. The President of India is like the Queen of Britain whose functions are to a large extent ceremonial. The President supervises the overall functioning of all the political institutions in the country so that they operate in harmony to achieve the objectives of the State.\nThe President is not elected directly by the people. The elected Members of Parliament (MPs) and the elected Members of the Legislative Assemblies (MLAs) elect her. A candidate standing for President's post has to get a majority of votes to win the election. This ensures that the President can be seen to represent the entire nation. At the same time the President can never claim the kind of direct popular mandate that the Prime Minister can. This ensures that she remains only a nominal executive.\nThe same is true of the powers of the President. If you casually read the Constitution you would think that there is nothing that she cannot do. All governmental activities take place in the name of the President. All laws and major policy decisions of the government are issued in her name. All major appointments are made in the name of the President. These include the appointment of the Chief Justice of India, the Judges of the Supreme Court and the High Courts of the states, the Governors of the states, the Election Commissioners, ambassadors to other countries, etc. All international treaties and agreements are made in the name of the President. The President is the supreme commander of the defence forces of India.\nBut we should remember that the President exercises all these powers only on the advice of the Council of Ministers. The President can ask the Council of Ministers to reconsider its advice. But if the same advice is given again, she is bound to act according to it. Similarly, a bill passed by the Parliament becomes a law only after the President gives assent to it. If the President wants, she can delay this for some time and send the bill back to Parliament for reconsideration. But if Parliament passes the bill again, she has to sign it.\nSo you may wonder what does the President really do? Can she do anything on her own at all? There is one very important thing she should do on her own: appoint the Prime Minister. When a party or coalition of parties secures a clear majority in the elections, the President, has to appoint the leader of the majority party or the coalition that enjoys majority support in the Lok Sabha.\nWhen no party or coalition gets a majority in the Lok Sabha, the President exercises her discretion. The President appoints a leader who in her opinion can muster majority support in the Lok Sabha. In such a case, the President can ask the newly appointed Prime Minister to prove majority support in the Lok Sabha within a specified time.\nThe Presidential System\nPresidents all over the world are not always nominal executives like the President of India. In many countries of the world, the President is both the head of the state and the head of the government. The President of the United States of America is the most well known example of this kind of President. The US President is directly elected by the people. He personally chooses and appoints all Ministers. The law making is still done by the legislature (called the Congress in the US), but the president can veto any law. Most importantly, the president does not need the support of the majority of members in the Congress and neither is he answerable to them. He has a fixed tenure of four years and completes it even if his party does not have a majority in the Congress.\nThis model is followed in most of the countries of Latin America and many of the ex-Soviet Union countries. Given the centrality of the President, this system of government is called the Presidential form of government. In countries like ours that follow the British model, the parliament is supreme. Therefore our system is called the parliamentary system of government.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Sicence",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "4",
+                            "chapter_title": "WORKING OF INSTITUTIONS",
+                            "section_number": "4.3",
+                            "section_title": "The President",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Social Sicence_Textbook_Class_9",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "THE JUDICIARY",
+                    "content": "Let us return, one final time, to the story of Office Memorandum that we started with. This time let us not recall the story, but imagine how different the story could have been. Remember, the story came to a satisfactory end because the Supreme Court gave a verdict that was accepted by everyone. Imagine what would have happened in the following situations:\n■If there was nothing like a Supreme Court in the country.\n■ Even if there was a Supreme Court, if it had no power to judge actions of the government.\n■ Even if it had the power, if no one trusted the Supreme Court to give a fair verdict.\n■ Even if it gave a fair judgement, if those who appealed against the Government Order did not accept the judgement.\nThis is why an independent and powerful judiciary is considered essential for democracies. All the courts at different levels in a country put together are called the judiciary. The Indian judiciary consists of a Supreme Court for the entire nation, High Courts in the states, District Courts and the courts at local level. India has an integrated judiciary. It means the Supreme Court controls the judicial administration in the country. Its decisions are binding on all other courts of the country. It can take up any dispute\n■ Between citizens of the country;\n■ Between citizens and government;\n■ Between two or more state governments; and\n■ Between governments at the union and state level.\nIt is the highest court of appeal in civil and criminal cases. It can hear appeals against the decisions of the High Courts.\nIndependence of the judiciary means that it is not under the control of the legislature or the executive. The judges do not act on the direction of the government or according to the wishes of the party in power. That is why all modern democracies have courts that are independent of the legislature and the executive. India has achieved this. The judges of the Supreme Court and the High Courts are appointed by the President on the advice of the Prime Minister and in consultation with the Chief Justice of the Supreme Court. In practice it now means that the senior judges of the Supreme Court select the new judges of the Supreme Court and the High Courts. There is very little scope for interference by the political executive. The senior most judge of the Supreme Court is usually appointed the Chief Justice. Once a person is appointed as judge of the Supreme Court or the High Court it is nearly impossible to remove him or her from that position. It is as difficult as removing the President of India. A judge can be removed only by an impeachment motion passed separately by two-thirds members of the two Houses of the Parliament. It has never happened in the history of Indian democracy.\nThe judiciary in India is also one of the most powerful in the world. The Supreme Court and the High Courts have the power to interpret the Constitution of the country. They can declare invalid any law of the legislature or the actions of the executive, whether at the Union level or at the state level, if they find such a law or action is against the Constitution. Thus they can determine the Constitutional validity of any legislation or action of the executive in the country, when it is challenged before them. This is known as the judicial review. The Supreme Court of India has also ruled that the core or basic principles of the Constitution cannot be changed by the Parliament.\nThe powers and the independence of the Indian judiciary allow it to act as the guardian of the Fundamental Rights. We shall see in the next chapter that the citizens have a right to approach the courts to seek remedy in case of any violation of their rights. In recent years the Courts have given several judgments and directives to protect public interest and human rights. Any one can approach the courts if public interest is hurt by the actions of government. This is called public interest litigation. The courts intervene to prevent the misuse of the government's power to make decisions. They check malpractices on the part of public officials. That is why the judiciary enjoys a high level of confidence among the people.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Sicence",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "4",
+                            "chapter_title": "WORKING OF INSTITUTIONS",
+                            "section_number": "4.4",
+                            "section_title": "THE JUDICIARY",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Social Sicence_Textbook_Class_9",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "chapter_number": "5",
+            "chapter_title": "Democratic Rights",
+            "topics": [
+                {
+                    "section_number": "5.1",
+                    "section_title": "Life Without Rights",
+                    "content": "About 600 people were secretly picked up by the US forces from all over the world and put in a prison in Guantanamo Bay, an area near Cuba controlled by Amercian Navy. Anas's father, Jamil El-Banna, was among them. The American government said that they were enemies of the US and linked to the attack on New York on 11 September 2001. In most cases the governments of their countries were not asked or even informed about their imprisonment. Like other prisoners, El-Banna's family got to know that he was in that prison only through the media. Families of prisoners, media or even UN representatives were not allowed to meet them. The US army arrested them, interrogated them and decided whether to keep them there or not. There was no trial before any magistrate in the US. Nor could these prisoners approach courts in their own country.\nAn international human rights organisation, collected information on the condition of the prisoners in Guantanamo Bay and reported that the prisoners were being tortured in ways that violated the US laws. They were being denied the treatment that even prisoners of war must get as per international treaties. Many prisoners had tried protesting against these conditions by going on a hunger strike. Prisoners were not released even after they were officially declared not guilty. An independent inquiry by the UN supported these findings. The UN Secretary General said the prison in Guantanamo Bay should be closed down. The US government refused to accept these pleas.\nThe case of Guantanamo Bay looks like an exception, for it involves the government of one country denying rights to citizens of another country. Let us therefore look at the case of Saudi Arabia and the position of the citizens with regard to their government. Consider these facts:\n■The country is ruled by a hereditary king and the people have no role in electing or changing their rulers.\n■ The king selects the legislature as well as the executive. He appoints the judges and can change any of their decisions.\n■ Citizens cannot form political parties or any political organisations.\n■ Media cannot report anything that the monarch does not like.\n■ There is no freedom of religion. Every citizen is required to be Muslim. Non-Muslim residents can follow their religion in private, but not in public.\n■ Women are subjected to many public restrictions. The testimony of one man is considered equal to that of two women.\nThis is true not just of Saudi Arabia. There are many countries in the world where several of these conditions exist.\nYou might think that this is possible in an absolute monarchy but not in countries which choose their rulers. Just consider this story from Kosovo. This was a province of Yugoslavia before its split. In this province the population was overwhelmingly ethnic Albanian. But in the entire country, Serbs were in majority. A narrow minded Serb nationalist Milosevic (pronounced Miloshevich) had won the election. His government was very hostile to the Kosovo Albanians. He wanted the Serbs to dominate the country. Many Serb leaders thought that Ethnic minorities like Albanians should either leave the country or accept the dominance of the Serbs.\nThis is what happened to an Albanian family in a town in Kosovo in April 1999:\n“74-year-old Batisha Hoxha was sitting in her kitchen with her 77-year-old husband, Izet, staying warm by the stove. They had heard explosions but did not realise that Serbian troops had already entered the town. The next thing she knew, five or six soldiers had burst through the front door and were demanding “Where are your children?”\n“they shot Izet three times in the chest\" recalled Batisha. With her husband dying before her, the soldiers pulled the wedding ring off her finger and told her to get out. “I was not even outside the gate when they burned the house”\nShe was standing on the street in the rain with no house, no husband, no possessions but the clothes she was wearing.”\nThis news report was typical of what happened to thousands of Albanians in that period. Do remember that this massacre was being carried out by the army of their own country, working under the direction of a leader who came to power through democratic elections. This was one of the worst instances of killings based on ethnic prejudices in recent times. Finally several other countries intervened to stop this massacre. Milosevic lost power and was tried by the International Court of Justice for crimes against humanity.",
+                    "figure_table_number": null
+                },
+                {
+                    "section_number": "5.2",
+                    "section_title": "Rights in a Democracy",
+                    "content": "Think of all the examples that we have discussed so far. Think of the victims in each example: the prisoners in Guantanamo Bay, women in Saudi Arabia, Albanians in Kosovo. If you were in their position, what would you have wished? If you could, what would you do to ensure that such things do not happen to anyone?\nYou would perhaps desire a system where security, dignity and fair play are assured to everyone. You might want, for example, that no one should be arrested without proper reason and information. And if someone is arrested, he or she should have a fair chance to defend themselves. You might agree that such assurance cannot apply to everything. One has to be reasonable in what one expects and demands of everyone else, for one has to grant the same to everyone. But you might insist that the assurance does not remain on paper, that there is someone to enforce these assurances, that those who violate these are punished. In other words, you might want a system where at least a minimum is guaranteed to everyone powerful or weak, rich or poor, majority or minority. This is the spirit behind thinking about rights.\nRights are claims of a person over other fellow beings, over the society and over the government. All of us want to live happily, without fear and without being subjected to degraded treatment. For this we expect others to behave in such a way that does not harm us or hurt us. Equally, our actions should not also harm or hurt others. So a right is possible when you make a claim that is equally possible for others. You cannot have a right that harms or hurts others. You cannot have a right to play a game in such a way that it breaks the neighbour's window. The Serbs in Yugoslavia could not have claimed the whole country for themselves. The claims we make should be reasonable. They should be such that can be made available to others in an equal measure. Thus, a right comes with an obligation to respect other rights.\nJust because we claim some thing it does not become our right. It has to be recognised by the society we live in. Rights acquire meaning only in society. Every society makes certain rules to regulate our conduct. They tell us what is right and what is wrong. What is recognised by the society as rightful becomes the basis of rights. That is why the notion of rights changes from time to time and society to society. Two hundred years ago anyone who said that women should have right to vote would have sounded strange. Today not granting them vote in Saudi Arabia appears strange.\nWhen the socially recognised claims are written into law they acquire real force. Otherwise they remain merely as natural or moral rights. The prisoners in Guantanamo Bay had a moral claim not to be tortured or humiliated. But they could not go to anyone to enforce this claim. When law recognises some claims they become enforceable. We can then demand their application. When fellow citizens or the government do not respect these rights we call it violation or infringement of our rights. In such circumstances citizens can approach courts to protect their rights. So, if we want to call any claim a right, it has to have these three qualities. Rights are reasonable claims of persons recognised by society and sanctioned by law.\nRights are necessary for the very sustenance of a democracy. In a democracy every citizen has to have the right to vote and the right to be elected to government. For democratic elections to take place, it is necessary that citizens should have the right to express their opinion, form political parties and take part in political activities.\nRights also perform a very special role in a democracy. Rights protect minorities from the oppression of majority. They ensure that the majority cannot do whatever it likes. Rights are guarantees which can be used when things go wrong. Things may go wrong when some citizens may wish to take away the rights of others. This usually happens when those in majority want to dominate those in minority. The government should protect the citizens' rights in such a situation. But sometimes elected governments may not protect or may even attack the rights of their own citizens. That is why some rights need to be placed higher than the government, so that the government cannot violate them. In most democracies the basic rights of the citizen are written down in the constitution.",
+                    "figure_table_number": null
+                },
+                {
+                    "section_number": "5.3",
+                    "section_title": "Rights in the Indian Constitution",
+                    "content": "In India, like most other democracies in the world, these rights are mentioned in the Constitution. Some rights which are fundamental to our life are given a special status. They are called Fundamental Rights. We have already read in Chapter 2 the preamble to our Constitution. It talks about securing for all its citizens equality, liberty and justice. Fundamental Rights put this promise into effect. They are an important basic feature of India's Constitution.\nYou already know our Constitution provides for six Fundamental Rights. Can you recall these? What exactly do these rights mean for an ordinary citizen? Let us look at these one by one.\nThe Constitution says that the government shall not deny to any person in India equality before the law or the equal protection of the laws. It means that the laws apply in the same manner to all, regardless of a person's status. This is called the rule of law. Rule of law is the foundation of any democracy. It means that no person is above the law. There cannot be any distinction between a political leader, government official and an ordinary citizen.\nEvery citizen, from the Prime Minister to a small farmer in a remote village, is subjected to the same laws. No person can legally claim any special treatment or privilege just because he or she happens to be an important person. For example, a few years ago a former Prime Minister of the country faced a court case on charges of cheating. The court finally declared that he was not guilty. But as long as the case continued, he had to go to the court, give evidence and file papers, just like any other citizen.\nThis basic position is further clarified in the Constitution by spelling out some implications of the Right to Equality. The government shall not discriminate against any citizen on grounds only of religion, race, caste, sex or place of birth. Every citizen shall have access to public places like shops, restaurants, hotels, and cinema halls. Similarly, there shall be no restriction with regard to the use of wells, tanks, bathing ghats, roads, playgrounds and places of public resorts maintained by government or dedicated to the use of general public. This might appear very obvious, but it was necessary to incorporate these rights in the Constitution of our country where the traditional caste system did not allow people from some communities to access all public places.\nThe same principle applies to public jobs. All citizens have equality of opportunity in matters relating to employment or appointment to any position in the government. No citizen shall be discriminated against or made ineligible for employment on the grounds mentioned above. You have read in Chapter 4 that the Government of India has provided reservations for Scheduled Castes, Scheduled Tribes and Other Backward Classes. Various governments have different schemes for giving preference to women, poor or physically handicapped in some kinds of jobs. Are these reservations against the right to equality? They are not. For equality does not mean giving everyone the same treatment, no matter what they need. Equality means giving everyone an equal opportunity to achieve whatever one is capable of. Sometimes it is necessary to give special treatment to someone in order to ensure equal opportunity. This is what job reservations do. Just to clarify this, the Constitution says that reservations of this kind are not a violation of the Right to Equality.\nThe principle of non-discrimination extends to social life as well. The Constitution mentions one extreme form of social discrimination, the practice of untouchability, and clearly directs the government to put an end to it. The practice of untouchability has been forbidden in any form. Untouchability here does not only mean refusal to touch people belonging to certain castes. It refers to any belief or social practice which looks down upon people on account of their birth with certain caste labels. Such practice denies them interaction with others or access to public places as equal citizens. So the Constitution made untouchability a punishable offence.\nIn 1999, P. Sainath wrote a series of newsreports in The Hindu describing untouchability and caste discrimination that was still being practiced against Dalits or persons belonging to Scheduled Castes. He travelled to various parts of the country and found that in many places:\n■ Tea stalls kept two kinds of cups, one for Dalits one for others;\n■ Barbers refused to serve dalit clients;\n■ Dalit students were made to sit separately in the classroom or drink water from separate picher;\n■ Dalit grooms were not allowed to ride a horse in the wedding procession; and\n■ Dalits were not allowed to use common handpump or if they did, the handpump was washed to purify it.\nAll these fall under the definition of untouchability. Can you think of some examples from your own area?\nFreedom means absence of constraints. In practical life it means absence of interference in our affairs by others - be it other individuals or the government. We want to live in society, but we want to be free. We want to do things in the way we want to do them. Others should not dictate us what we should do. So, under the Indian Constitution all citizens have the right to\n■ Freedom of speech and expression\n■ Assembly in a peaceful manner\n■ Form associations and unions\n■ Move freely throughout the country\n■ Reside in any part of the country, and\n■ Practice any profession, or to carry on any occupation, trade or business.\nYou should remember that every citizen has the right to all these freedoms. That means you cannot exercise your freedom in such a manner that violates others' right to freedom. Your freedoms should not cause public nuisance or disorder. You are free to do everything which injures no one else. Freedom is not unlimited licence to do what one wants. Accordingly, the government can impose certain reasonable restrictions on our freedoms in the larger interests of the society.\nFreedom of speech and expression is one of the essential features of any democracy. Our ideas and personality develop only when we are able to freely communicate with others. You may think differently from others. Even if a hundred people think in one way, you should have the freedom to think differently and express your views accordingly. You may disagree with a policy of government or activities of an association. You are free to criticise the government or the activities of the association in your conversations with parents, friends and relatives. You may publicise your views through a pamphlet, magazine or newspaper. You can do it through paintings, poetry or songs. However, you cannot use this freedom to instigate violence against others. You cannot use it to incite people to rebel against government.\nNeither can you use it to defame others by saying false and mean things that cause damage to a person's reputation.\nCitizens have the freedom to hold meetings, processions, rallies and demonstrations on any issue. They may want to discuss a problem, exchange ideas, mobilise public support to a cause, or seek votes for a candidate or party in an election. But such meetings have to be peaceful. They should not lead to public disorder or breach of peace in society. Those who participate in these activities and meetings should not carry weapons with them.\nCitizens also can form associations. For example workers in a factory can form a workers' union to promote their interests. Some people in a town may come together to form an association to campaign against corruption or pollution.\nAs citizens we have the freedom to travel to any part of the country. We are free to reside and settle in any part of the territory of India. Let us say a person who belongs to the state of Assam wants to start a business in Hyderabad. He may not have any connection with that city, he may not have even seen it ever. Yet as a citizen of India he has the right to set up base there. This right allows lakhs of people to migrate from villages to towns and from poorer regions of the countries to prosperous regions and big cities. The same freedom extends to choice of occupations. No one can force you to do or not to do a certain job. Women cannot be told that some kinds of occupations are not for them. People from deprived castes cannot be kept to their traditional occupations.\nThe Constitution says that no person can be deprived of his life or personal liberty except according to procedure established by law. It means that no person can be killed unless the court has ordered a death sentence. It also means that a government or police officer cannot arrest or detain any citizen unless he has proper legal justification. Even when they do, they have to follow some procedures:\n■A person who is arrested and detained in custody will have to be informed of the reasons for such arrest and detention.\n■ A person who is arrested and detained shall be produced before the nearest magistrate within a period of 24 hours of arrest.\n■ Such a person has the right to consult a lawyer or engage a lawyer for his defence.\nOnce the right to liberty and equality is granted, it follows that every citizen has a right not to be exploited. Yet the Constitution makers thought is was necessary to write down certain clear provisions to prevent exploitation of the weaker sections of the society.\nThe Constitution mentions three specific evils and declares these illegal. First, the Constitution prohibits 'traffic in human beings'. Traffic here means selling and buying of human beings, usually women, for immoral purposes.\nSecond, our Constitution also prohibits forced labour or begar in any form. Begar is a practice where the worker is forced to render service to the 'master' free of charge or at a nominal remuneration. When this practice takes place on a life-long basis, it is called the practice of bonded labour.\nFinally, the Constitution also prohibits child labour. No one can employ a child below the age of fourteen to work in any factory or mine or in any other hazardous work, such as railways and ports. Using this as a basis many laws have been made to prohibit children from working in industries such as beedi making, firecrackers and matches, printing and dyeing.\nRight to freedom includes right to freedom of religion as well. In this case too, the Constitution makers were very particular to state it clearly. You have already read in Chapter 2 that India is a secular state. Most people in India, like anywhere else in the world, follow different religions. Some may not believe in any religion. Secularism is based on the idea that the state is concerned only with relations among human beings, and not with the relation between human beings and God. A secular state is one that does not establish any one religion. Indian secularism practices an attitude of a principled and equal distance from all religions. The state has to be neutral and impartial in dealing with all religions.\nThe Constitution does not confer any privilege or favour on any particular religion. Nor does it punish or discriminate against people on the basis of religion they follow. Thus the government cannot compel any person to pay any taxes for the promotion or maintenance of any particular religion or religious institution. There shall be no religious instruction in the government educational institutions. In educational institutions managed by private bodies no person shall be compelled to take part in any religious instruction or to attend any religious worship.\nEvery person has a right to profess, practice and propagate the religion he or she believes in. Every religious group or sect is free to manage its religious affairs. A right to propagate one's religion, however, does not mean that a person has right to compel another person to convert into his religion by means of force, fraud, inducement or allurement. Of course, a person is free to change religion on his or her own will. Freedom to practice religion does not mean that a person can do whatever he wants in the name of religion. For example, one cannot sacrifice animals or human beings as offerings to supernatural forces or gods. Religious practices which treat women as inferior or those that infringe women's freedom are not allowed. For example, one cannot force a widow to shave head or wear white clothes.\nYou might wonder why the Constitution makers were so particular in providing written guarantees of the rights of the minorities. Why are there no special guarantees for the majority? Well, for the simple reason that the working of democracy gives power to the majority. It is the language, culture and religion of minorities that needs special protection. Otherwise, they may get neglected or undermined under the impact of the language, religion and culture of the majority. That is why the Constitution specifies the cultural and educational rights of the minorities:\n■ Any section of citizens with a distinct language or culture have a right to conserve it.\n■ Admission to any educational institution maintained by government or receiving government aid cannot be denied to any citizen on the ground of religion or language.\n■ All minorities have the right to establish and administer educational institutions of their choice. Here minority does not mean only religious minority at the national level. In some places people speaking a particular language are in majority; people speaking a different language are in a minority. For example, Telugu speaking people form a majority in Andhra Pradesh. But they are a minority in the neighbouring State of Karnataka. Sikhs constitute a majority in Punjab. But they are a minority in Rajasthan, Haryana and Delhi.\nIf rights are like guarantees, they are of no use if there is no one to honour them. The fundamental rights in the Constitution are important because they are enforceable. We have a right to seek the enforcement of the above mentioned rights. This is called the Right to Constitutional Remedies. This itself is a Fundamental Right. This right makes other rights effective. It is possible that sometimes our rights may be violated by fellow citizens, private bodies or by the government. When any of our rights are violated we can seek remedy through courts. If it is a Fundamental Right we can directly approach the Supreme Court or the High Court of a state. That is why Dr. Ambedkar called the Right to Constitutional Remedies, 'the heart and soul' of our Constitution.\nFundamental Rights are guaranteed against the actions of the Legislatures, the Executive, and any other authorities instituted by the government. There can be no law or action that violates the Fundamental Rights. If any act of the Legislature or the Executive takes away or limits any of the Fundamental Rights it will be invalid. We can challenge such laws of the central and state governments, the policies and actions of the government or the governmental organisations like the nationalised banks or electricity boards. Courts also enforce the Fundamental Rights against private individuals and bodies. The Supreme Court and High Courts have the power to issue directions, orders or writs for the enforcement of the Fundamental Rights. They can also award compensation to the victims and punishment to the violators. We have already seen in Chapter 4 that the judiciary in our country is independent of the government and the parliament. We also noted that our judiciary is very powerful and can do whatever is needed to protect the rights of the citizens.\nIn case of any violation of a Fundamental Right the aggrieved person can go to a court for remedy. But now, any person can go to court against the violation of the Fundamental Right, if it is of social or public interest. It is called Public Interest Litigation (PIL). Under the PIL any citizen or group of citizens can approach the Supreme Court for the protection of public interest against a particular law or action of the government. One can write to the judges even on a postcard. The court will take up the matter if the judges find it in public interest.",
+                    "figure_table_number": null
+                },
+                {
+                    "section_number": "5.4",
+                    "section_title": "Expanding Scope of Rights",
+                    "content": "We began this chapter by discussing the significance of rights. In much of the chapter we have focussed only on Fundamental Rights in the Constitution. You might think that Fundamental Rights granted by the Constitution are the only rights citizen have. This is not true. While Fundamental Rights are the source of all rights, our Constitution and law offers a wider range of rights. Over the years the scope of rights has expanded.\nSometimes it leads to expansion in the legal rights that the citizen can enjoy. From time to time, the courts gave judgments to expand the scope of rights. Certain rights like right to freedom of press, right to information, and right to education are derived from the Fundamental Rights. Now school education has become a right for Indian citizens. The governments are responsible for providing free and compulsory education to all children up to the age of 14 years. Parliament has enacted a law giving the right to information to the citizens. This Act was made under the Fundamental Right to freedom of thought and expression. We have a right to seek information from government offices. Recently the Supreme Court has expanded the meaning of the right to life to include the right to food. Also, rights are not limited only to Fundamental Rights as enumerated in the Constitution.\nConstitution provides many more rights, which may not be Fundamental Rights. For example the right to property is not a Fundamental Right but it is a constitutional right. Right to vote in elections is an important constitutional right.\nSometimes the expansion takes place in what is called human rights. These are universal moral claims that may or may not have been recognised by law. In that sense these claims are not rights going by the definition that we presented earlier. With the expansion of democracy all over the world, there is greater pressure on governments to accept these claims. Some international covenants have also contributed to the expansion of rights.\nThus the scope of rights has been expanding and new rights are evolving over time. They are result of struggle of the people. New rights emerge as societies develop or as new constitutions are made. The Constitution of South Africa guarantees its citizens several kinds of new rights:\n■ Right to privacy, so that citizens or their home cannot be searched, their phones cannot be tapped, their communication cannot be opened.\n■ Right to an environment that is not harmful to their health or well-being;\n■ Right to have access to adequate housing.\n■ Right to have access to health care services, sufficient food and water; no one may be refused emergency medical treatment.\nThis international covenant recognises many rights that are not directly a part of the Fundamental Rights in the Indian Constitution. This has not yet become an international treaty. But human right activists all over the world see this as a standard of human rights. These include:\n■ right to work: opportunity to everyone to earn livelihood by working\n■ right to safe and healthy working conditions, fair wages that can provide decent standard of living for the workers and their families\n■ right to adequate standard of living including adequate food, clothing and housing\n■ right to social security and insurance\n■ right to health: medical care during illness, special care for women during childbirth and prevention of epidemics\n■ right to education: free and compulsory primary education, equal access to higher education.",
+                    "figure_table_number": null
+                }
+            ],
+            "metadata": {
+                "grade": "9",
+                "subject": "Social Science",
+                "source": "NCERT",
+                "book_title": "Democratic Politics - Textbook for Class IX",
+                "publisher": "NCERT",
+                "language": "English",
+                "content_type": "theory|definition|example"
+            }
+        },
+        {
+            "metadata": {
+                "grade": "9",
+                "subject": "Social Science",
+                "curriculum_board": "NCERT",
+                "source": "NCERT"
+            },
+            "chapter_number": "1",
+            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+            "topics": [
+                {
+                    "topic": "Overview",
+                    "content": "The overview at the beginning of each chapter helps to understand the purpose of the chapter and how it links with the rest of the book. It also helps in explaining the rationale behind the different sections. If you are in doubt about what to teach, what to emphasize and what kind of questions to ask, please refer back to the overview.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.1",
+                            "section_title": "Overview",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics-I",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Sections and Sub-sections",
+                    "content": "Sections and Sub-sections help to break the chapter into small bits that can be taken up one by one. Each chapter is usually divided into four sections, each of which can be completed within about three periods. Section Heading(s) are numbered and announce the beginning of a fresh theme within the chapter. Sub-section heading(s) provide convenient breaks for summing up one point and moving to the next. Boxes are very much a part of the main text and are meant to be taught. They provide additional information or analysis that requires a little detour.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.2",
+                            "section_title": "Sections and Sub-sections",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics-I",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Stories and Dialogues",
+                    "content": "Each chapter begins with one or more real-life stories or imagined dialogues. This is to create an interest and understanding of some central issues discussed in the chapter. Sometimes smaller stories or examples are used to lead the student into a section or sub-section. These stories are meant to draw upon from the initial story and move from the concrete to the abstract. Students are not to be asked to memorise the facts and details of the story, but to grasp the general point.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.3",
+                            "section_title": "Stories and Dialogues",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics-I",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Munni and Unni",
+                    "content": "Munni and Unni are characters designed to ask questions that are impish, irrelevant, irreverent or even impossible. Their questions are sparked off by the points made in the text. These are meant to assure students that their thoughts are not stupid and to give them the courage to ask such questions. They provide space to take a detour and get into a side discussion. These questions are not to be used for evaluation.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.4",
+                            "section_title": "Munni and Unni",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics-I",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Cartoons and Pictures",
+                    "content": "Cartoons and pictures are parts of the teaching and learning process, bringing visual relief and fun. The caption to each visual provides background information and may ask questions. It is encouraged to stop at each cartoon or visual and get students involved in reading the message. The aim is also to expand the student's imagination beyond their own country by including references to countries unknown to them.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.5",
+                            "section_title": "Cartoons and Pictures",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics-I",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Check Your Progress",
+                    "content": "Check your progress questions come at the end of every section. They help ensure that students comprehend the discussed topics and indicate the kind of learning to emphasize. It is encouraged to make more questions of this kind to move away from rote learning.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.6",
+                            "section_title": "Check Your Progress",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics-I",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Activity",
+                    "content": "Activities may involve getting students together within the classroom or doing things outside. Teachers need to guide them by assigning tasks. The location of the activity is suggestive, and teachers are free to replace suggestions with activities that relate better to students' own lives.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.7",
+                            "section_title": "Activity",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics-I",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Glossary",
+                    "content": "The glossary of unfamiliar words or concepts comes at the end of a chapter. Unfamiliar words appear in pink when used for the first time. Students are encouraged to refer to the glossary and learn to use words in different contexts, but there is no need to memorise definitions.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.8",
+                            "section_title": "Glossary",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics-I",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Exercises",
+                    "content": "Exercises at the end of each chapter have more questions than before and are of a different kind. They test interpretation, application, analysis, and reasoning based on what has been learnt, rather than recall and reproduction. Teachers are encouraged to spend time with students on these exercises and to come up with new and better questions for evaluation.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.9",
+                            "section_title": "Exercises",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics-I",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Let Us Read Newspapers",
+                    "content": "This is an exercise and an activity that can be used to ensure students apply what they have learnt to a different context and to encourage the habit of newspaper reading. Projects can be modified to include watching news and current affairs programmes on television, or different projects can be designed based on student context and resources.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.10",
+                            "section_title": "Let Us Read Newspapers",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics-I",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Accessing Online Information",
+                    "content": "In the current era of information revolution, the Internet provides easy access to vast online information. Websites like free encyclopaedias (en.wikipedia.org, britannica.com), search engines (Google, Yahoo), online newspapers and magazines, government institutional websites (india.gov.in), international organisations (UN, IMF, World Bank), human rights organisations, and sites for political cartoons (politicalcartoons.com) can be used to supplement the textbook's information and expand learning.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "9",
+                            "subject": "Social Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "WHAT IS DEMOCRACY? WHY DEMOCRACY?",
+                            "section_number": "1.11",
+                            "section_title": "Accessing Online Information",
+                            "figure_table_number": ""
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Democratic Politics-I",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory",
+                                "exercise_type": ""
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

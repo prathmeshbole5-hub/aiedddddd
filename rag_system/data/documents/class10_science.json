@@ -1,0 +1,64 @@
+{
+    "Chapters": [
+        {
+            "chapter_number": "1",
+            "chapter_title": "Chemical Reactions and Equations",
+            "topics": [
+                {
+                    "topic": "Chemical Reactions and Types",
+                    "content": "You have learnt in Class IX that during a chemical reaction, atoms of one element do not change into those of another element. Nor do atoms disappear from the mixture or appear from elsewhere. Actually, chemical reactions involve the breaking and making of bonds between atoms to produce new substances.\n\nA chemical reaction is a process in which new substances with new properties are formed from one or more substances. The substances which take part in a chemical reaction are called reactants. The new substances produced as a result of a chemical reaction are called products.\n\nA chemical reaction can be represented by a chemical equation. A chemical equation is a symbolic representation of a chemical reaction. The chemical equation should be balanced, i.e., the number of atoms of each element should be the same on both sides of the equation.\n\nTypes of Chemical Reactions:\n\n1. Combination Reaction: A reaction in which two or more substances combine to form a single product.\nExample: C + O₂ → CO₂ (Carbon burns in oxygen to form carbon dioxide)\nCaO + H₂O → Ca(OH)₂ (Quick lime reacts with water to form slaked lime)\n\n2. Decomposition Reaction: A reaction in which a single compound breaks down into two or more simpler substances.\nExample: 2FeSO₄ → Fe₂O₃ + SO₂ + SO₃ (Ferrous sulphate decomposes on heating)\n2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂ (Lead nitrate decomposes on heating)\n\n3. Displacement Reaction: A reaction in which a more reactive element displaces a less reactive element from its compound.\nExample: Fe + CuSO₄ → FeSO₄ + Cu (Iron displaces copper from copper sulphate)\nZn + 2HCl → ZnCl₂ + H₂ (Zinc displaces hydrogen from hydrochloric acid)\n\n4. Double Displacement Reaction: A reaction in which there is an exchange of ions between two reactants to form new compounds.\nExample: Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl (Sodium sulphate reacts with barium chloride)\nNaOH + HCl → NaCl + H₂O (Neutralization reaction)\n\n5. Redox Reactions: Reactions in which oxidation and reduction occur simultaneously.\nOxidation: Addition of oxygen or removal of hydrogen or loss of electrons\nReduction: Removal of oxygen or addition of hydrogen or gain of electrons\nExample: CuO + H₂ → Cu + H₂O (Copper oxide is reduced, hydrogen is oxidized)\n\nEffects of Chemical Reactions:\n- Change in state (solid to liquid or gas)\n- Change in color\n- Evolution of gas\n- Change in temperature\n- Formation of precipitate\n\nThese visible changes help us identify when a chemical reaction has taken place.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "10",
+                            "subject": "Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "Chemical Reactions and Equations",
+                            "section_number": "1.1",
+                            "section_title": "Chemical Reactions and Types"
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Science_Textbook_Class_10",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory|example"
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "chapter_number": "6",
+            "chapter_title": "Life Processes",
+            "topics": [
+                {
+                    "topic": "Nutrition and Photosynthesis",
+                    "content": "All living organisms need energy to perform various life processes. This energy comes from the food we eat. The process of obtaining food and utilizing it for growth, development and maintenance of the body is called nutrition.\n\nThere are two main modes of nutrition:\n1. Autotrophic Nutrition: The mode of nutrition in which organisms make their own food from simple substances. Plants are autotrophs.\n2. Heterotrophic Nutrition: The mode of nutrition in which organisms obtain food from other organisms. Animals and most other organisms are heterotrophs.\n\nPhotosynthesis:\nPhotosynthesis is the process by which green plants make their own food using carbon dioxide and water in the presence of sunlight and chlorophyll. The word photosynthesis is derived from two Greek words: 'photo' meaning light and 'synthesis' meaning putting together.\n\nThe process of photosynthesis can be represented by the equation:\n6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂\n(in the presence of sunlight and chlorophyll)\n\nSteps in Photosynthesis:\n1. Absorption of light energy by chlorophyll present in the chloroplasts.\n2. Conversion of light energy to chemical energy; splitting of water molecules into hydrogen and oxygen.\n3. Reduction of carbon dioxide to carbohydrates (glucose) using hydrogen.\n\nFactors Necessary for Photosynthesis:\n- Chlorophyll: The green pigment present in chloroplasts that traps light energy\n- Sunlight: Provides energy for the process\n- Carbon dioxide: Raw material obtained from air through stomata\n- Water: Raw material obtained from soil through roots\n\nSignificance of Photosynthesis:\n- It is the primary source of all food on earth\n- It is responsible for release of oxygen into atmosphere\n- It helps in maintaining the balance of oxygen and carbon dioxide in the atmosphere\n- Fossil fuels like coal and petroleum are products of photosynthesis that occurred millions of years ago\n\nExperimental Verification:\nTo show that chlorophyll is necessary for photosynthesis:\nTake a variegated leaf (with green and non-green parts). After a few hours of sunlight, test the leaf for starch using iodine solution. Only the green parts turn blue-black, showing that chlorophyll is necessary for photosynthesis.\n\nTo show that carbon dioxide is necessary:\nKeep a plant in a closed bell jar with a solution of potassium hydroxide (which absorbs CO₂). After some hours in sunlight, test a leaf for starch. No starch is formed, proving CO₂ is necessary.\n\nTo show that oxygen is evolved during photosynthesis:\nKeep Hydrilla plant in water in a beaker. Invert a test tube full of water over the plant. Keep in sunlight. Bubbles of gas collect in the test tube. Test with glowing splinter - it glows more brightly, proving oxygen is released.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "10",
+                            "subject": "Science",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "6",
+                            "chapter_title": "Life Processes",
+                            "section_number": "6.1",
+                            "section_title": "Nutrition and Photosynthesis"
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Science_Textbook_Class_10",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory|experiment"
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

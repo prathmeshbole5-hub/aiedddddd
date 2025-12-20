@@ -1,10 +1,13 @@
 import React, { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 import { useLessonStore } from "../state/lessonStore";
 import { INDIAN_LANGUAGES } from "../data/languages";
 import { getTopicsForGradeAndSubject } from "../data/ncertIndex";
 import VoiceInputButton from "./ui/VoiceInputButton";
 
 const LessonPlanner = () => {
+  const navigate = useNavigate();
+  
   // Persistent State
   const subject = useLessonStore((state: any) => state.subject);
   const topic = useLessonStore((state: any) => state.topic);
@@ -237,10 +240,7 @@ const LessonPlanner = () => {
 
   const handleStartTeaching = () => {
     startTeaching();
-    const demoSection = document.getElementById('demo');
-    if (demoSection) {
-      demoSection.scrollIntoView({ behavior: 'smooth' });
-    }
+    navigate('/demo');
   };
 
   return (
@@ -430,13 +430,13 @@ const LessonPlanner = () => {
 
                     <div className="prose prose-slate max-w-none">
                       <div className="mb-8">
-                        <h4 className="text-lg font-bold text-slate-800 mb-3 flex items-center">
+                        <h4 className="text-lg font-bold text-slate-800 dark:text-slate-100 mb-3 flex items-center">
                           <i className="fas fa-bullseye text-red-500 mr-2"></i> Learning Objectives
                         </h4>
                         <ul className="grid md:grid-cols-2 gap-2">
                           {currentLesson.objectives?.map((obj: string, i: number) => (
-                            <li key={i} className="flex items-start bg-slate-50 p-3 rounded-lg text-sm">
-                              <span className="w-5 h-5 rounded-full bg-white border border-slate-200 flex items-center justify-center mr-2 text-xs font-bold shrink-0">{i + 1}</span>
+                            <li key={i} className="flex items-start bg-slate-50 dark:bg-slate-800 p-3 rounded-lg text-sm text-slate-700 dark:text-slate-200">
+                              <span className="w-5 h-5 rounded-full bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 flex items-center justify-center mr-2 text-xs font-bold text-slate-800 dark:text-slate-100 shrink-0">{i + 1}</span>
                               {obj}
                             </li>
                           ))}

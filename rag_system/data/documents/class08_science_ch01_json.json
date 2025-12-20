@@ -1,0 +1,246 @@
+{
+  "documents": [
+    {
+      "id": "hecu101_001",
+      "source": "hecu101.pdf",
+      "page": 1,
+      "chapter": "Exploring the Investigative World of Science",
+      "chapter_number": 1,
+      "content": {
+        "title": "Exploring the Investigative World of Science",
+        "chapter_number": "1",
+        "greeting": "Dear Young Scientists,",
+        "introduction": "Welcome back! First page each chapter find set questions. Not meant exam—unique invitations spark curiosity explore world science!",
+        "example_questions": [
+          "Why one side puri thinner other?",
+          "Are more grains sand beaches/deserts world, stars galaxy?"
+        ],
+        "reflection": "Right Grade 6, observed incredible diversity plants/animals around. Different shapes leaves many kinds insects—why nature created vast variety?",
+        "personal_question_prompt": "Is question makes curious world? Write here!"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Scientific Method"
+      }
+    },
+    {
+      "id": "hecu101_002",
+      "source": "hecu101.pdf",
+      "page": 2,
+      "chapter": "Exploring the Investigative World of Science",
+      "chapter_number": 1,
+      "content": {
+        "continuation": "Journey Curiosity world science continues Grade 8. Hope bring spirit adventure exploration guided far.",
+        "grade_recap": [
+          "Grade 6: Discovered science begins wonder, simple 'Why?' 'How?' questions world",
+          "Grade 7: Learned science always evolving—each answer opens questions, ideas slowly change explore deeper"
+        ],
+        "current_grade": "Grade 8: Next step entering Investigative World Science, wonder evolution come together form heart science works.",
+        "goal": "Not just learn facts, learn find facts. Investigation science means more looking something asking simple questions.",
+        "new_skills": "Now ask focused questions, design ways perhaps simple experiments answer questions, use observations improve understanding.",
+        "process": "Step step learn use questions starting points observe carefully, experiment thoughtfully, explain clearly see.",
+        "transformation": "Each learners investigators, young scientists exploring real-world puzzles.",
+        "puzzle_range": "Everyday life (why dough rise?) bigger mysteries Earth beyond (world getting warmer?).",
+        "book_design": "Notice interesting design page numbers once again.",
+        "symbolism": {
+          "left_pages": "Bottom: root image symbolising deep, solid foundation knowledge keeps connected environment, traditions, cultural/natural heritage",
+          "right_pages": "Top corner: kite soaring sky reminding curiosity must take flight explore unknown"
+        },
+        "combined_message": "Two symbols—root kite—invite stay grounded real observations while allowing ideas soar new horizons.",
+        "principle": "Investigation science works best balance solid ground careful observation freedom creative thinking.",
+        "visual_elements": "Patterns lines bottom page hidden scientific thoughts mainly make page little boring.",
+        "preview": "Take brief look various stops journey year, see curiosity supported strong roots lifted soaring ideas might take!"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Scientific Investigation"
+      }
+    },
+    {
+      "id": "hecu101_003",
+      "source": "hecu101.pdf",
+      "page": 3,
+      "chapter": "Exploring the Investigative World of Science",
+      "chapter_number": 1,
+      "content": {
+        "year_overview": "Investigative adventure take journey tiny microbes can't see planet-wide challenges can't ignore.",
+        "starting_point": "Start examining small single drop water uncover hidden world tiny organisms, unseen deeply linked.",
+        "microbe_roles": [
+          "Invisible helpers: help digest food produce medicines",
+          "Harmful: cause infections"
+        ],
+        "health_questions": "What body need stay healthy? Fight infections?",
+        "health_solutions": "Nutritious food, exercise, medicines, vaccines help stay healthy fight infections.",
+        "science_role": "Today's world science plays major role improving lives.",
+        "electricity_example": "Use electric current many ways help make lives easier.",
+        "electricity_effects": [
+          "Heating effect: keep warm",
+          "Magnetic effect: motors run machines function"
+        ],
+        "fundamental_forces": "Phenomena depend fundamental forces.",
+        "forces_study": "After watching electricity work, move study forces themselves: make objects speed up, slow down, change direction.",
+        "force_applications": "Understanding forces explain ball thrown air falls back ground, car stops brakes applied.",
+        "pressure_concept": "Leads idea pressure—how force distributed object.",
+        "connection": "Same concepts force pressure decide air moves.",
+        "pressure_effects": [
+          "Small pressure difference: gentle breeze",
+          "Stronger pressure difference: strong winds, cyclones"
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Science Overview"
+      }
+    },
+    {
+      "id": "hecu101_004",
+      "source": "hecu101.pdf",
+      "page": 4,
+      "chapter": "Exploring the Investigative World of Science",
+      "chapter_number": 1,
+      "content": {
+        "weather_connection": "Forces connected powerful weather events—storms, cyclones—affect daily lives, agriculture, safety.",
+        "fundamental_understanding": "Truly understand air exert pressure water boils certain temperature need zoom materials see particles made, move around.",
+        "particulate_nature": "Everything around made tiny particles.",
+        "particle_motion": [
+          "Solids: particles cannot move much",
+          "Gases: particles move freely"
+        ],
+        "classification_importance": "Classifying things important feature science.",
+        "material_classification": "Classify materials elements (pure substances), compounds (elements bonded), mixtures (combinations separated physically).",
+        "solutions": "Once know particles combine/mix, understand solutions—example sugar dissolves tea sweet.",
+        "light_study": "World particles/mixtures move world light.",
+        "light_topics": "Study light rays reflect flat/curved mirrors, bend passing lenses helps understand working objects around.",
+        "light_phenomena": [
+          "Bending light explains image shiny metal spoon",
+          "Corrective glasses help see clearly"
+        ],
+        "reflection_variety": "Not polished mirror reflects light, rough surfaces reflect, Moon reflects.",
+        "moon_phases": "Depending relative positions Earth, Moon Sun, slightly different part Moon illuminated night giving beautiful phases see sky.",
+        "calendar_origin": "Watching periodic cycles Moon's phases allowed humans come first calendars.",
+        "calendar_development": "Combining careful observations sunrises, sunsets, lunar cycles various calendars came.",
+        "fascination": "Calendars determine routines Earth linked motions objects far beyond planet!"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Science Overview"
+      }
+    },
+    {
+      "id": "hecu101_005",
+      "source": "hecu101.pdf",
+      "page": 5,
+      "chapter": "Exploring the Investigative World of Science",
+      "chapter_number": 1,
+      "content": {
+        "earth_connections": "Not calendars movements Sun/Moon linked. Right Earth marvellous complex patterns relationships living organisms environments.",
+        "interdependence": "Every living being—tiny insect largest whale, blades grasses tall trees—depends responds air, water, sunlight, organisms forming ecosystems support life planet.",
+        "final_chapter": "Final book put together try understand makes Earth 'just right' life recognise urgent challenges planet faces.",
+        "earth_conditions": [
+          "Perfect distance Sun: water remains liquid",
+          "Atmosphere: provides oxygen breathe shields harmful ultraviolet rays"
+        ],
+        "human_impact": "Human activities planet cause small changes temperature Earth, disrupting climate patterns dangerous consequences.",
+        "human_role": "Heart problem—possible solution—us. Influencing Earth's climate. Also ones can—must—use science understand changes guide actions.",
+        "scientific_principles": "Same principles guided journey middle stages—observing, measuring, experimenting—key helping protect delicate balance life depends.",
+        "challenges_ahead": "Challenges ahead always easy. Hope try solve difficult problems Curiosity guide."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Science Overview"
+      }
+    },
+    {
+      "id": "hecu101_006",
+      "source": "hecu101.pdf",
+      "page": 6,
+      "chapter": "Exploring the Investigative World of Science",
+      "chapter_number": 1,
+      "content": {
+        "scientific_thinking": "Help think scientist, go back question asked first page: Why one side puri thinner other?",
+        "science_accessibility": "Firstly, remember science everywhere! Don't need fancy laboratory simple experiments. Kitchen home wonderful place observe ask questions.",
+        "requirements": "Start curiosity, careful observation, asking happens if...?",
+        "observations": [
+          "Notice puri/batura puffs placed hot oil?",
+          "Phulka swells put directly flame"
+        ],
+        "scientific_questions": [
+          "Why puff balloon?",
+          "Why one side thinner other?"
+        ],
+        "universality": "Questions scientist ask—can too!",
+        "investigation_process": "See investigate simple everyday phenomenon scientist would.",
+        "first_step": "Try ask scientific question.",
+        "variable_identification": "Different things may change way puri puffs fried? Answer, may want simple experiments.",
+        "experiment_design": "Try find two main things—change/control experiment, observe see changes made difference.",
+        "controllable_variables": [
+          "Thickness/size rolled dough",
+          "Types flour (atta, maida)",
+          "Temperature hot oil",
+          "Way drop rolled dough oil (vertically? angle? slowly?)"
+        ],
+        "observable_measurements": [
+          "Yes/no: puri puffs",
+          "Time takes puff (seconds)",
+          "Very thick layer dough still gives thin side puri"
+        ],
+        "experimental_control": "Better change one thing time keeping conditions same.",
+        "example": "Wanted see effect boiling hot, hot, not hot oil, use circles dough same thickness drop same way.",
+        "documentation": "Good idea keep notes everything see sense doing experiment.",
+        "additional_observations": [
+          "Oil splatter, smell, smoke?"
+        ],
+        "further_inquiry": "After round experiments, may think questions.",
+        "extension_questions": [
+          "Puri puff better made fresh stored dough?",
+          "Happen prick hole puri frying?"
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Scientific Method"
+      }
+    },
+    {
+      "id": "hecu101_007",
+      "source": "hecu101.pdf",
+      "page": 7,
+      "chapter": "Exploring the Investigative World of Science",
+      "chapter_number": 1,
+      "content": {
+        "universal_process": "Exactly scientific experiments, simple complicated done. Idea systematic investigation.",
+        "reality_check": "Just know, even simple everyday observation—puri swelling—really completely understood scientists today!",
+        "final_encouragement": "Whether swelling puri shrinking bright part Moon puruima, careful observations guide explorations investigate world science.",
+        "closing": "Happy investigating!"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Scientific Method"
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 7,
+    "textbook": "Curiosity - Grade 8 Science",
+    "chapter": "Exploring the Investigative World of Science",
+    "chapter_number": 1,
+    "pages_covered": "1-7",
+    "topics": ["Scientific Method", "Investigation", "Observation"],
+    "subjects": ["Science"],
+    "format": "JSON for RAG implementation"
+  }
+}

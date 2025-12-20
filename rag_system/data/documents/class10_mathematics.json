@@ -1,0 +1,88 @@
+{
+    "Chapters": [
+        {
+            "chapter_number": "1",
+            "chapter_title": "Real Numbers",
+            "topics": [
+                {
+                    "topic": "Introduction to Real Numbers",
+                    "content": "In Class IX, you began your exploration of the world of real numbers and encountered irrational numbers. We continue our discussion on real numbers in this chapter. We begin with two very important properties of positive integers in Sections 1.2 and 1.3, namely the Euclid's division algorithm and the Fundamental Theorem of Arithmetic. Euclid's division algorithm, as the name suggests, has to do with divisibility of integers. Stated simply, it says any positive integer a can be divided by another positive integer b in such a way that it leaves a remainder r that is smaller than b. Many of you probably recognize this as the usual long division process. Although this result is quite easy to state and understand, it has many applications related to the divisibility properties of integers. We touch upon a few of them, and use it mainly to compute the HCF of two positive integers.\n\nThe Fundamental Theorem of Arithmetic, on the other hand, has to do something with multiplication of positive integers. You already know that every composite number can be expressed as a product of primes in a unique way — this important fact is the Fundamental Theorem of Arithmetic. Again, while it is a result that is easy to state and understand, it has some very deep and significant applications in the field of mathematics. We use the Fundamental Theorem of Arithmetic for two main applications. First, we use it to prove the irrationality of many numbers such as √2, √3, √5, etc. Second, we apply this theorem to explore when exactly the decimal expansion of a rational number, say p/q (q ≠ 0), is terminating and when it is non-terminating repeating. We do so by looking at the prime factorisation of the denominator q of p/q. You will see that the prime factorisation of q will completely reveal the nature of the decimal expansion of p/q.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "10",
+                            "subject": "Mathematics",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "Real Numbers",
+                            "section_number": "1.1",
+                            "section_title": "Introduction"
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Mathematics_Textbook_Class_10",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory"
+                            }
+                        }
+                    }
+                },
+                {
+                    "topic": "Euclid's Division Lemma",
+                    "content": "Consider the following folk puzzle. A trader was moving along a road selling eggs. An idler who didn't have much work to do, started to get the trader into a wordy duel. This grew into a fight, he pulled the basket with eggs and dashed it on the floor. The eggs broke. The trader requested the Panchayat to ask the idler to pay for the broken eggs. The Panchayat asked the trader how many eggs were broken. He gave the following response:\nIf counted in pairs, one will remain;\nIf counted in threes, two will remain;\nIf counted in fours, three will remain;\nIf counted in fives, four will remain;\nIf counted in sixes, five will remain;\nIf counted in sevens, nothing will remain;\nMy basket cannot accommodate more than 150 eggs.\n\nSo, how many eggs were there? Let us try and solve the puzzle. Let the number of eggs be a. Then working backwards, if counted in sevens, nothing remains, so a is divisible by 7. That is, a = 7q for some positive integer q. Now, the first statement says that if counted in pairs, one will remain. This means a is not divisible by 2 but leaves a remainder of 1. So, a = 2k + 1 for some positive integer k. Using Euclid's division algorithm, we can say that on dividing a by 7, the quotient is q and remainder is 0, i.e., a = 7q. So our working backwards approach is a systematic way of using Euclid's division algorithm.\n\nEuclid's division algorithm is based on Euclid's Division Lemma which states:\nGiven positive integers a and b, there exist unique integers q and r satisfying a = bq + r, where 0 ≤ r < b.\n\nLet us see how we use Euclid's division lemma to find the HCF of two positive integers. Suppose we need to find the HCF of the integers 455 and 42. We start with the larger integer, that is, 455. Then we use Euclid's lemma to get\n455 = 42 × 10 + 35\nNow consider the divisor 42 and the remainder 35, and apply the division lemma to get\n42 = 35 × 1 + 7\nNow consider the divisor 35 and the remainder 7, and apply the division lemma to get\n35 = 7 × 5 + 0\nNotice that the remainder has become zero, and we cannot proceed any further. We claim that the HCF of 455 and 42 is the divisor at this stage, i.e., 7. You can easily verify this by listing all the factors of 455 and 42. Why does this method work? It works because of the following result.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "10",
+                            "subject": "Mathematics",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "Real Numbers",
+                            "section_number": "1.2",
+                            "section_title": "Euclid's Division Lemma"
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Mathematics_Textbook_Class_10",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory|example"
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "chapter_number": "2",
+            "chapter_title": "Polynomials",
+            "topics": [
+                {
+                    "topic": "Introduction to Polynomials",
+                    "content": "In Class IX, you have studied polynomials in one variable and their degrees. Recall that if p(x) is a polynomial in x, the highest power of x in p(x) is called the degree of the polynomial p(x). For example, 4x + 2 is a polynomial in the variable x of degree 1, 2y² – 3y + 4 is a polynomial in the variable y of degree 2, 5x³ – 4x² + x – √2 is a polynomial in the variable x of degree 3 and 7u⁶ – 23 u⁴ + √3 is a polynomial in the variable u of degree 6. Polynomials of degrees 1, 2 and 3 are called linear, quadratic and cubic polynomials respectively.\n\nNow consider the polynomial p(x) = x² – 3x – 4. Then, putting x = –1 in the polynomial, we get p(–1) = (–1)² – 3(–1) – 4 = 0. We say that –1 is a zero of the polynomial x² – 3x – 4. Similarly, you can check that 4 is also a zero of the polynomial.\n\nA real number k is said to be a zero of a polynomial p(x), if p(k) = 0.\n\nYou have already studied in Class IX that a polynomial of degree n can have at most n real zeros. Now we will study the geometrical representations of linear and quadratic polynomials and the geometrical meaning of their zeroes.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "10",
+                            "subject": "Mathematics",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "2",
+                            "chapter_title": "Polynomials",
+                            "section_number": "2.1",
+                            "section_title": "Introduction"
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Mathematics_Textbook_Class_10",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory|definition"
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

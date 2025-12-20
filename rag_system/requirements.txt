@@ -1,0 +1,57 @@
+# RAG System Dependencies - All FREE tools
+# No credit card required for any of these
+
+# Core RAG Components
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+faiss-cpu>=1.8.0
+
+# Document Processing
+pypdf2>=3.0.0
+python-docx>=1.1.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+pdfplumber>=0.10.0
+
+# Text Processing
+langchain>=0.1.0
+langchain-community>=0.0.19
+tiktoken>=0.5.0
+
+# Embeddings & ML
+torch>=2.0.0
+transformers>=4.35.0
+accelerate>=0.25.0
+
+# API Framework
+fastapi>=0.100.0
+uvicorn>=0.25.0
+pydantic>=2.0.0
+
+# HTTP & Async
+httpx>=0.25.0
+aiofiles>=23.0.0
+requests>=2.31.0
+
+# Translation (FREE)
+translators>=5.8.0
+deep-translator>=1.11.0
+
+# Caching
+diskcache>=5.6.0
+python-json-logger>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Reranking
+rank-bm25>=0.2.0
+
+# CORS for API
+python-multipart>=0.0.6
+
+# Google Generative AI (for Gemini)
+google-generativeai>=0.3.0

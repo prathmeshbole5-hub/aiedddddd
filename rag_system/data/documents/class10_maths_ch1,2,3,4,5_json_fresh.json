@@ -1,0 +1,22 @@
+{
+  "textbook": {
+    "title": "Ganita Prakash | Grade 8",
+    "chapters": [
+      {
+        "chapter_number": 1,
+        "chapter_title": "A SQUARE AND A CUBE",
+        "sections": [
+          {
+            "section_title": "Square Numbers",
+            "content": [
+              {
+                "type": "paragraph",
+                "text": "Queen Ratnamanjuri had a will written that described her fortune of _ratnas_ (precious stones) and also included a puzzle. Her son Khoisnam and their 99 relatives were invited to the reading of her will. She wanted to leave all of her _ratnas_ to her son, but she knew that if she did so, all their relatives would pester Khoisnam forever. She hoped that she had taught him everything he needed to know about solving puzzles. She left the following note in her will—"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

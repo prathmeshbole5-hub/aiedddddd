@@ -1,0 +1,832 @@
+{
+  "documents": [
+    {
+      "id": "hecu103_001",
+      "source": "hecu103.pdf",
+      "page": 1,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "title": "BULLETIN BOARD",
+        "statistics": [
+          "11.4% of India's population is diabetic",
+          "28.6% Indians are obese",
+          "26.6% Indian [incomplete stat]",
+          "Air pollution is one of leading risk factors for health",
+          "Diabetes & heart attack more prevalent in people of South-east Asia: WHO",
+          "Regular handwashing reduces infection by 50%",
+          "Excessive screen watching leads to dry eye disease in children",
+          "Safe drinking water reduces cases of water and vector-borne diseases",
+          "Increase in screen time in children leads to rise in obesity, sleep disorders, and anxiety"
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology, Health"
+      }
+    },
+    {
+      "id": "hecu103_002",
+      "source": "hecu103.pdf",
+      "page": 2,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "section": "3.1 Health: Is It More Than Not Falling Sick?",
+        "analysis_question": "What do news clippings on notice board tell about people's health in our country?",
+        "health_definition_question": "Is being healthy just about not having diseases?",
+        "comprehensive_health": "Health also includes feeling good physically, staying positive, and having strong relationships.",
+        "healthy_person_description": "Healthy person takes care of body, maintains positive mindset, and enjoys social life.",
+        "activity_3.1": {
+          "title": "Let us read",
+          "case_study": "Grade 8 student moved to new school in another city. With no friends in new environment and busy parents, he felt lonely. To cope, he spent more time on phone and social media, but this made him feel worse. He stopped trying to make friends, had headaches, lost weight, could not sleep well. Doctor advised less screen time and meeting counsellor. School counsellor arranged help to support him in making friends and improving health.",
+          "think_and_reflect": [
+            "What was cause of boy's health problems?",
+            "How did his habits and surroundings affect his well-being?"
+          ]
+        },
+        "who_definition": "World Health Organization (WHO) defines health as 'state of complete physical, mental, and social well-being, and not merely absence of disease'.",
+        "characteristics_of_healthy_person": [
+          "Can perform tasks more efficiently",
+          "Cope well in different and difficult situations",
+          "Adjust well with peer groups and other members of society"
+        ],
+        "our_scientific_heritage": {
+          "title": "Ayurvedic perspective",
+          "content": "Ayurveda teaches that true health is balance of body, mind, and surroundings. Following dinacharya (daily routine) and ritucharya (seasonal routine) helps maintain balance. Eating fresh, wholesome food suited to one's prakriti (body constitution) essential. Regular exercise, cleanliness, restful sleep, and calm mind support overall well-being. Can also be achieved through yoga, meditation, mindfulness."
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "key_concept": "Health definition"
+      }
+    },
+    {
+      "id": "hecu103_003",
+      "source": "hecu103.pdf",
+      "page": 3,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "section": "3.2 How Can We Stay Healthy?",
+        "healthy_practices": "Staying healthy means eating nutritious food, maintaining hygiene, staying in clean place, exercising regularly, getting proper sleep, spending time with family and friends, having positive attitude.",
+        "activity_3.2": {
+          "title": "Let us list",
+          "part1": {
+            "instruction": "List good habits parents/teachers/elders encourage",
+            "questions": [
+              "How many already part of daily routine?",
+              "Which ones would you like to start following?"
+            ],
+            "examples": [
+              "Keep yourself clean and maintain personal hygiene",
+              "Eat healthy balanced diet",
+              "Exercise regularly",
+              "Make time to relax or meditate every day"
+            ]
+          },
+          "part2": {
+            "instruction": "Think about habits not good for health",
+            "examples": [
+              "Spending too much time on mobile phones/digital screens",
+              "Eating fast food/junk food every day",
+              "Sleeping very late/not getting enough sleep",
+              "Skipping meals, especially breakfast"
+            ]
+          }
+        },
+        "importance": "Taking care of body and mind important. Healthy habits support healthy body and healthy mind.",
+        "discussion_task": "Discuss findings with friends and teacher.",
+        "realization": "From activity and discussions, you may realize health depends on many factors.",
+        "key_factors": ["Lifestyle (how we live)", "Environment (our surroundings)"],
+        "subsection": "3.2.1 Maintain healthy lifestyle",
+        "recommendations": [
+          "Eat balanced diet with fruits, vegetables, whole grains",
+          "Avoid processed, fatty, sugary food/drinks",
+          "Stay physically active: playing outdoors, walking, running, cycling, exercising",
+          "Limit screen time, spend more time in nature",
+          "Get enough sleep for body/mind rest and recovery",
+          "Practice yoga or breathing exercises like pranayama regularly",
+          "Say 'NO' to harmful substances: tobacco, alcohol, addictive drugs"
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "key_concept": "Healthy lifestyle"
+      }
+    },
+    {
+      "id": "hecu103_004",
+      "source": "hecu103.pdf",
+      "page": 4,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "subsection": "3.2.2 Keep environment clean",
+        "activity_3.3": {
+          "title": "Let us compare",
+          "task": "Look at Fig. 3.3a and Fig. 3.3b. Which playground would you like to play in, and why?",
+          "analysis": "Most would like playground in Fig. 3.3a: clean, well-maintained, beautiful. Playground in Fig. 3.3b: polluted, dirty, unhygienic, full of flies/mosquitoes. People in such areas may fall sick more often."
+        },
+        "cleanliness_importance": "In addition to good habits and healthy lifestyle, must keep ourselves and surroundings clean.",
+        "air_quality": "Have you found it hard to breathe in place with smoke/dust? Clean air/water important for health. In cities, air pollution from vehicles/factories causes problems like coughing/asthma.",
+        "air_quality_index": "AQI helps know how clean air is.",
+        "environment_benefit": "Cleaner environment helps stay healthy and feel better.",
+        "mental_health_aspect": "Health not only about body. Feelings/relationships matter too. Even if eat well/live in clean place, may not feel good if lonely/upset.",
+        "mental_health_practices": "Spending time with friends/family, talking, laughing, having fun help keep minds healthy.",
+        "figures": [
+          "Fig. 3.3a: Clean playground",
+          "Fig. 3.3b: Dirty playground"
+        ],
+        "section": "3.3 How Do We Know That We Are Unwell?",
+        "body_functioning": "Our body usually works in certain way to keep healthy. When feel unwell, something inside may not be working as should.",
+        "symptoms_definition": "We may have symptoms: pain, tiredness, dizziness - what we feel.",
+        "signs_definition": "Signs: fever, rash, high blood pressure, swelling - can be seen/measured.",
+        "purpose": "These help doctors understand what might be making us unwell."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "key_concept": "Environment and health"
+      }
+    },
+    {
+      "id": "hecu103_005",
+      "source": "hecu103.pdf",
+      "page": 5,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "section": "3.4 Diseases: What Are Causes and Types?",
+        "disease_definition": "Disease is condition that affects normal working of body or mind. Happens when one or more organs/organ systems stop functioning properly.",
+        "causes": [
+          "Germs: bacteria, viruses, fungi, worms, protozoa (single-celled organisms)",
+          "Poor nutrition",
+          "Unhealthy lifestyle"
+        ],
+        "pathogen_definition": "Disease-causing organisms called pathogens.",
+        "duration": "Some diseases last short time, others continue long time need regular treatment/care.",
+        "classification": "Diseases grouped into two major types based on causes and spread:",
+        "types": {
+          "non_communicable": {
+            "description": "Not caused by pathogens, don't spread person to person",
+            "examples": "Cancer, diabetes, asthma",
+            "links": "Linked to lifestyle, diet, environment"
+          },
+          "communicable": {
+            "description": "Caused by pathogens, can spread person to person",
+            "examples": "Typhoid, dengue, flu, chickenpox, COVID-19"
+          }
+        },
+        "trends_in_india": "Recent years: non-communicable diseases (NCDs) like diabetes, heart disease, cancer become more common.",
+        "reasons": "Changes in lifestyle: eating processed food, less exercise, longer lives.",
+        "current_statistic": "Most deaths in India caused by NCDs.",
+        "importance": "Understanding difference helps know how diseases spread and prevent.",
+        "subsection": "3.4.1 How are communicable diseases caused and spread?",
+        "pathogen_entry": "Pathogens enter body through air, contaminated food/water, etc.",
+        "transmission_methods": [
+          "Air: infected person coughs/sneezes",
+          "Direct contact: shaking hands",
+          "Indirect: sharing personal items",
+          "Contaminated drinking water/food",
+          "Insects (vectors): mosquitoes, houseflies"
+        ],
+        "figure": "Fig. 3.4: Common methods of transmission of diseases"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "key_concept": "Disease classification"
+      }
+    },
+    {
+      "id": "hecu103_006",
+      "source": "hecu103.pdf",
+      "page": 6,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "prevention_approach": "By understanding how diseases spread, can take simple steps to protect ourselves and others.",
+        "activity_3.4": {
+          "title": "Let us find out",
+          "background": "Grade 8 students listed common communicable diseases in Table 3.1 during community campaign/library survey.",
+          "tasks": [
+            "Check information by referring to books, trusted websites, asking science teacher",
+            "Add missing details",
+            "Study table and think about simple steps to prevent each disease"
+          ],
+          "table_3.1": {
+            "title": "Some common communicable diseases affecting humans",
+            "columns": ["Diseases", "Causal agent", "Site of infection", "Symptoms", "Preventive measures"],
+            "categories": [
+              {
+                "category": "Diseases spread through air",
+                "diseases": [
+                  {
+                    "name": "Common cold and influenza",
+                    "causal_agent": "Virus",
+                    "site": "Respiratory tract",
+                    "symptoms": "Nasal congestion/discharge, sore throat, fever, cough, body ache",
+                    "prevention": "Washing hands frequently, not sharing personal items, covering mouth/nose"
+                  },
+                  {
+                    "name": "Chickenpox",
+                    "causal_agent": "Virus",
+                    "site": "Respiratory tract, skin",
+                    "symptoms": "Mild fever, itchy skin, rashes, blisters",
+                    "prevention": "Complete isolation, covering mouth/nose, vaccination"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "key_concept": "Communicable diseases"
+      }
+    },
+    {
+      "id": "hecu103_007",
+      "source": "hecu103.pdf",
+      "page": 7,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "table_3.1_continued": {
+          "diseases": [
+            {
+              "name": "Measles",
+              "causal_agent": "Virus",
+              "site": "Skin, respiratory tract",
+              "symptoms": "Fever, sore throat, reddish rashes",
+              "prevention": "Isolation, covering mouth/nose, hygiene, vaccination"
+            },
+            {
+              "name": "Tuberculosis (TB)",
+              "causal_agent": "Bacteria",
+              "site": "Lungs",
+              "symptoms": "Cough, fever, fatigue, loss appetite, night sweats",
+              "prevention": "Avoid close contact, covering mouth/nose, hygiene, vaccination"
+            }
+          ],
+          "category": "Diseases spread through contaminated water/food",
+          "diseases": [
+            {
+              "name": "Hepatitis A",
+              "causal_agent": "Virus",
+              "site": "Liver",
+              "symptoms": "Fatigue, fever, loss appetite, nausea, vomiting, jaundice, abdominal pain",
+              "prevention": "Drinking boiled water, vaccination"
+            }
+          ]
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health"
+      }
+    },
+    {
+      "id": "hecu103_008",
+      "source": "hecu103.pdf",
+      "page": 8,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "table_3.1_continued_more": {
+          "diseases": [
+            {
+              "name": "Cholera",
+              "causal_agent": "Bacteria",
+              "site": "Intestine",
+              "symptoms": "Diarrhoea, dehydration",
+              "prevention": "Personal hygiene, sanitary habits, cooked food, boiled water, vaccination"
+            },
+            {
+              "name": "Typhoid",
+              "causal_agent": "Bacteria",
+              "site": "Intestine",
+              "symptoms": "Headache, abdominal discomfort, fever, diarrhoea",
+              "prevention": "Personal hygiene, sanitary habits, cooked food, boiled water, vaccination"
+            },
+            {
+              "name": "Ascariasis (roundworms)",
+              "causal_agent": "Worms",
+              "site": "Intestine",
+              "symptoms": "Worms in stool, loss appetite, poor growth, diarrhoea, weight loss, anaemia",
+              "prevention": "Personal hygiene, sanitary habits, cooked food, boiled water"
+            }
+          ],
+          "category": "Diseases transmitted by insects",
+          "diseases": [
+            {
+              "name": "Malaria",
+              "causal_agent": "Protozoa",
+              "site": "Skin, blood",
+              "symptoms": "High fever, profuse sweating, periodic chills",
+              "prevention": "Mosquito nets/repellents, long-sleeved clothes, control mosquito breeding"
+            },
+            {
+              "name": "Dengue fever (Break bone fever)",
+              "causal_agent": "Virus",
+              "site": "Skin, blood",
+              "symptoms": "Fever, headache, muscle/joint pain, nausea",
+              "prevention": "Mosquito nets/repellents, long-sleeved clothes, control mosquito breeding, avoid still water"
+            }
+          ]
+        },
+        "prevention_summary": "Simple important precautions:",
+        "precautions_list": [
+          "Keep ourselves/surroundings clean",
+          "Practice basic hygiene daily",
+          "Wash hands with soap/water to remove pathogens",
+          "Cover mouth/nose while coughing/sneezing",
+          "Wear mask in crowded places",
+          "Avoid sharing personal items (towels, handkerchiefs)",
+          "Keep home, food, water clean",
+          "Stay home/rest when unwell to recover and minimize spreading"
+        ],
+        "question": "Are diseases always caused by infections?",
+        "worm_infections": "Some infectious diseases caused by worms living inside bodies, especially digestive system. They feed on nutrients as parasites.",
+        "parasite_definition": "Organisms that live in/on another living being.",
+        "worm_transmission": "Spread through contaminated food/water/soil, contact with infected people/animals."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "key_concept": "Disease prevention"
+      }
+    },
+    {
+      "id": "hecu103_009",
+      "source": "hecu103.pdf",
+      "page": 9,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "subsection": "3.4.2 How are non-communicable diseases caused?",
+        "recall": "Non-communicable diseases linked to lifestyle, diet, environment. Most common cause of death in India.",
+        "deficiency_diseases_recall": "Grade 6: learnt about scurvy, anaemia, goitre caused by lack of specific nutrients. Called deficiency diseases, also non-communicable.",
+        "chronic_diseases": "Diseases like cancer, diabetes, asthma often persist long time (more than 3 months) referred to as chronic diseases.",
+        "diabetes_focus": {
+          "prevalence": "Common disease becoming more prevalent in adults and children.",
+          "statistic": "India has one of highest numbers of people with diabetes in world.",
+          "causes": "Develops due to combination: hormonal imbalances, unhealthy eating, lack physical activity, overweight/obese, other reasons."
+        },
+        "activity_3.5": {
+          "title": "Let us survey",
+          "tasks": [
+            "Find three most common lifestyle-related diseases in neighbourhood",
+            "Talk to doctor/nurse/health worker/family member about lifestyle changes to prevent/manage",
+            "Consult trusted health websites, books, teachers, doctors",
+            "Fill Table 3.2"
+          ],
+          "table_3.2": {
+            "title": "Non-communicable diseases",
+            "columns": ["S.No.", "Name of common lifestyle-related diseases", "Signs and symptoms", "Suggested lifestyle change(s)"],
+            "examples": [
+              {
+                "sno": "1",
+                "disease": "Obesity",
+                "symptoms": "",
+                "suggestions": "Eating balanced diet and exercising regularly"
+              },
+              {
+                "sno": "2",
+                "disease": "Diabetes",
+                "symptoms": ["Frequent urination", "Excessive thirst", "Weight loss", "Tiredness", "Slow healing"],
+                "suggestions": ""
+              },
+              {
+                "sno": "3",
+                "disease": "High blood pressure",
+                "symptoms": "",
+                "suggestions": ""
+              }
+            ]
+          }
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "key_concept": "Non-communicable diseases"
+      }
+    },
+    {
+      "id": "hecu103_010",
+      "source": "hecu103.pdf",
+      "page": 10,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "be_a_scientist": {
+          "name": "Dr. Kamal Ranadiye (1917–2001)",
+          "achievements": "Pioneering biomedical researcher. Studied how hormones and certain viruses linked to cancer, helping improve treatment/prevention. Work showed how tobacco, diet, pollution can raise cancer risk, highlighting importance of healthy lifestyle."
+        },
+        "section": "3.5 How to Prevent and Control Diseases?",
+        "proverb": "'Prevention is better than cure.' Important to protect from both communicable and non-communicable diseases.",
+        "activity_3.6": {
+          "title": "Let us read",
+          "case_study": "Odisha — community-led sanitation campaign: In Bhadrak district, community sanitation campaign helped more people build/use toilets. Reduced open defecation significantly, improved child health with fewer cases of diarrhoea/infections.",
+          "inference_task": "What infer from case study? Simple steps like good sanitation greatly reduce spread of communicable diseases.",
+          "extension": "Find about community campaigns in your location. Share in class and discuss impact."
+        },
+        "immunity": {
+          "title": "Ability of body to fight diseases",
+          "observation": "Some people get sick more frequently than others although living in similar environment.",
+          "question": "Do you know why?",
+          "definition": "Natural ability of body to fight diseases known as immunity.",
+          "immune_system": "Body has special system called immune system that helps fight diseases.",
+          "vaccine_experience": "You might have taken drops/injections in childhood to protect from diseases like polio, measles, tetanus, hepatitis. These are vaccines."
+        },
+        "vaccine_explanation": "Vaccine helps body fight certain diseases by training immune system to recognise/attack harmful germs, providing acquired immunity—protection developed after exposure to pathogen or vaccine.",
+        "vaccine_types": [
+          "Made from weakened/dead pathogens",
+          "Made from inactive/harmless parts of pathogen",
+          "Newer vaccines instruct body cells to make harmless part of germ"
+        ],
+        "example": "Tetanus shot contains inactivated bacterial toxin, helps immune system develop protection without causing disease.",
+        "question": "Do you know when first vaccine discovered?"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "key_concept": "Disease prevention"
+      }
+    },
+    {
+      "id": "hecu103_011",
+      "source": "hecu103.pdf",
+      "page": 11,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "historical_discovery": {
+          "title": "Edward Jenner and smallpox vaccine",
+          "background": "Smallpox: deadly disease causing blisters, killing millions. Cowpox: milder disease in cows could infect humans.",
+          "discovery": "Late 1700s: English doctor Edward Jenner discovered people who had cowpox did not get smallpox.",
+          "result": "Led to invention of first vaccine, helped protect from smallpox."
+        },
+        "our_scientific_heritage": {
+          "title": "Traditional Indian variolation",
+          "content": "Long before modern vaccines, India had traditional method called variolation to protect against smallpox. Involved using material from smallpox sore to scratch skin, create mild infection, build immunity. People performing practice known as teekedaars."
+        },
+        "think_like_a_scientist": {
+          "title": "Jenner's scientific process",
+          "steps": [
+            {
+              "step": "Observations",
+              "content": "Jenner observed milkmaids who had cowpox did not catch smallpox, likely because two viruses related."
+            },
+            {
+              "step": "Hypothesis",
+              "content": "Content in pus of cowpox blisters protected people from smallpox."
+            },
+            {
+              "step": "Experimentation",
+              "content": "Tested by injecting cowpox sap into boy, who later showed no illness when exposed to smallpox."
+            },
+            {
+              "step": "Results",
+              "content": "Found people infected with cowpox sap now resistant to smallpox."
+            },
+            {
+              "step": "Application",
+              "content": "Mass vaccination eventually helped eradicate smallpox worldwide."
+            }
+          ]
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "key_concept": "Vaccine history"
+      }
+    },
+    {
+      "id": "hecu103_012",
+      "source": "hecu103.pdf",
+      "page": 12,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "vaccine_importance": [
+          "Effective way to protect people of all ages—infants to elderly",
+          "Help prevent illnesses, reduce spread of infections",
+          "Save millions of lives every year"
+        ],
+        "vaccine_nature": "Vaccines are preventive, not curative—help minimize serious diseases before happen, not treat once sick.",
+        "safety_assurance": "Some may fear/doubt vaccines, but scientists/doctors carefully test for safety.",
+        "community_protection": "Getting vaccinated protects you and people around you.",
+        "ever_heard_of": {
+          "title": "India's Role in Vaccine Production",
+          "content": "India one of world's largest vaccine producers. Manufactures vaccines on massive scale, supplies to many countries. Indian vaccine companies played key role during COVID-19 pandemic, continue support global health efforts."
+        },
+        "be_a_scientist": {
+          "name": "Dr. Maharaj Kishan Bhan",
+          "achievements": "Well-known Indian doctor/scientist. As Secretary of Department of Biotechnology, helped promote science/innovation. Played key role developing Rotavirus vaccine protecting children from diarrhoea. Believed in using research to create affordable healthcare, made big difference in India's health/biotechnology sectors."
+        },
+        "subsection": "3.5.1 Treatment of diseases",
+        "scenario": "If immune system fails to protect against infectious disease, fall ill need visit doctor.",
+        "antibiotics": "Doctor may give medicines called antibiotics which kill bacteria causing disease.",
+        "antibiotic_mechanism": "Work only against bacterial infections because target parts of bacterial cells different from human/animal cells.",
+        "antibiotic_limitation": "Do not work against viruses or diseases caused by protozoa."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "key_concept": "Treatment"
+      }
+    },
+    {
+      "id": "hecu103_013",
+      "source": "hecu103.pdf",
+      "page": 13,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "think_like_a_scientist": {
+          "title": "Discovery of Penicillin",
+          "scientist": "Alexander Fleming (1928), bacteriologist from London",
+          "discovery_story": "While studying harmful bacteria, noticed mould on discarded petri dish stopped bacteria growing. Realized mould released substance killing bacteria.",
+          "result": "Chance discovery led to penicillin, first antibiotic to treat bacterial infections."
+        },
+        "antibiotic_impact": "Though effective protecting against bacterial infections and saved millions of lives since discovery, indiscriminate use led to decline in effectiveness.",
+        "antibiotic_resistance": "Nowadays news about antibiotic resistance—phenomenon where bacteria earlier killed by antibiotic survive/multiply despite treatment.",
+        "consequences": "Makes common infections harder to treat, increases risk of complications, prolonged illness, death.",
+        "figure": "Fig. 3.5a: How antibiotic resistance spreads in community"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "key_concept": "Antibiotics"
+      }
+    },
+    {
+      "id": "hecu103_014",
+      "source": "hecu103.pdf",
+      "page": 14,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "activity_3.7": {
+          "title": "Let us infer",
+          "tasks": [
+            "Study infographic Fig. 3.5b",
+            "How antibiotic resistance developed in bacterial pathogens?",
+            "What precautions reduce antibiotic resistance?"
+          ],
+          "figure_description": "Fig. 3.5b: Development of antibiotic-resistant bacteria and preventive measures"
+        },
+        "antibiotic_resistance_prevention": "To tackle problem, must use antibiotics wisely—only when prescribed by doctor, correct dose, right duration. Avoiding unnecessary use prevents rise of resistant bacteria, keeps antibiotics effective for future generations.",
+        "traditional_medicine": {
+          "title": "Traditional medicine systems",
+          "systems": ["Ayurveda", "Siddha", "Unani"],
+          "usage": "Used in India for many years manage common health problems",
+          "materials": "Use natural substances: herbs, oils, minerals",
+          "focus": "Focus on healthy lifestyle, balanced diet",
+          "limitations": "While helpful some conditions, useful everyday well-being, may not be effective all diseases/all stages"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "key_concept": "Antibiotic resistance"
+      }
+    },
+    {
+      "id": "hecu103_015",
+      "source": "hecu103.pdf",
+      "page": 15,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "non_communicable_disease_therapies": "Focus on managing symptoms, improving quality of life through medication, lifestyle changes, rehabilitation.",
+        "key_approach": "Early diagnosis and continuous care key to control disease progression, prevent complications.",
+        "section": "Snapshots",
+        "key_points": [
+          "Health means complete physical, mental, social well-being—not just absence of disease",
+          "Being happy helps stay active/healthy, good health improves mood. Health/happiness closely related",
+          "Disease affects normal working of body/mind",
+          "Symptoms: what we feel (pain/tiredness); Signs: can be seen/measured (fever/rash)",
+          "Non-communicable diseases like diabetes/heart disease caused by lifestyle/environmental factors, not germs. Can often be prevented with healthy habits, lifestyle changes, regular exercise",
+          "Infectious diseases caused by pathogens like bacteria, viruses, worms",
+          "Immune system helps protect from harmful pathogens",
+          "Vaccines train immune system using dead, weakened, harmless parts of germ to prevent disease",
+          "Diagnosis/treatment important managing/curing diseases"
+        ],
+        "section": "Keep the curiosity alive",
+        "question_1": {
+          "type": "classification",
+          "task": "Group diseases in images as communicable or non-communicable",
+          "diseases": ["Cold and flu", "Typhoid", "Diabetes", "Asthma", "Chickenpox"]
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "section": "Summary"
+      }
+    },
+    {
+      "id": "hecu103_016",
+      "source": "hecu103.pdf",
+      "page": 16,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "question_2": {
+          "type": "multiple_choice",
+          "question": "Diseases broadly grouped communicable/non-communicable. Identify non-communicable diseases from: (i) Typhoid (ii) Asthma (iii) Diabetes (iv) Measles",
+          "options": [
+            "(i) and (ii)",
+            "(ii) and (iii)",
+            "(i) and (iv)",
+            "(ii) and (iv)"
+          ]
+        },
+        "question_3": {
+          "type": "scenario_based",
+          "scenario": "Flu outbreak in school. Several classmates absent, some coming coughing/sneezing.",
+          "questions": [
+            "What immediate actions should school take prevent further spread?",
+            "If classmate sharing bench shows flu symptoms, how respond considerate way without rude/hurtful?",
+            "How protect yourself/others getting infected?"
+          ]
+        },
+        "question_4": {
+          "type": "travel_scenario",
+          "scenario": "Family planning travel to city where malaria prevalent.",
+          "questions": [
+            "What precautions take before, during, after trip?",
+            "How explain importance mosquito nets/repellents to sibling?",
+            "What happen if travellers ignore health advisories?"
+          ]
+        },
+        "question_5": {
+          "type": "behavioral_scenario",
+          "scenario": "Uncle started smoking to fit in with friends, though known smoking harms health/causes death.",
+          "questions": [
+            "What say to him make stop without rude?",
+            "What do if friend offers cigarette at party?",
+            "How schools help prevent students indulging harmful habits?"
+          ]
+        },
+        "question_6": {
+          "type": "critical_thinking",
+          "statement": "Saniya claims: 'Antibiotics cure any infection, so we don't need worry diseases.'",
+          "task": "What question(s) can Vinita ask help Saniya understand statement incorrect?"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "section": "Exercises"
+      }
+    },
+    {
+      "id": "hecu103_017",
+      "source": "hecu103.pdf",
+      "page": 17,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "question_7": {
+          "type": "data_analysis",
+          "data": {
+            "title": "Dengue cases reported in hospital over one year",
+            "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+            "cases": [10, 12, 15, 18, 22, 40, 65, 65, 65, 30, 30, 20]
+          },
+          "tasks": [
+            "Make bar graph: cases on Y-axis, month on X-axis",
+            "Critically analyse findings",
+            "Answer: (i) Which three months highest cases? (ii) Which month(s) lowest? (iii) What natural/environmental factors peak months contribute increase? (iv) Suggest preventive steps community/government take before peak season reduce spread"
+          ]
+        },
+        "question_8": {
+          "type": "campaign_design",
+          "scenario": "Imagine in charge of school health campaign",
+          "task": "What key messages use reduce communicable/non-communicable diseases?"
+        },
+        "question_9": {
+          "type": "explanation",
+          "question": "Recommended not take antibiotic for viral infection like cold/cough/flu. Provide possible reason."
+        },
+        "question_10": {
+          "type": "identification",
+          "question": "Which disease(s) among following spread if drinking water contaminated by excreta from infected person? Hepatitis A, Tuberculosis, Poliomyelitis, Cholera, Chickenpox."
+        },
+        "prompt": "Prepare some questions based on your learnings so far..."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "section": "Exercises"
+      }
+    },
+    {
+      "id": "hecu103_018",
+      "source": "hecu103.pdf",
+      "page": 18,
+      "chapter": "Health: The Ultimate Treasure",
+      "chapter_number": 3,
+      "content": {
+        "question_11": {
+          "type": "immunology",
+          "observation": "When body encounters pathogen first time, immune response generally low but on exposure same pathogen again, response much more compared first exposure.",
+          "question": "Why is it so?"
+        },
+        "section": "Discover, design, and debate",
+        "projects": [
+          {
+            "title": "Health diary",
+            "description": "Maintain health diary at least month track food, hygiene, exercise, sleep, screen time, emotional state."
+          },
+          {
+            "title": "Indian scientists research",
+            "description": "Read about Indian scientists: Suniti Solomon, Asima Chatterjee, Dr. Yellapragada Subbarao, Dr. Mary Poonen Lukose for contributions health/diseases."
+          },
+          {
+            "title": "Smallpox eradication debate",
+            "description": "Deadly disease smallpox eradicated by vaccination. Discover how done why worked. Debate whether everyone required get vaccinated protect others."
+          },
+          {
+            "title": "CPR training",
+            "description": "According current guidelines, learn correct sequence steps performing cardiopulmonary resuscitation (CPR) on adult case sudden stoppage breathing. School invite doctor/professional demonstrate mock drill."
+          },
+          {
+            "title": "Doctor interaction",
+            "description": "Invite doctor school. Students encouraged interact doctor issues malnutrition, under-nutrition, over-nutrition."
+          },
+          {
+            "title": "Health card design",
+            "description": "If given opportunity create health card, what include? Create own health card have discussion."
+          },
+          {
+            "title": "Fast food debate",
+            "description": "Debate: 'Are ill-effects fast food on companion animals?'"
+          }
+        ],
+        "reflection_prompt": "Reflect on questions framed by your friends and try to answer..."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Health",
+        "section": "Projects"
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 18,
+    "textbook": "Curiosity - Grade 8 Science",
+    "chapter": "Health: The Ultimate Treasure",
+    "chapter_number": 3,
+    "pages_covered": "1-18",
+    "topics": ["Health", "Diseases", "Immunity", "Vaccines", "Prevention"],
+    "subjects": ["Biology", "Health"],
+    "format": "JSON for RAG implementation"
+  }
+}

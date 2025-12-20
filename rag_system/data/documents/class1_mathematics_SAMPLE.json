@@ -1,0 +1,34 @@
+{
+    "Chapters": [
+        {
+            "chapter_number": "1",
+            "chapter_title": "Numbers from 1 to 9",
+            "topics": [
+                {
+                    "topic": "Counting Objects",
+                    "content": "Learning to count is the first step in mathematics. We can count things around us like toys, fruits, and books. Start by counting from 1 to 5, then gradually move to 9. Practice by counting fingers, pencils, or stones. Remember: each number represents a quantity.",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "1",
+                            "subject": "Mathematics",
+                            "curriculum_board": "Sample",
+                            "chapter_number": "1",
+                            "chapter_title": "Numbers from 1 to 9",
+                            "section_number": "1.1",
+                            "section_title": "Counting Objects"
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "Demo",
+                                "book_title": "Mathematics_Sample_Class_1",
+                                "publisher": "Educational Demo",
+                                "language": "English",
+                                "content_type": "theory"
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

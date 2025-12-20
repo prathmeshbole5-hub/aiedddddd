@@ -1,0 +1,900 @@
+{
+  "documents": [
+    {
+      "id": "hecu102_001",
+      "source": "hecu102.pdf",
+      "page": 1,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "title": "The Invisible Living World: Beyond Our Naked Eye",
+        "chapter_number": "2",
+        "section": "Probe and ponder",
+        "questions": [
+          "Have you ever wondered what you might see if invisible world around you became visible?",
+          "How do you think observation of hidden world might change way you think about size, complexity, or even what counts as 'living'?",
+          "Have you thought how these tiny living beings interact with each other?",
+          "Share your questions"
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology"
+      }
+    },
+    {
+      "id": "hecu102_002",
+      "source": "hecu102.pdf",
+      "page": 2,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "human_vision_limitation": "Human eye only sees objects above certain size. For long time, many tiny things remained unknown.",
+        "lens_discovery": "Long ago, discovered curved piece of glass could make small things look bigger. Piece shaped like lentil seed—thick middle, thin edge—called lens.",
+        "technological_progress": "Lenses improved become more powerful. Each new tool (magnifying glasses to microscopes) helped see what eyes could not.",
+        "microscope_impact": "Invention opened fascinating hidden world filled with tiny living creatures.",
+        "chapter_scope": "Explore some life forms.",
+        "diversity_recap": "Learned about amazing variety living beings. Beautiful plants/animals of shapes, sizes, colors. Some tiny, others big. Differ structure/features.",
+        "organism_definition": "All living beings, plants/animals, called organisms.",
+        "question": "Have you noticed smallest organism around visible naked eye? Think—how small thing eyes actually see?",
+        "observation_aids": "People use reading glasses, magnifying glass.",
+        "activity_2.1": {
+          "title": "Let us observe",
+          "materials": ["Round-bottom glass flask", "Water", "Cork", "Book", "Magnifying glass"],
+          "procedure": [
+            "Fill flask with water",
+            "Close mouth with cork",
+            "Place flask on open book, look at letters through it",
+            "Use magnifying glass look at small organisms (ant)"
+          ],
+          "observation": "Letters appear larger through flask (acts like magnifying glass). Details of ant body clearer.",
+          "historical_context": "Long time people curious explore tiny organisms, couldn't see naked eyes.",
+          "questions": ["How finally discover invisible world?", "Which scientific discovery helped see tiny world first time?"]
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Microscopy"
+      }
+    },
+    {
+      "id": "hecu102_003",
+      "source": "hecu102.pdf",
+      "page": 3,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "ever_heard_of": [
+          {
+            "scientist": "Robert Hooke (1665)",
+            "achievement": "Published Micrographia with detailed drawings tiny things never seen before using microscope.",
+            "microscope_capability": "Made things look 200-300 times bigger than unaided eye.",
+            "cell_discovery": "Looked thin slice cork, saw made many small empty spaces. Compartments reminded honeycomb. Called each small space cell.",
+            "significance": "First time word cell used science describe basic unit life."
+          },
+          {
+            "scientist": "Antonie van Leeuwenhoek (1660s)",
+            "achievement": "Made better lenses, built more useful microscopes.",
+            "discovery": "First clearly see/describe tiny living things: bacteria, blood cells.",
+            "title": "Father of Microbiology"
+          }
+        ],
+        "figures": [
+          "Fig. 2.2: (a) Micrographia book",
+          "Fig. 2.2: (b) Microscope of Robert Hooke",
+          "Fig. 2.2: (c) Cork cells published Micrographia"
+        ],
+        "section": "2.1 What Is a Cell?",
+        "fundamental_statement": "All living beings made up of cells.",
+        "exploration_goal": "Take closer look basic structure cell using microscope."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Cell discovery"
+      }
+    },
+    {
+      "id": "hecu102_004",
+      "source": "hecu102.pdf",
+      "page": 4,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "activity_2.2": {
+          "title": "Let us study a cell (Teacher demonstration)",
+          "materials": ["Onion bulb", "Water", "Forceps", "Petri dishes", "Safranin stain", "Glycerin", "Glass slide", "Coverslip", "Blotting paper", "Microscope/foldscope"],
+          "procedure": [
+            "Wash onion thoroughly",
+            "Cut onion vertically pieces",
+            "Pull thin transparent layer (onion peel) inner surface forceps",
+            "Place peel petri dish few drops safranin 30 seconds (stains pink)",
+            "Transfer stained peel another petri dish water rinse extra stain",
+            "Place stained peel glass slide thin brush",
+            "Put drop glycerin over peel",
+            "Slowly place coverslip using needle (avoid air bubbles)",
+            "Wipe extra glycerin edges blotting paper",
+            "View slide microscope/foldscope, compare Fig. 2.3c"
+          ],
+          "questions": ["What similarities find Fig. 2.3c and Fig. 2.3d?"],
+          "observation": "Nearly rectangular structures under microscope. Cells onion peel closely arranged no space between.",
+          "generalization": "Try observe peels leaves different plants. Find all plants made cells.",
+          "question": "What think body animal made of?",
+          "figures": [
+            "Fig. 2.3a: Removing onion peel onion bulb",
+            "Fig. 2.3b: Mounting onion peel glycerin needle",
+            "Fig. 2.3c: Structure onion peel microscope",
+            "Fig. 2.3d: Wall made brick"
+          ]
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Plant cell structure"
+      }
+    },
+    {
+      "id": "hecu102_005",
+      "source": "hecu102.pdf",
+      "page": 5,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "activity_2.3": {
+          "title": "Let us investigate",
+          "materials": ["Clean toothpick", "Glass slide", "Water", "Methylene blue stain", "Glycerin", "Coverslip", "Blotting paper", "Microscope"],
+          "procedure": [
+            "Rinse mouth clean water",
+            "Use blunt end clean toothpick gently scrape inside cheek",
+            "Place scraped material drop water clean glass slide, spread evenly",
+            "Add drop methylene blue over material",
+            "After minute, add drop glycerin prevent drying",
+            "Carefully place clean coverslip material",
+            "Remove excess glycerin edges blotting paper",
+            "Observe slide microscope, draw notebook"
+          ],
+          "observation": "Polygon-shaped structure (cheek cells) forming inner lining mouth.",
+          "comparison_task": "What similarities/differences observed between onion peel cells (Activity 2.2) human cheek cells?",
+          "cell_parts_identified": "Cells have three main parts: thin outer lining (cell membrane), central region, small round structure inside (nucleus).",
+          "definitions": [
+            "Cell membrane: Outer layer",
+            "Nucleus: Round structure middle, covered thin membrane",
+            "Cytoplasm: Space between cell membrane nucleus"
+          ],
+          "basic_cell_parts": "Three basic parts: cell membrane, cytoplasm, nucleus.",
+          "additional_structure": "Some cells like onion peel have extra outer layer: cell wall.",
+          "questions": [
+            "Importance these structures?",
+            "Functions perform?",
+            "Functions important maintenance life?"
+          ],
+          "functions": [
+            "Cell membrane: Encloses cytoplasm/nucleus, separates cells, porous allows entry essential materials/exit waste",
+            "Cytoplasm: Contains components/compounds (carbohydrates, proteins, fats, mineral salts), most life processes occur",
+            "Nucleus: Regulates all activities within cell, regulates growth",
+            "Cell wall (plant): Provides rigidity/strength, why cells arranged compactly look firm"
+          ],
+          "figure": "Fig. 2.4: Mount of human cheek cells"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Animal cell structure"
+      }
+    },
+    {
+      "id": "hecu102_006",
+      "source": "hecu102.pdf",
+      "page": 6,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "a_step_further": {
+          "title": "Additional cell structures",
+          "plant_cell_features": [
+            "Plastids: Tiny rod-shaped structures. Chloroplasts contain chlorophyll (green, photosynthesis). Non-green parts help storage.",
+            "Vacuole: Large empty-looking space. Stores important substances, removes waste, maintains shape. Gives strength/support."
+          ],
+          "animal_cell_features": "Vacuoles usually not present. If present, small, store substances dissolved water.",
+          "conclusion": "Cell not simple bag liquid—complex structure many parts, each special function allow cell/organism work."
+        },
+        "figures": [
+          "Fig. 2.5a: Schematic animal cell (cell membrane, nucleus, cytoplasm, mitochondria, small vacuoles)",
+          "Fig. 2.5b: Schematic plant cell (cell wall, cell membrane, nucleus, chloroplast, cytoplasm, vacuole, mitochondria)"
+        ],
+        "understanding_progress": "Now understand basic structure cell. Plant/animal cells differ shape/structure.",
+        "question": "Do different animal cells vary shape/structure?",
+        "subsection": "2.1.1 Variation in shape and structure of cells",
+        "examples": [
+          "Muscle cell: Spindle-shaped",
+          "Nerve cell: Very long with branches"
+        ],
+        "observations": "Some cells round, others long thin. Number cells varies different organisms.",
+        "questions": [
+          "Why cells look different each other?",
+          "Does shape/structure relate function?"
+        ],
+        "figures": [
+          "Fig. 2.6a: Muscle cell",
+          "Fig. 2.6b: Nerve cell"
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Cell diversity"
+      }
+    },
+    {
+      "id": "hecu102_007",
+      "source": "hecu102.pdf",
+      "page": 7,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "function_shape_relationship": "Unique shape, size, structure help carry specific functions.",
+        "question": "How cells help performing various functions body?",
+        "cheek_cell_function": "Inner cheek cells thin flat, form protective lining inner surface cheek.",
+        "nerve_cell_function": "Neurons carry messages. Elongated shape/branched structure help reach different parts body pass messages quickly.",
+        "plant_cell_variation": "Plant cells rectangular, elongated, oval, tube-like. Some form long tubes carry water throughout plant.",
+        "digestive_system_example": "Recall digestive system Grade 7. Different parts made different cells.",
+        "specific_examples": [
+          "Food pipe: Muscle cells contract/relax wave-like push food stomach",
+          "Stomach: Muscle cells churn food; Other cells inner lining produce digestive juices/acid break food"
+        ],
+        "collaboration": "All cells work together make digestion possible.",
+        "section": "2.2 What Are Levels of Organisation in Body of Living Organism?",
+        "complexity": "Body organised complex way.",
+        "levels": [
+          "Cell: Basic unit life (like brick wall)",
+          "Tissue: Group similar cells",
+          "Organ: Different tissues organised",
+          "Organ system: Several organs work together perform major function",
+          "Organism: All organ systems make complete organism (plant/animal)"
+        ],
+        "sequence": "Cell → Tissue → Organ → Organ system → Organism",
+        "purpose": "Help understand simple building blocks (cells) come together form complex living being.",
+        "origin": "Life complex organisms begins single cell—'egg'. Egg divides repeatedly form complete living being many cells.",
+        "multicellular_definition": "Such living beings called multicellular organisms.",
+        "examples": "Animals (including humans), plants.",
+        "figure": "Fig. 2.7: Levels of organisation: (a) Cell, (b) Tissue, (c) Organ, (d) Organ system, (e) Organism"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Biological organization"
+      }
+    },
+    {
+      "id": "hecu102_008",
+      "source": "hecu102.pdf",
+      "page": 8,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "ever_heard_of": {
+          "title": "Largest known cell",
+          "content": "Yolk ostrich egg single cell—largest known cell living world—measuring 130-170 mm diameter. Contains extra non-cellular material: shell protection, white liquid nourishes cell during development."
+        },
+        "section": "2.3 What Are Microorganisms?",
+        "characteristics": [
+          "Made just one/very few cells",
+          "So small cannot see naked eye",
+          "Called microorganisms"
+        ],
+        "types": [
+          "Unicellular: Bacteria, Amoeba (one cell)",
+          "Multicellular: Some fungi, algae (many cells)"
+        ],
+        "habitats": "Found everywhere: water, soil, air, inside body.",
+        "questions": ["What cells look like?", "Like plant/animal cells or different?"],
+        "observation_tool": "Need microscope magnifies size makes visible.",
+        "foldscope_introduction": "Scientists created low-cost foldable paper microscope (foldscope). May not provide same details high-powered lab microscopes but make microscopic world accessible.",
+        "exploration_prompt": "Take closer look fascinating world microbes.",
+        "activity_2.4": {
+          "title": "Let us observe pond water/stagnant water",
+          "materials": ["Container", "Pond/stagnant water", "Dropper", "Microscope/foldscope slide", "Coverslip"],
+          "procedure": [
+            "Collect pond/stagnant water teacher/elder",
+            "Use dropper place drop water microscope/foldscope slide",
+            "Put coverslip observe microscope/foldscope",
+            "Observe tiny organisms"
+          ]
+        },
+        "activity_2.5": {
+          "title": "Let us observe soil suspension",
+          "materials": ["Beaker", "Moist soil", "Spoon/gloves", "Water", "Glass rod", "Dropper", "Microscope slide", "Coverslip"],
+          "procedure": [
+            "Collect moist soil field/garden (use spoon/gloves, not bare hands)",
+            "Pour water beaker, stir glass rod (creates soil suspension)",
+            "Keep aside time let mixture settle",
+            "Use dropper take drop water top layer",
+            "Place drop microscope slide",
+            "Cover gently coverslip observe microscope"
+          ],
+          "figure": "Fig. 2.8: Observing soil suspension"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Microorganisms"
+      }
+    },
+    {
+      "id": "hecu102_009",
+      "source": "hecu102.pdf",
+      "page": 9,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "activity_2.5_observation": "May observe small moving organisms similar Activity 2.4.",
+        "conclusion": "Soil suspension contains variety tiny creatures cannot see unaided eye.",
+        "definition": "Tiny creatures not visible naked eye called microorganisms (micro = very small; organisms = living beings) or microbes.",
+        "activity_2.6": {
+          "title": "Let us study",
+          "background": "Grade 8 students performed Activities 2.4/2.5, collected library/internet information.",
+          "tables": {
+            "table_2.1": {
+              "title": "Organisms present pond water",
+              "columns": ["S.No.", "Diagram", "Remarks"],
+              "entries": [
+                {
+                  "sno": "1",
+                  "organism": "Amoeba (Protozoa)",
+                  "remarks": "Single cell, moving, irregular shape"
+                },
+                {
+                  "sno": "2",
+                  "organism": "Paramecium (Protozoa)",
+                  "remarks": "Single cell, moves place place, movement specialized structures"
+                },
+                {
+                  "sno": "3",
+                  "organism": "Algae",
+                  "remarks": "Single cell, looks green green pigment, movement specialized structures"
+                }
+              ]
+            }
+          },
+          "task": "Record if find any categories organisms."
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Microbe identification"
+      }
+    },
+    {
+      "id": "hecu102_010",
+      "source": "hecu102.pdf",
+      "page": 10,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "tables_continued": {
+          "table_2.2": {
+            "title": "Organisms present soil suspension",
+            "columns": ["S.No.", "Diagram", "Remarks"],
+            "entries": [
+              {
+                "sno": "1",
+                "organism": "Bread mould (Fungi)",
+                "remarks": "Branched filament without chlorophyll sac-like structure"
+              },
+              {
+                "sno": "2",
+                "organism": "Mould (Fungi)",
+                "remarks": "Branched filament without chlorophyll brush-like structure"
+              },
+              {
+                "sno": "3",
+                "organism": "Algae",
+                "remarks": "Spherical, chlorophyll green pigment"
+              },
+              {
+                "sno": "4",
+                "organism": "Bacteria",
+                "remarks": "Spherical, comma, spiral/rod-shaped, one long hair-like structure many small hair-like projections around cell"
+              }
+            ]
+          }
+        },
+        "student_task": "Did observe microorganisms something different? Record notebook discuss class.",
+        "microscope_capability": "Microscope magnifies 100-400 times.",
+        "significance": "Though small size, play important role lives.",
+        "ever_heard_of": {
+          "title": "Viruses",
+          "content": "Microscopic acellular. Multiply enter living cell. May infect plants, animals, bacterial cells, cause disease."
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Microbe types"
+      }
+    },
+    {
+      "id": "hecu102_011",
+      "source": "hecu102.pdf",
+      "page": 11,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "section": "2.4 How Are We Connected to Microbes?",
+        "question": "Can find microorganisms other places?",
+        "discussion_prompt": "Have seen lemon/tomato/orange/food rot left outside time? Notice powdery/cotton-like growth (Fig. 2.9).",
+        "explanation": "Happens infected microbes.",
+        "questions": ["Where microbes come?", "How contact food?"],
+        "answer": "Microorganisms everywhere: water, soil, air, some food.",
+        "preservation_question": "Why microorganisms not infect pickles/murabbas?",
+        "preservation_answer": "Add spices salt/sugar act preservatives. High concentration salt/sugar not allow organisms grow.",
+        "exploration_suggestion": "Use foldscope/microscope explore surfaces leaves, stems, roots, any part see them.",
+        "diversity": "Like plants/animals, microorganisms show great diversity.",
+        "extreme_habitats": "Some found extreme conditions: hot water springs, snow cold zones, moderate temperatures.",
+        "gut_bacteria": "Some live inside bodies, especially gut. Intestine bacteria help digestion (studied Grade 7).",
+        "shape_variation": "Microorganisms vary shape, size, structure: spherical, rod-shape, irregular.",
+        "role_questions": [
+          "How diversity play role daily life?",
+          "How help clean environment?"
+        ],
+        "subsection": "2.4.1 Key players cleaning environment",
+        "activity_2.7": {
+          "title": "Let us do",
+          "materials": ["Empty container", "Garden soil", "Fruit/vegetable peels"],
+          "procedure": [
+            "Fill container halfway garden soil",
+            "Add fruit/vegetable peels",
+            "Put layer soil top, leave aside",
+            "After 2-3 weeks observe changes"
+          ],
+          "question": "Observe difference contents container?"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Microbe roles"
+      }
+    },
+    {
+      "id": "hecu102_012",
+      "source": "hecu102.pdf",
+      "page": 12,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "activity_2.7_observation": "Peels turned dark-coloured material (manure).",
+        "manure_properties": "Rich nutrients, helps increase soil fertility.",
+        "question": "How peels turn manure?",
+        "explanation": "Soil contains microorganisms (fungi, bacteria) act plant waste, slowly break simpler nutrient-rich manure.",
+        "gardening_practice": "Gardeners collect dry leaves/plant waste put pits make natural manure.",
+        "our_scientific_heritage": {
+          "title": "Ancient Indian references",
+          "content": "Vedic texts reference word 'Krimi' meaning tiny entities including 'Drishya' (visible) 'Adrishya' (invisible). Mention beneficial/harmful effects. Atharvaveda refers 'Krimi'."
+        },
+        "natural_decomposition": "Decaying plants/fallen leaves stored/disappear time because microorganisms breakdown turn simpler substances rich nutrients.",
+        "nutrient_cycle": "Nutrients return soil help plants grow better.",
+        "animal_decomposition": "Microorganisms decompose dead animals.",
+        "recycling_role": "Microbes recycle waste, return important nutrients nature.",
+        "conditions": "Manure formation optimal temperature appropriate moisture.",
+        "conclusion": "Bacteria/fungi microorganisms play important role lives. Helpful bacteria decompose animal wastes dung.",
+        "inference": "Microorganisms help plant growth, clean environment breaking waste.",
+        "thought_experiment": "Think what happen microorganisms not exist Earth?"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Decomposition"
+      }
+    },
+    {
+      "id": "hecu102_013",
+      "source": "hecu102.pdf",
+      "page": 13,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "a_step_further": {
+          "title": "Microbes biogas source",
+          "content": "Many microorganisms (bacteria, fungi) live oxygen-free environment. Some bacteria decompose plant/animal waste/household wastewater. Process releases mixture gases: carbon dioxide, high proportion methane.",
+          "uses": "Methane used fuel: cooking, heating, electricity, vehicles."
+        },
+        "be_a_scientist": {
+          "name": "Dr. Ananda Mohan Chakrabarty (1938–2020)",
+          "achievements": "Studied bacteria. 1971 developed special bacterium break oil spills, clean environment. Received patent 1980. Patent copyright given person no one copy/use/sell invention permission.",
+          "significance": "Work showed microorganisms solve environmental problems pollution.",
+          "legacy": "Remembered contributions science, protecting environment microbes.",
+          "question": "What other problems think solved help microorganisms?"
+        },
+        "subsection": "2.4.2 Microorganisms and food",
+        "kitchen_exploration": "Understand performing kitchen activities.",
+        "activity_2.8": {
+          "title": "Let us perform",
+          "materials": ["Two bowls A/B", "Flour (atta/maida)", "Sugar", "Yeast powder", "Warm water"],
+          "procedure": [
+            "Take 200g flour each bowl, add pinch sugar",
+            "Bowl A: Add small amount yeast powder, mix well",
+            "Bowl B: No yeast (comparison)",
+            "Knead flour both bowls warm water make soft dough",
+            "Cover dough damp cloth, keep warm place",
+            "Observe both bowls 4-5 hours"
+          ],
+          "questions": [
+            "Find change volume/smell/texture dough?",
+            "If not, leave more time"
+          ],
+          "observation": "Dough bowl A (yeast) risen slightly, fluffy, different smell compared without yeast.",
+          "questions_analysis": [
+            "Why happen?",
+            "Role yeast?",
+            "Why add sugar/warm water flour?"
+          ],
+          "figures": [
+            "Fig. 2.11a: Dough bowl A",
+            "Fig. 2.11b: Dough bowl B"
+          ]
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Yeast fermentation"
+      }
+    },
+    {
+      "id": "hecu102_014",
+      "source": "hecu102.pdf",
+      "page": 14,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "yeast_explanation": {
+          "classification": "Yeast type microorganism, belongs fungi.",
+          "growth_conditions": "Grows well warm conditions.",
+          "respiration": "Like organisms, yeast respires breaks food release energy growth/life processes.",
+          "byproducts": "Releases carbon dioxide (forms bubbles makes dough soft/fluffy), produces small alcohol (gives dough slightly different smell)."
+        },
+        "culinary_uses": "Property used making breads, cakes.",
+        "other_bacteria": "Bacteria like Lactobacillus help fermentation batter idli/dosa, dough bhatura.",
+        "activity_2.9": {
+          "title": "Let us prepare",
+          "materials": ["Two small glass bowls A/B", "Milk (lukewarm/cold)", "Curd", "Spoon"],
+          "procedure": [
+            "Pour lukewarm milk bowl A, cold milk bowl B",
+            "Add small spoonful curd each bowl, mix well spoon",
+            "Cover both bowls",
+            "Keep bowl A warm place, bowl B cool place (refrigerator) few hours/overnight",
+            "Observe changes glass bowls",
+            "Write predictions/observations Table 2.4"
+          ],
+          "table_2.4": {
+            "title": "Testing curd formation milk different conditions",
+            "columns": ["", "Change appearance milk", "Change color milk", "Possible reason"],
+            "rows": [
+              {"condition": "Bowl A", "comparison": "Bowl B"},
+              {"condition": "Prediction"},
+              {"condition": "Observation"}
+            ]
+          }
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Curd formation"
+      }
+    },
+    {
+      "id": "hecu102_015",
+      "source": "hecu102.pdf",
+      "page": 15,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "activity_2.9_observations": [
+          "Bowl A: Milk turned curd after hours, little sour",
+          "Bowl B: Milk not curdled, might little sour"
+        ],
+        "explanation": "Curd contains bacteria (Lactobacillus). Feeds sugar milk (lactose), multiplies, ferments milk form curd.",
+        "difference_from_yeast": "Instead alcohol, bacteria produce lactic acid makes curd sour.",
+        "temperature_effect": "Bacteria grow well warm conditions. Curd formed bowl A not B.",
+        "categorization": "Microorganisms categorized: protozoa, fungi, bacteria, some algae.",
+        "nitrogen_fixing_bacteria": "Rhizobium forms swollen nodules lives roots legumes (beans, peas, lentils).",
+        "process": "Traps nitrogen air makes useful plants.",
+        "benefits": [
+          "Helps plants grow better without chemical fertilizers",
+          "Farmers grow legumes rotation other crops",
+          "Naturally increases nitrogen soil, keeps healthy next crop"
+        ],
+        "figure": "Fig. 2.12: Root nodules Cowpea plant contain Rhizobium",
+        "subsection": "2.4.3 Amazing microalgae: tiny helpers water",
+        "characteristics": [
+          "Microscopic plant-like organisms live water, soil, air, trees",
+          "Make own food sunlight",
+          "Release oxygen, produce more than half Earth's oxygen supply",
+          "Rich nutrients, food source aquatic animals"
+        ],
+        "examples_uses": "Spirulina, Chlorella, Diatoms used health supplements medicines.",
+        "environmental_role": "Help clean water, make biofuel.",
+        "threats": "Pollution, climate change, habitat destruction threatening diversity/abundance.",
+        "conservation_importance": "Important conserve tiny organisms protect environment maintain oxygen balance Earth."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Microalgae"
+      }
+    },
+    {
+      "id": "hecu102_016",
+      "source": "hecu102.pdf",
+      "page": 16,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "ever_heard_of": {
+          "title": "Spirulina superfood",
+          "properties": [
+            "Called superfood health benefits",
+            "Good source vitamin B12 essential body",
+            "High protein (>60% body weight), low fat/sugar"
+          ],
+          "cultivation_steps": [
+            "Set clear glass tank bright place away direct sunlight",
+            "Cover shade net/moderate temperature",
+            "Fill tank pond water",
+            "Add living Spirulina collected pond",
+            "Stir growing Spirulina twice week",
+            "After 3-6 weeks harvest filtering fine cloth"
+          ],
+          "significance": "Farming Spirulina becoming feasible livelihood opportunity.",
+          "conservation_value": "Conservation good practice ensuring food security livelihood development."
+        },
+        "section": "2.5 Why Is Cell Considered Basic Unit of Life?",
+        "fundamental_statement": "Body all living organisms made tiny building blocks cells.",
+        "cell_capability": "Single cell contains various components help organisms perform functions.",
+        "multicellular_organisms": "Plants/animals many cells—multicellular.",
+        "collaboration": "Cells carry specialized functions individually cooperate each other increase chance survival.",
+        "unicellular_organisms": "Bacteria/protozoa one cell—unicellular. Carry all functions necessary survival single cell.",
+        "other_microbes": "Algae/fungi one/more cells.",
+        "examples": "Yeast unicellular fungus, mould multicellular fungus.",
+        "figure": "Fig. 2.13: Bacterial cell showing nucleoid region"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "key_concept": "Cell as basic unit"
+      }
+    },
+    {
+      "id": "hecu102_017",
+      "source": "hecu102.pdf",
+      "page": 17,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "cell_structure_comparison": [
+          "Cells microorganisms surrounded cell membrane (like plant/animal)",
+          "Fungi cells: Have cell wall, no chloroplasts cannot make own food photosynthesis",
+          "Bacterial cells: No well-defined nucleus/nuclear membrane. Have nucleoid"
+        ],
+        "distinguishing_feature": "Nucleoid feature distinguishes bacteria yeast, protozoa, algae, fungi, plants, animals.",
+        "advanced_microscopy": "For subcellular components need microscopes high magnification. Electron microscope magnifies ~1,000,000×, see more structures.",
+        "chapter_conclusion": "All living beings (including microorganisms) made one/more cells. Cells differ size, shape, structure. Plant/animal cells differences.",
+        "purpose": "Understanding differences learn organisms function differently.",
+        "note": "Learned beneficial microorganisms. Some microbes cause diseases plants/animals/humans. Learn diseases next chapter.",
+        "section": "Snapshots",
+        "key_points": [
+          "Microorganisms small-sized, not visible unaided eye",
+          "Live all environments, bodies plants/animals",
+          "Unicellular/multicellular: Bacteria/protozoa unicellular; fungi unicellular/multicellular; plants/animals multicellular",
+          "Cell basic unit life",
+          "Body living organisms made cells. Cell contains components help organisms perform functions survive",
+          "Typical cell: Cell membrane, cytoplasm, nucleus. Plant/fungal/bacterial cells have cell wall around membrane. Bacteria lack well-defined nucleus",
+          "Cells differ shape/size. Shape related function performed",
+          "Bacteria, fungi, protozoa different microorganisms",
+          "Viruses small size, different microorganisms reproduce only inside host organism",
+          "Microorganisms beneficial/harmful",
+          "Some decompose plant/animal waste simpler substances clean environment",
+          "Some reside root nodules legumes (peas, beans, lentils). Trap nitrogen air increase soil fertility",
+          "Yeasts fungi used making breads, cakes, pastries, idlis, dosas, bhaturas",
+          "Lactobacillus used curd formation home fermentation food industry"
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "section": "Summary"
+      }
+    },
+    {
+      "id": "hecu102_018",
+      "source": "hecu102.pdf",
+      "page": 18,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "section": "Keep the curiosity alive",
+        "exercise_1": {
+          "type": "diagram_labeling",
+          "task": "Write cell parts appropriate places diagram",
+          "parts": ["Nucleus", "Cytoplasm", "Chloroplast", "Cell wall", "Cell membrane", "Nucleoid"],
+          "locations": ["Only Animal Cell", "Only Bacterial Cell", "Only Plant Cell"]
+        },
+        "exercise_2": {
+          "type": "experiment_analysis",
+          "scenario": "Aanandi took test tubes A/B, put sugar solution each. Test tube B added yeast. Attached incompletely inflated balloons mouth each test tube. Kept warm place away sunlight.",
+          "questions": [
+            {
+              "part": "i",
+              "question": "Predict happen 3-4 days? Observed balloon test tube B inflated. Possible explanation?",
+              "options": [
+                "Water evaporated test tube B filled balloon water vapour",
+                "Warm atmosphere expanded air inside test tube B inflated balloon",
+                "Yeast produced gas inside test tube B inflated balloon",
+                "Sugar reacted warm air produced gas inflated balloon"
+              ]
+            },
+            {
+              "part": "ii",
+              "scenario": "Took another test tube 1/4 filled lime water. Removed balloon test tube B manner gas inside not escape. Attached balloon test tube lime water shook well.",
+              "question": "What think wants find out?"
+            }
+          ],
+          "figure": "Fig. 2.14: Experimental set-up"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "section": "Exercises"
+      }
+    },
+    {
+      "id": "hecu102_019",
+      "source": "hecu102.pdf",
+      "page": 19,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "exercise_3": {
+          "type": "agricultural_analysis",
+          "scenario": "Farmer planting wheat added nitrogen-rich fertilizer soil good yield. Neighbouring field farmer growing bean crops preferred not add nitrogen fertilizer healthy crops.",
+          "task": "Think reasons."
+        },
+        "exercise_4": {
+          "type": "experiment_design",
+          "scenario": "Snehal dug pits A/B garden. Pit A: put fruit/vegetable peels mixed dried leaves. Pit B: dumped same waste without mixing dried leaves. Covered both pits soil observed 3 weeks.",
+          "question": "What trying test?"
+        },
+        "exercise_5": {
+          "type": "identification",
+          "task": "Identify microorganisms:",
+          "clues": [
+            "I live every environment, inside gut",
+            "I make bread/cakes soft fluffy",
+            "I live roots pulse crops provide nutrients growth"
+          ]
+        },
+        "exercise_6": {
+          "type": "experiment_design",
+          "task": "Devise experiment test microorganisms need optimal temperature, air, moisture growth."
+        },
+        "exercise_7": {
+          "type": "observation",
+          "task": "Take 2 slices bread. Place one plate near sink. Place other refrigerator. Compare three days. Note observations. Give reasons."
+        },
+        "exercise_8": {
+          "type": "explanation",
+          "observation": "Student observes curd left out day becomes more sour.",
+          "task": "Give two possible explanations."
+        },
+        "exercise_9": {
+          "type": "experiment_analysis",
+          "figure": "Fig. 2.15: Experimental set-up",
+          "set-up": "Flask A: Warm sugar solution + Yeast; Test tube B: Lime water",
+          "questions": [
+            "What happens sugar solution flask A?",
+            "Observe test tube B four hours? Why think happened?",
+            "What happen yeast not added flask A?"
+          ]
+        },
+        "prompt": "Prepare some questions based on your learnings so far..."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "section": "Exercises"
+      }
+    },
+    {
+      "id": "hecu102_020",
+      "source": "hecu102.pdf",
+      "page": 20,
+      "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+      "chapter_number": 2,
+      "content": {
+        "section": "Discover, design, and debate",
+        "projects": [
+          {
+            "title": "Biogas program research",
+            "description": "India long history biogas production. Oldest biogas plant set late 1850s. Find Biogas Program initiated Ministry New Renewable Energy, Government India."
+          },
+          {
+            "title": "Fermented food investigation",
+            "description": "Fermented food items like fermented soybeans/bamboo shoots consumed traditional food parts India. Help parents/teachers list traditional food items area utilise fermentation. Investigate: ingredients preparation, preparation method, microorganism responsible fermentation, cultural/nutritional importance."
+          },
+          {
+            "title": "Mushroom study",
+            "description": "Study different parts macro fungus mushroom magnifying glass microscope/foldscope. Help senior students explore internal structure different parts mushrooms microscope/foldscope school laboratory."
+          },
+          {
+            "title": "Entrepreneur interaction",
+            "description": "Interact entrepreneur learn steps cultivation mushroom."
+          }
+        ],
+        "reflection_prompt": "Reflect on questions framed by your friends and try to answer..."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Biology",
+        "section": "Projects"
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 20,
+    "textbook": "Curiosity - Grade 8 Science",
+    "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+    "chapter_number": 2,
+    "pages_covered": "1-20",
+    "topics": ["Cells", "Microorganisms", "Microscopy", "Bacteria", "Fungi"],
+    "subjects": ["Biology"],
+    "format": "JSON for RAG implementation"
+  }
+}

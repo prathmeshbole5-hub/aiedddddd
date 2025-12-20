@@ -1,0 +1,34 @@
+{
+    "Chapters": [
+        {
+            "chapter_number": "1",
+            "chapter_title": "[Your Chapter Title]",
+            "topics": [
+                {
+                    "topic": "[Topic Name]",
+                    "content": "[Your educational content here - should be original or properly licensed]",
+                    "metadata_of_topic": {
+                        "educational_context": {
+                            "grade": "1",
+                            "subject": "Mathematics",
+                            "curriculum_board": "NCERT",
+                            "chapter_number": "1",
+                            "chapter_title": "[Chapter Title]",
+                            "section_number": "1.1",
+                            "section_title": "[Section Title]"
+                        },
+                        "source_information": {
+                            "ncert": {
+                                "source": "NCERT",
+                                "book_title": "Mathematics_Textbook_Class_1",
+                                "publisher": "NCERT",
+                                "language": "English",
+                                "content_type": "theory"
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

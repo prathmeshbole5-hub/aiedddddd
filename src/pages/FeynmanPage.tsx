@@ -3,14 +3,8 @@ import FeynmanBoard from '@/components/FeynmanBoard'
 
 const FeynmanPage = () => {
     return (
-        <div className="pt-20 min-h-screen bg-gray-50 dark:bg-neutral-950">
-            <div className="container mx-auto px-4 py-8">
-                <div className="text-center mb-12">
-                    <h1 className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-teal-500 to-green-500">
-                        Feynman Mirror
-                    </h1>
-                    <p className="text-gray-600 mt-2">Explain a concept and let the AI student evaluate your teaching</p>
-                </div>
+        <div className="pt-16 min-h-screen bg-gradient-to-br from-gray-50 via-white to-gray-50 dark:from-neutral-950 dark:via-neutral-900 dark:to-neutral-950">
+            <div className="container mx-auto px-4 py-6">
                 <FeynmanBoard />
             </div>
         </div>

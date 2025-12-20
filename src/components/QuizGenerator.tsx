@@ -76,26 +76,13 @@ const QuizGenerator = () => {
             }
 
             setQuizData(data)
-            setQuizData(data)
-            // Reset interactive state for new quiz (handled by store action if we wanted, but here we might need a clear action or just rely on resetQuiz)
-            // Actually, we should probably clear revealed answers when generating a NEW quiz
-            // For now, let's manually reset the answers part of the store if possible or add an action
-            // Since we don't have a partial reset, and we are setting NEW data, the old revealed answers might persist if we don't clear them
-            // Let's assume resetQuiz clears everything including inputs, so we can't use that here.
-            // We need to extend the store or just manually call setRevealedAnswer for all keys? No.
-            // Let's just live with it or add a "clearAnswers" action later. 
-            // WAIT, I can just use a useEffect or similar? 
-            // Better: update store to handle new quiz data wiping answers.
-            // For this iteration, I will skip clearing answers explicitly effectively assuming user will click "Reset" or we deal with it.
-            // Actually, let's fix the logic: when new quiz data comes, previous answers on indices might be weird.
-            // I'll add a quick clearing loop or similar if I could, but wait, `quizStore.ts` reset action wipes everything.
-            // I'll rely on the reset button for now as per "user asked to erase it". 
-            // BUT, if they generate a NEW quiz, old answers on index 0, 1 etc will show up? Yes.
-            // I will proactively clear revealed answers in the store before setting new data if I can? 
-            // I'll just skip this for now as the user asked for an OPTION to erase.
-
-            // setRevealedAnswers({}) // These were local setters, now removed.
-            // setCorrectAnswers({})
+            
+            // Clear previous quiz answers when new quiz is loaded
+            // This prevents old answered questions from showing in new quiz
+            const quizStore = useQuizStore.getState();
+            quizStore.revealedAnswers = {};
+            quizStore.correctAnswers = {};
+            
             setLoading(false)
         } catch (error) {
             console.error('Quiz generation error:', error)
@@ -105,24 +92,30 @@ const QuizGenerator = () => {
     }
 
     return (
-        <div className="bg-white rounded-2xl shadow-sm border border-slate-100 p-8 mb-12">
-            <div className="text-center mb-10">
-                <div className="w-16 h-16 bg-slate-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <i className="fas fa-file-alt text-2xl text-slate-900"></i>
+        <div className="relative bg-white dark:bg-slate-900 rounded-3xl shadow-2xl border border-slate-200 dark:border-slate-700 p-8 mb-12 overflow-hidden">
+            <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-orange-500/5 to-red-500/5 rounded-full blur-3xl"></div>
+            <div className="absolute bottom-0 left-0 w-48 h-48 bg-gradient-to-br from-slate-500/5 to-slate-700/5 rounded-full blur-3xl"></div>
+            
+            <div className="relative text-center mb-10">
+                <div className="inline-flex items-center justify-center w-14 h-14 bg-gradient-to-br from-orange-500 to-red-600 rounded-xl mx-auto mb-4 shadow-lg shadow-orange-500/25 hover:scale-105 transition-transform duration-300">
+                    <i className="fas fa-clipboard-check text-xl text-white"></i>
                 </div>
-                <h3 className="text-2xl font-bold text-slate-900 mb-2">AI Quiz Generator</h3>
-                <p className="text-slate-600">Generate a quiz on any topic instantly.</p>
+                <h3 className="text-3xl font-bold bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 dark:from-white dark:via-slate-100 dark:to-white bg-clip-text text-transparent mb-2">AI Quiz Generator</h3>
+                <p className="text-slate-600 dark:text-slate-400 font-medium">Generate customized quizzes on any topic instantly ✨</p>
             </div>
 
             <div className="grid md:grid-cols-2 gap-12">
                 <div className="space-y-6">
                     <div>
-                        <label className="block text-sm font-semibold text-slate-700 mb-2">Class Level</label>
+                        <label className="block text-sm font-bold text-slate-900 dark:text-white mb-2 flex items-center gap-2">
+                            <i className="fas fa-graduation-cap text-xs text-orange-500"></i>
+                            Class Level
+                        </label>
                         <div className="relative">
                             <select
                                 value={quizClass}
                                 onChange={(e) => setQuizClass(e.target.value)}
-                                className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-slate-900 transition-all font-medium"
+                                className="w-full bg-slate-50 dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 text-slate-900 dark:text-white appearance-none focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500 transition-all font-medium hover:border-slate-300 dark:hover:border-slate-600"
                             >
                                 <option value="">Select a class</option>
                                 {grades.map((grade) => (
@@ -138,12 +131,15 @@ const QuizGenerator = () => {
                     </div>
 
                     <div>
-                        <label className="block text-sm font-semibold text-slate-700 mb-2">Language</label>
+                        <label className="block text-sm font-bold text-slate-900 dark:text-white mb-2 flex items-center gap-2">
+                            <i className="fas fa-language text-xs text-orange-500"></i>
+                            Language
+                        </label>
                         <div className="relative">
                             <select
                                 value={quizLanguage}
                                 onChange={(e) => setQuizLanguage(e.target.value)}
-                                className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-slate-900 transition-all font-medium"
+                                className="w-full bg-slate-50 dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 text-slate-900 dark:text-white appearance-none focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500 transition-all font-medium hover:border-slate-300 dark:hover:border-slate-600"
                             >
                                 {INDIAN_LANGUAGES.map((lang) => (
                                     <option key={lang.code} value={lang.name}>
@@ -158,12 +154,15 @@ const QuizGenerator = () => {
                     </div>
 
                     <div>
-                        <label className="block text-sm font-semibold text-slate-700 mb-2">Subject</label>
+                        <label className="block text-sm font-bold text-slate-900 dark:text-white mb-2 flex items-center gap-2">
+                            <i className="fas fa-book text-xs text-orange-500"></i>
+                            Subject
+                        </label>
                         <div className="relative">
                             <select
                                 value={subject}
                                 onChange={(e) => setSubject(e.target.value)}
-                                className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-slate-900 transition-all font-medium"
+                                className="w-full bg-slate-50 dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 text-slate-900 dark:text-white appearance-none focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500 transition-all font-medium hover:border-slate-300 dark:hover:border-slate-600"
                             >
                                 <option value="mathematics">Mathematics</option>
                                 <option value="science">Science</option>
@@ -179,7 +178,10 @@ const QuizGenerator = () => {
                     </div>
 
                     <div>
-                        <label className="block text-sm font-semibold text-slate-700 mb-2">Topic</label>
+                        <label className="block text-sm font-bold text-slate-900 dark:text-white mb-2 flex items-center gap-2">
+                            <i className="fas fa-lightbulb text-xs text-orange-500"></i>
+                            Topic
+                        </label>
                         <div className="relative">
                             <input
                                 list="quiz-topics"
@@ -188,7 +190,7 @@ const QuizGenerator = () => {
                                 onChange={(e) => setTopic(e.target.value)}
                                 placeholder={!quizClass || !subject ? "Select class and subject first" : "Search or type any topic..."}
                                 disabled={!quizClass || !subject}
-                                className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 pr-12 text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900 transition-all font-medium disabled:opacity-50 disabled:cursor-not-allowed"
+                                className="w-full bg-slate-50 dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 pr-12 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500 transition-all font-medium disabled:opacity-50 disabled:cursor-not-allowed hover:border-slate-300 dark:hover:border-slate-600"
                             />
                             <div className="absolute right-2 top-1/2 -translate-y-1/2">
                                 <VoiceInputButton
@@ -294,8 +296,15 @@ const QuizGenerator = () => {
                                                 const optionLabel = String.fromCharCode(65 + optIndex);
                                                 // Determine styling based on state
                                                 let optionClass = "bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100";
+                                                
+                                                // Normalize answer for comparison - trim and lowercase
+                                                const normalizedAnswer = q.answer?.trim().toLowerCase() || '';
+                                                const normalizedOption = option?.trim().toLowerCase() || '';
+                                                const isCorrectOption = normalizedOption === normalizedAnswer || 
+                                                                       optionLabel === q.answer?.trim().toUpperCase();
+                                                
                                                 if (isRevealed) {
-                                                    if (option === q.answer || optionLabel === q.answer || option.startsWith(q.answer)) {
+                                                    if (isCorrectOption) {
                                                         optionClass = "bg-green-100 border-green-300 text-green-800 font-medium";
                                                     } else if (userAnswer === option && !isCorrect) {
                                                         optionClass = "bg-red-100 border-red-300 text-red-800";
@@ -309,7 +318,7 @@ const QuizGenerator = () => {
                                                         key={optIndex}
                                                         disabled={isRevealed}
                                                         onClick={() => {
-                                                            const correct = option === q.answer || option.includes(q.answer);
+                                                            const correct = isCorrectOption;
 
                                                             setDebugMsg("Debug: Selected. Click 'Finish' to claim XP.");
 
@@ -318,11 +327,11 @@ const QuizGenerator = () => {
                                                         }}
                                                         className={`w-full flex items-center p-3 rounded-lg border transition-all text-left ${optionClass}`}
                                                     >
-                                                        <span className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-3 ${isRevealed && (option === q.answer || option.includes(q.answer)) ? "bg-green-500 text-white" : "bg-white border shadow-sm"}`}>
+                                                        <span className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-3 ${isRevealed && isCorrectOption ? "bg-green-500 text-white" : "bg-white border shadow-sm"}`}>
                                                             {optionLabel}
                                                         </span>
                                                         <span>{option}</span>
-                                                        {isRevealed && (option === q.answer || option.includes(q.answer)) && (
+                                                        {isRevealed && isCorrectOption && (
                                                             <i className="fas fa-check-circle ml-auto text-green-600"></i>
                                                         )}
                                                         {isRevealed && userAnswer === option && !isCorrect && (

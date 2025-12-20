@@ -1,0 +1,637 @@
+{
+  "documents": [
+    {
+      "id": "hecu1ps_001",
+      "source": "hecu1ps.pdf",
+      "page": 1,
+      "content": {
+        "title": "Curiosity",
+        "subtitle": "Textbook of Science for Grade 8",
+        "publisher": "NATIONAL COUNCIL OF EDUCATIONAL RESEARCH AND TRAINING"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Cover"
+      }
+    },
+    {
+      "id": "hecu1ps_002",
+      "source": "hecu1ps.pdf",
+      "page": 2,
+      "content": {
+        "publication_details": {
+          "isbn": "978-93-5729-772-1",
+          "edition": "First Edition",
+          "publication_date": "June 2025 Jyeshtha 1947",
+          "printing_code": "PD 1500T SM",
+          "copyright": "© National Council of Educational Research and Training, 2025"
+        },
+        "rights": [
+          "No part reproduced, stored, transmitted any form without prior permission publisher",
+          "Sold subject condition not lent, re-sold, hired otherwise disposed without publisher's consent",
+          "Correct price price printed page. Revised price indicated rubber stamp/sticker incorrect unacceptable"
+        ],
+        "publication_offices": [
+          {
+            "location": "NCERT Campus, Sri Aurobindo Marg, New Delhi 110 016",
+            "phone": "011-26562708"
+          },
+          {
+            "location": "108, 100 Feet Road, Hosakere Hall Extension, Banashankari III Stage, Bengaluru 560 085",
+            "phone": "080-26725740"
+          },
+          {
+            "location": "Navjivan Trust Building, PO Navjivan, Ahmedabad 380 014",
+            "phone": "079-27541446"
+          },
+          {
+            "location": "CWC Campus, Opp. Dhankal Bus Stop, Panihati, Kolkata 700 114",
+            "phone": "033-25530454"
+          },
+          {
+            "location": "CWC Complex, Maligaon, Guwahati 781 021",
+            "phone": "0361-2674869"
+          }
+        ],
+        "price": "₹65.00",
+        "printing_specs": "Printed 80 GSM paper NCERT watermark",
+        "printing_location": "Published Publication Division Secretary, NCERT, New Delhi printed Laxmi Offset Printers, Jaipur.",
+        "publication_team": {
+          "head_publication": "M.V. Srinivasan",
+          "chief_editor": "Bijnan Sutar",
+          "chief_production": "Jahan Lal",
+          "chief_business": "Amitabh Kumar",
+          "editor": "Shilpa Mohan",
+          "production_officer": "Deepak Jaiswal",
+          "cover_layout_illustrations": "Fajruddin, Junaid Digital Arts"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Publication Info"
+      }
+    },
+    {
+      "id": "hecu1ps_003",
+      "source": "hecu1ps.pdf",
+      "page": 3,
+      "content": {
+        "section": "Foreword",
+        "author": "Director, NCERT",
+        "context": "National Education Policy (NEP) 2020 envisages system education country rooted Indian ethos civilisational accomplishments fields knowledge human endeavour.",
+        "aims": [
+          "Prepare students engage constructively opportunities challenges twenty-first century",
+          "Basis laid National Curriculum Framework School Education (NCF-SE) 2023"
+        ],
+        "educational_stages": {
+          "foundational_preparatory": "Nurture students' inherent abilities five planes human existence (pañchakoshas)",
+          "middle_stage": "Grades 6-8: critical three-year bridge Preparatory Secondary Stages"
+        },
+        "ncf_se_goals": "Equip students skills needed grow advance lives. Enhance analytical, descriptive, narrative capabilities prepare challenges opportunities await.",
+        "curriculum": "Diverse curriculum covering nine subjects: three languages (including least two native India), Science, Mathematics, Social Sciences, Art Education, Physical Education Well-being, Vocational Education promotes holistic development.",
+        "essential_conditions": [
+          "Appropriate textbooks different curricular areas",
+          "Classroom arrangement teacher preparation crucial establish conceptual connections within across curricular areas"
+        ],
+        "ncert_commitment": "Provide students high-quality textbooks.",
+        "development_process": "Various Curricular Area Groups comprising subject-experts, pedagogues, practising teachers made efforts develop textbooks.",
+        "textbook_design": "Curiosity textbook science Grade 8 designed make learning fun, engaging, meaningful.",
+        "alignment": "Aligned NEP 2020 NCF-SE 2023.",
+        "features": [
+          "Promotes experiential inquiry-based learning",
+          "Encourages ask questions, think critically, understand scientific concepts real-world contexts",
+          "Integrates physics, chemistry, biology, earth science",
+          "Highlights environmental awareness, ethical values, insights India's rich tradition knowledge",
+          "Features hands-on activities relatable examples",
+          "Simplifies complex topics fosters deeper understanding",
+          "Encourages collaborative learning group work peer discussions",
+          "Develops creativity, logical thinking, decision-making skills"
+        ],
+        "active_learning": "Rather reading science, guided explore, question, experience actively—making learning process enjoyable impactful."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Foreword"
+      }
+    },
+    {
+      "id": "hecu1ps_004",
+      "source": "hecu1ps.pdf",
+      "page": 4,
+      "content": {
+        "foreword_continued": {
+          "additional_resources": "Besides textbook, students encouraged explore various learning resources. School libraries crucial making resources available.",
+          "support_roles": "Role parents teachers invaluable guiding encouraging students.",
+          "gratitude": "Express gratitude involved development textbook.",
+          "hope": "Meet expectations stakeholders.",
+          "feedback_invitation": "Invite suggestions feedback users improvement coming years.",
+          "signature": "New Delhi, June 2025",
+          "director": "DINESH PRASAD SAKLANI, Director, National Council of Educational Research and Training"
+        },
+        "page_number": "iv"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Foreword Continued"
+      }
+    },
+    {
+      "id": "hecu1ps_005",
+      "source": "hecu1ps.pdf",
+      "page": 5,
+      "content": {
+        "section": "About this Book",
+        "greeting": "Dear Young Scientists,",
+        "continuation": "After exploring Curiosity Grade 7 textbook, hope discovered new ideas found wondering world around! Journey exploration continues Curiosity Grade 8, learn ask deeper questions, design investigations, think real scientists.",
+        "development_basis": "Grade 8 textbook science developed alignment National Education Policy (NEP) 2020 National Curriculum Framework School Education (NCF-SE) 2023.",
+        "expectation": "All competencies outlined final year Middle Stage (Grade 8) achieved.",
+        "design_purpose": "Help learn important topics: matter, physical living world, health, hygiene, connection science, technology, society.",
+        "understanding_science": "Helps understand science works scientists think explore.",
+        "main_aim": "Curiosity help become responsible thoughtful member society.",
+        "integration": "Integrates topics biology, chemistry, physics, earth science.",
+        "essential_themes": "Incorporates environmental care, value education, inclusivity, health, hygiene, India's traditional knowledge systems.",
+        "learning_approach": "Goal help learn real experiences rather simply memorising facts.",
+        "structure": "Curiosity contains 13 chapters.",
+        "chapter_features": [
+          "Engaging activities",
+          "Thought-provoking questions",
+          "Clear illustrations support learning"
+        ],
+        "first_chapter": "Exploring Investigative World Science gives quick look various topics come across book designed get excited science!",
+        "chapter_description": "Takes next step—entering investigative world science, curiosity, wonder, discovery come together.",
+        "learning_outcomes": [
+          "Learn ask focused questions",
+          "Design try simple experiments help answer",
+          "Use observation, exploration, investigation skills understand things work"
+        ],
+        "nature": "Fun friendly introduction science journey."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "About Book"
+      }
+    },
+    {
+      "id": "hecu1ps_006",
+      "source": "hecu1ps.pdf",
+      "page": 6,
+      "content": {
+        "chapter_start_features": {
+          "opening_image": "Picture linked chapter designed spark curiosity, capture attention, connect prior knowledge new concepts",
+          "probe_ponder": "Critical thinking questions evaluation, simple answers. Make think deeply explore ideas.",
+          "question_types": "Some open-ended thought-provoking ask why/how, encouraging think critically stay curious.",
+          "note": "May find answers questions even going chapter, worry. Help link concepts deepen curiosity, perhaps understand process science.",
+          "future_learning": "Many questions explored further higher grades.",
+          "personal_questions": "Space add questions"
+        },
+        "activities_design": "Reflect science works, offering hands-on minds-on experiences.",
+        "activities_features": [
+          "Promote teamwork",
+          "Inclusive nature ensuring participation students",
+          "Teacher attention supporting children special needs especially experiments involving light, heating devices, microscopes",
+          "Assist visualising experimental setup",
+          "Encourage peer interactions understand concepts science better"
+        ],
+        "assessment_questions": "Text includes questions help assess understanding reflect learnt.",
+        "thinking_questions": "Many aimed encouraging think deeply, reflect ideas, analyse concepts critically.",
+        "safety_first": "Some activities Safety first given keep students safe using hot, sharp, breakable materials. Prevent accidents ensure enjoy activity learning safely.",
+        "engagement_features": {
+          "ever_heard_of": "Highlight fascinating facts, interesting observations, curiosity-driven questions",
+          "a_step_further": "Contain advanced concepts explore topic depth, bring scientific principles knowledge real-life applications showing science contributed societal development",
+          "our_scientific_heritage": "Offer information institutions contributed progress scientific temper personality works 'heritage level repute'",
+          "think_like_a_scientist": "Explore experiment further making modifications trying approaches. Help investigate deeply allow questions emerge minds",
+          "be_a_scientist": "Learn contributions Indian international scientists related topic. Include brief biographies show scientists made difference",
+          "indian_texts": "Verses various Indian texts promote rootedness learners envisaged NEP 2020"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Book Features"
+      }
+    },
+    {
+      "id": "hecu1ps_007",
+      "source": "hecu1ps.pdf",
+      "page": 7,
+      "content": {
+        "additional_features": {
+          "snapshots": "Provide summary chapter, overview main points reinforcing key ideas discussed",
+          "keywords": "Highlight key concepts steps science helping learners understand ideas think critically. Outline procedures scientific activities",
+          "keep_curiosity_alive": "Range exercises pictorial questions puzzles multiple choice questions offering challenging engaging experience. Help assess competencies developed learners chapter. Teachers recommended use similar questions evaluation",
+          "reflection_section": "Prepare questions based learnings reflect questions framed friends try answer"
+        },
+        "key_feature": "Discover, design, debate: includes activities/projects designed encourage interaction experts, teachers, parents, community.",
+        "project_approach": "Students encouraged gather diverse information draw conclusions.",
+        "project_benefits": "Support development thoughtful, active, compassionate learners. Make science fun, meaningful, connected life—no longer reading memorising, doing.",
+        "project_note": "Some projects require prior preparation.",
+        "closing_note": "Friends! Science full wonders, always discover. Grade 8 textbook ends page called It's never end, friend!",
+        "learning_approach": "Textbook one way learn, learners explore observe surroundings.",
+        "ict_role": "Information Communication Technology (ICT) enhance learning used appropriately.",
+        "digital_features": "QR codes textbook provide access interactive resources: videos, puzzles, games, quizzes, audio, additional content allowing learners explore pace.",
+        "final_message": "Now Curiosity hands, keep exploring, keep questioning, never stop curious."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Book Features Continued"
+      }
+    },
+    {
+      "id": "hecu1ps_008",
+      "source": "hecu1ps.pdf",
+      "page": 8,
+      "content": {
+        "section": "Textbook Development Team",
+        "note": "TEXTBOOK DEVELOPMENT TEAM"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Team"
+      }
+    },
+    {
+      "id": "hecu1ps_009",
+      "source": "hecu1ps.pdf",
+      "page": 9,
+      "content": {
+        "section": "National Syllabus Teaching Learning Material Committee (NSTC)",
+        "members": [
+          {"name": "M.C. Pant", "role": "Chancellor, National Institute Educational Planning Administration (NIEPA)", "position": "Chairperson"},
+          {"name": "Manjul Bhargava", "role": "Professor, Princeton University", "position": "Co-Chairperson"},
+          {"name": "Sudha Murty", "role": "Acclaimed Writer Educationalist"},
+          {"name": "Bibek Debroy", "role": "Chairperson, Economic Advisory Council Prime Minister (EAC-PM)"},
+          {"name": "Shekhar Mande", "role": "Former Director General, CSIR; Distinguished Professor, Savitribai Phule Pune University, Pune"},
+          {"name": "Sujatha Ramdorai", "role": "Professor, University British Columbia, Canada"},
+          {"name": "Shankar Mahadevan", "role": "Music Maestro, Mumbai"},
+          {"name": "U. Vimal Kumar", "role": "Director, Prakash Padukone Badminton Academy, Bengaluru"},
+          {"name": "Michel Danino", "role": "Visiting Professor, IIT-Gandhinagar"},
+          {"name": "Surina Rajan", "role": "IAS (Retd.), Haryana, Former Director General, HIPA"},
+          {"name": "Chamu Krishna Shastri", "role": "Chairperson, Bharatiya Bhasha Samiti, Ministry Education"},
+          {"name": "Sanjeev Sanyal", "role": "Member, Economic Advisory Council Prime Minister (EAC-PM)"},
+          {"name": "M.D. Srinivas", "role": "Chairperson, Centre Policy Studies, Chennai"},
+          {"name": "Gajanan Londhe", "role": "Head, Programme Office, NSTC"},
+          {"name": "Rabin Chhetri", "role": "Director, SCERT, Sikkim"},
+          {"name": "Pratyusha Kumar Mandal", "role": "Professor, Department Education Social Sciences, NCERT, New Delhi"},
+          {"name": "Dinesh Kumar", "role": "Professor, Department Education Science Mathematics, NCERT, New Delhi"},
+          {"name": "Kirti Kapur", "role": "Professor, Department Education Languages, NCERT, New Delhi"},
+          {"name": "Ranjana Arora", "role": "Professor Head, Department Curriculum Studies Development, NCERT", "position": "Member-Secretary"}
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Committee"
+      }
+    },
+    {
+      "id": "hecu1ps_010",
+      "source": "hecu1ps.pdf",
+      "page": 10,
+      "content": {
+        "section": "Constitution of India",
+        "preamble": "WE, THE PEOPLE OF INDIA, solemnly resolved constitute India SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC secure citizens: JUSTICE social economic political; LIBERTY thought expression belief faith worship; EQUALITY status opportunity; FRATERNITY assuring dignity individual unity integrity Nation",
+        "note": "Adopted enacted 26 November 1949"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Constitution"
+      }
+    },
+    {
+      "id": "hecu1ps_011",
+      "source": "hecu1ps.pdf",
+      "page": 11,
+      "content": {
+        "section": "Textbook Development Team",
+        "subsection": "Contributors",
+        "leaders": [
+          {"name": "Arnab Bhattacharya", "role": "Centre Director, Homi Bhabha Centre Science Education (HBcSE), Tata Institute Fundamental Research (TIFR), Mumbai; Professor, Department Condensed Matter Physics Material Science, TIFR, Mumbai", "position": "Team Leader Leader, Physics Sub-group"},
+          {"name": "Saroj Ghaskadbi", "role": "Former Senior Professor, Savitribai Phule Pune University, Pune", "position": "Leader, Biology Sub-group"},
+          {"name": "Uday Maitra", "role": "Honorary Professor INSA Senior Scientist, Indian Institute Science, Bengaluru", "position": "Leader, Chemistry Sub-group"},
+          {"name": "R. Shankar", "role": "Adviser, International Geoscience Education Organisation, Coordinator, International Earth Science Olympiad Former Professor, Mangalore University, Mangaluru", "position": "Leader, Earth Science Sub-group"}
+        ],
+        "other_contributors": [
+          "Abhay Kumar", "Adithi Muralidhar", "A.K. Mohapatra", "Anand Arya", "Arun Pratap Sikarwar", "Ashish Kumar Srivastava", "B.K. Tripathi", "Charu Maini", "C.V. Shimray", "Dinesh Kumar", "Fanindra Sharma", "Gagan Gupta"
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Contributors"
+      }
+    },
+    {
+      "id": "hecu1ps_012",
+      "source": "hecu1ps.pdf",
+      "page": 12,
+      "content": {
+        "contributors_continued": [
+          "Gauri Roy", "Indrani Das Sen", "Jaya P. Swaminathan", "Karthick Balasubramanian", "Lalminthang Kipgen", "Linto Alappat", "L.K. Tiwary", "Manasi Goswami", "Manjushree Chaudhuri", "Mayuri Rege", "Meher Wan", "Munindra Ruwali", "Neeraja Dashaputre", "Nicole Ann Fae Sequeira", "Poonam Katyal", "Pramila Tanwar", "Praveen Pathak", "Preeti Khanna", "Puneet Sharma", "Pushp Lata Verma"
+        ],
+        "coordinators": [
+          {"name": "Sunita Farkya", "role": "Professor Head, Department Education Science Mathematics, NCERT", "position": "Coordinator, Biology Sub-group"},
+          {"name": "Rachna Garg", "role": "Professor, Department Education Science Mathematics, NCERT", "position": "Coordinator; Physics Sub-group"},
+          {"name": "R.R. Koireng", "role": "Associate Professor, Department Curriculum Studies Development, NCERT", "position": "Coordinator, Earth Science Sub-group"},
+          {"name": "Anjni Koul", "role": "Professor, Department Education Science Mathematics, NCERT", "position": "Member-Coordinator Coordinator, Chemistry Sub-group"}
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Contributors Continued"
+      }
+    },
+    {
+      "id": "hecu1ps_013",
+      "source": "hecu1ps.pdf",
+      "page": 13,
+      "content": {
+        "section": "REVIEWERS",
+        "reviewers": [
+          {"name": "Shekhar C. Mande", "credentials": "FNA, FASC, FNASC, Former Director General, CSIR, Distinguished Professor, Bioinformatics Centre, Savitribai Phule Pune University, Honorary Distinguished Scientist, National Centre Cell Science, Pune", "position": "Chairperson, Curricular Area Group: Science"},
+          {"name": "Manjul Bhargava", "role": "Professor, Princeton University Co-Chairperson, NSTC"},
+          {"name": "Anurag Behar", "role": "CEO, Azim Premji Foundation, Member, National Curriculum Framework Oversight Committee"},
+          {"name": "Gajanan Londhe", "role": "Head, Programme Office, NSTC"},
+          {"name": "Ankush Gupta", "role": "Associate Professor, Homi Bhabha Centre Science Education, TIFR, Mumbai"},
+          {"name": "B.K. Sharma", "role": "Former Professor, Department Education Science Mathematics, NCERT, New Delhi"},
+          {"name": "K.K. Arora", "role": "Former Professor, Zakir Husain Delhi College, University Delhi, Delhi"},
+          {"name": "K.V. Sridevi", "role": "Associate Professor, Regional Institute Education, NCERT, Ajmer"},
+          {"name": "Lakshmy Ravishankar", "role": "Former Professor, KET's V.G. Vaze College Arts, Science Commerce, Mumbai"},
+          {"name": "Manoj Yadav", "role": "Professor, Government College, Ajmer"},
+          {"name": "Monika Koul", "role": "Professor, Hansraj College, University Delhi, Delhi"},
+          {"name": "Mridula Arora", "role": "Principal, Navyug School, Sarojini Nagar, New Delhi"},
+          {"name": "M.S. Sriram", "role": "Former Professor Head, Department Theoretical Physics, University Madras, Chennai President, K.V. Sarma Research Foundation, Chennai"}
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Reviewers"
+      }
+    },
+    {
+      "id": "hecu1ps_014",
+      "source": "hecu1ps.pdf",
+      "page": 14,
+      "content": {
+        "reviewers_continued": [
+          "Paramananda Barman", "Pooja Gokhale Sinha", "Pushpanjali Bhagat", "Pushpa Tyagi", "Saket Bahuguna", "Sanjay P. Sane", "Sanjeev Kumar", "Santosh Gharpure", "Satyajit Rath", "Savita Ladage", "Sujata Bhargava", "Surendra Ghaskadbi", "Vijay Sarda", "V.P. Srivastava", "V.B. Bhatia", "Viswajanani J Sattigeri", "Yukti Sharma"
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Reviewers Continued"
+      }
+    },
+    {
+      "id": "hecu1ps_015",
+      "source": "hecu1ps.pdf",
+      "page": 15,
+      "content": {
+        "section": "Acknowledgements",
+        "organizations": [
+          "National Curriculum Framework Oversight Committee",
+          "National Syllabus Teaching Learning Material Committee",
+          "Sub-Group: Science",
+          "Other relevant CAGs"
+        ],
+        "individuals": [
+          "Sridhar Srivastava", "P.C. Agarwal", "Aman Sharma", "Amarendra P. Behera", "Ranjana Arora", "Sunita Farkya", "Ashutosh Kedarnath Wazalwar"
+        ],
+        "special_thanks": [
+          {"name": "Aniket Sule", "contribution": "Valuable inputs tribal astronomy"},
+          {"name": "Ruchi Shukla", "contribution": "Contribution Chapter 3"},
+          {"name": "Linto Alappat", "contribution": "Provided six photographs Chapter 8"},
+          {"name": "Amogh Sahaje", "contribution": "Photograph Chapter 10"},
+          {"name": "Indian Space Research Organisation (ISRO)", "contribution": "Supplied photographs Chapters 11 13"},
+          {"name": "Mohamed Hakif P. Sai Shetye", "contribution": "Prepared illustrations Chapter 11"},
+          {"name": "Sachin Kishore", "contribution": "Granted access high-resolution images Indian postal stamps migratory birds India"}
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Acknowledgements"
+      }
+    },
+    {
+      "id": "hecu1ps_016",
+      "source": "hecu1ps.pdf",
+      "page": 16,
+      "content": {
+        "programme_office_contributions": [
+          "Suparna Diwakar", "M. Pramod Kumar", "Vaishali Sukhija", "Yadunath Deshpande", "Other members Programme Office, NSTC"
+        ],
+        "research_associates": [
+          "Archana", "Dharmendra Kumar", "Monika Lamoria", "Preeti Sharma"
+        ],
+        "course_administrator": "Nitika Rani",
+        "junior_project_fellows": ["Amar Kumar", "Neha", "Gaurav Sonare"],
+        "graphic_designers": ["Brijesh", "Himani", "Nitin"],
+        "language_editor": "Ankeeta Bezboruah",
+        "administrative_support": "APC office administrative staff DESM",
+        "publication_team": [
+          "Garima Syal", "Pawan Kumar Barriar", "Sachin Tanwar", "Sadiq Saeed", "Manoj Kumar", "Rajat Subhra Roy", "Keshav Kumar", "Jatinder Kumar"
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Acknowledgements Continued"
+      }
+    },
+    {
+      "id": "hecu1ps_017",
+      "source": "hecu1ps.pdf",
+      "page": 17,
+      "content": {
+        "section": "Constitution of India",
+        "part": "Part IV A (Article 51 A)",
+        "title": "Fundamental Duties",
+        "duties": [
+          "Abide Constitution respect ideals institutions, National Flag National Anthem",
+          "Cherish follow noble ideals inspired national struggle freedom",
+          "Uphold protect sovereignty, unity integrity India",
+          "Defend country render national service called upon",
+          "Promote harmony spirit common brotherhood people India transcending religious, linguistic, regional/sectional diversities; renounce practices derogatory dignity women",
+          "Value preserve rich heritage composite culture",
+          "Protect improve natural environment including forests, lakes, rivers, wildlife; compassion living creatures",
+          "Develop scientific temper, humanism spirit inquiry reform",
+          "Safeguard public property abjure violence",
+          "Strive excellence spheres individual collective activity nation constantly rises higher levels endeavour achievement",
+          "Parent/guardian provide opportunities education child/ward age six fourteen years"
+        ],
+        "notes": [
+          "Article 51A containing Fundamental Duties inserted Constitution (42nd Amendment) Act, 1976 (effective 3 January 1977)",
+          "Clause (k) inserted Constitution (86th Amendment) Act, 2002 (effective 1 April 2010)"
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Fundamental Duties"
+      }
+    },
+    {
+      "id": "hecu1ps_018",
+      "source": "hecu1ps.pdf",
+      "page": 18,
+      "content": {
+        "section": "Contents",
+        "chapters": [
+          {"number": 1, "title": "Exploring Investigative World Science", "page": "01"},
+          {"number": 2, "title": "Invisible Living World: Beyond Naked Eye", "page": "08"},
+          {"number": 3, "title": "Health: Ultimate Treasure", "page": "28"},
+          {"number": 4, "title": "Electricity: Magnetic Heating Effects", "page": "46"},
+          {"number": 5, "title": "Exploring Forces", "page": "62"},
+          {"number": 6, "title": "Pressure, Winds, Storms, Cyclones", "page": "80"},
+          {"number": 7, "title": "Particulate Nature Matter", "page": "98"},
+          {"number": 8, "title": "Nature Matter: Elements, Compounds, Mixtures", "page": "116"},
+          {"number": 9, "title": "Amazing World Solutes, Solvents, Solutions", "page": "134"},
+          {"number": 10, "title": "Light: Mirrors Lenses", "page": "152"},
+          {"number": 11, "title": "Keeping Time Skies", "page": "170"},
+          {"number": 12, "title": "How Nature Works Harmony", "page": "190"},
+          {"number": 13, "title": "Our Home: Earth, Unique Life Sustaining Planet", "page": "210"}
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Table of Contents"
+      }
+    },
+    {
+      "id": "hecu1ps_019",
+      "source": "hecu1ps.pdf",
+      "page": 19,
+      "content": {
+        "section": "CONSTITUTION OF INDIA",
+        "part": "Part III (Articles 12 – 35)",
+        "note": "(Subject certain conditions, exceptions reasonable restrictions) guarantees",
+        "title": "Fundamental Rights",
+        "rights": [
+          {
+            "category": "Right Equality",
+            "provisions": [
+              "Before law equal protection laws",
+              "Irrespective religion, race, caste, sex place birth",
+              "Opportunity public employment",
+              "Abolition untouchability titles"
+            ]
+          },
+          {
+            "category": "Right Freedom",
+            "provisions": [
+              "Expression, assembly, association, movement, residence profession",
+              "Certain protections respect conviction offences",
+              "Protection life personal liberty",
+              "Compulsory education children age six fourteen years",
+              "Protection arrest detention certain cases"
+            ]
+          },
+          {
+            "category": "Right against Exploitation",
+            "provisions": [
+              "Prohibition traffic human beings forced labour",
+              "Prohibition employment children hazardous jobs"
+            ]
+          },
+          {
+            "category": "Right Freedom Religion",
+            "provisions": [
+              "Freedom conscience free profession, practice propagation religion",
+              "Freedom manage religious affairs",
+              "Freedom payment taxes promotion particular religion",
+              "Freedom attendance religious instruction religious worship certain educational institutions"
+            ]
+          },
+          {
+            "category": "Cultural Educational Rights",
+            "provisions": [
+              "Protection interests minorities",
+              "Minorities establish administer educational institutions",
+              "Saving certain Laws 31A–31D"
+            ]
+          },
+          {
+            "category": "Right Constitutional Remedies",
+            "provisions": [
+              "Issuance directions/orders/writs Supreme Court High Courts enforcement Fundamental Rights"
+            ]
+          }
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Fundamental Rights"
+      }
+    },
+    {
+      "id": "hecu1ps_020",
+      "source": "hecu1ps.pdf",
+      "page": 20,
+      "content": {
+        "section": "Contents",
+        "pages": [
+          {"item": "Foreword", "page": "iii"},
+          {"item": "About Book", "page": "v"},
+          {"item": "Chapter 1", "title": "Exploring Investigative World Science", "page": "01"},
+          {"item": "Chapter 2", "title": "Invisible Living World: Beyond Naked Eye", "page": "08"},
+          {"item": "Chapter 3", "title": "Health: Ultimate Treasure", "page": "28"},
+          {"item": "Chapter 4", "title": "Electricity: Magnetic Heating Effects", "page": "46"},
+          {"item": "Chapter 5", "title": "Exploring Forces", "page": "62"},
+          {"item": "Chapter 6", "title": "Pressure, Winds, Storms, Cyclones", "page": "80"},
+          {"item": "Chapter 7", "title": "Particulate Nature Matter", "page": "98"},
+          {"item": "Chapter 8", "title": "Nature Matter: Elements, Compounds, Mixtures", "page": "116"},
+          {"item": "Chapter 9", "title": "Amazing World Solutes, Solvents, Solutions", "page": "134"},
+          {"item": "Chapter 10", "title": "Light: Mirrors Lenses", "page": "152"},
+          {"item": "Chapter 11", "title": "Keeping Time Skies", "page": "170"},
+          {"item": "Chapter 12", "title": "How Nature Works Harmony", "page": "190"},
+          {"item": "Chapter 13", "title": "Our Home: Earth, Unique Life Sustaining Planet", "page": "210"}
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "section": "Contents Detailed"
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 20,
+    "textbook": "Curiosity - Grade 8 Science",
+    "pages_covered": "1-20",
+    "sections": ["Publication Info", "Foreword", "About Book", "Committees", "Contributors", "Reviewers", "Acknowledgements", "Constitution", "Contents"],
+    "format": "JSON for RAG implementation"
+  }
+}

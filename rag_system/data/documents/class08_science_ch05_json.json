@@ -1,0 +1,803 @@
+{
+  "documents": [
+    {
+      "id": "hecu105_001",
+      "source": "hecu105.pdf",
+      "page": 1,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "title": "Exploring Forces",
+        "chapter_number": "5",
+        "code": "08770189",
+        "section": "Probe and ponder",
+        "questions": [
+          "Why does it feel harder to pedal a bicycle when going uphill than on flat ground?",
+          "Why is it easier to slip on a wet surface?",
+          "Why do we feel 'light' or like we are 'floating' just after our swing reaches its highest point and begins to come down?",
+          "Share your questions"
+        ]
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics"
+      }
+    },
+    {
+      "id": "hecu105_002",
+      "source": "hecu105.pdf",
+      "page": 2,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "story": "It was a windy day. Sonali and Ragni were excited to go cycling. Their summer vacation had just begun, and they wanted to explore beautiful landscapes around their village. After pumping air into bicycle tyres, they set off. As they rode through village, wind rushed past them. 'Oh no! The wind is pushing me hard!' said Ragni. Smiling, Sonali replied, 'We are riding against wind. We must push our pedals harder to move faster.'",
+        "journey_description": "Their ride took them up long path to hilltop. Some parts of road were rough where they found it hard to pedal, while other parts were smoother. When they reached top and were enjoying view, they heard thunder and saw flashes of lightning at distance. Even though it looked beautiful, they decided to head back immediately.",
+        "return_journey": "On way back, while passing herd of sheep, they pressed bicycle bells and turned handles to change direction. As they were coming down slope of hill, they realised that bicycles were moving down at great speed even though they were not pedalling! Sonali yelled, 'It's thrilling! It seems something is pulling us downhill, what could it be?'",
+        "section": "5.1 What Is a Force?",
+        "activity_5.1": {
+          "title": "Let us explore",
+          "materials": ["Large cardboard box"],
+          "task": "Try moving box in as many different ways as you can think of.",
+          "figure_description": "Fig. 5.1: Moving box in different ways: (a) Pushing; (b) Pulling; (c) Lifting (pulling up), and carrying",
+          "question": "Did you move box in any other way than shown in Fig. 5.1?",
+          "conclusion": "In all ways you might have used to move box, you had to apply push or pull to box. Generally, push or pull applied on object is called force in science."
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Force definition"
+      }
+    },
+    {
+      "id": "hecu105_003",
+      "source": "hecu105.pdf",
+      "page": 3,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "section": "5.2 What Can a Force Do to the Bodies on Which It Is Applied?",
+        "introduction": "We experience push or pull in our daily lives all the time, often without even realising it. Let us recall some of these experiences and analyse them.",
+        "activity_5.2": {
+          "title": "Let us analyse",
+          "tasks": [
+            "Think of situations where force (push or pull) is applied and list them",
+            "Analyse each situation and write effect of force"
+          ],
+          "table_5.1": {
+            "title": "Different actions and their effects",
+            "columns": ["S.No.", "Action", "Push/Pull", "Effect"],
+            "examples": [
+              {
+                "sno": "1.",
+                "action": "Your friend holding your moving bicycle from behind to stop it",
+                "push_pull": "Pull",
+                "effect": "Stopping or decreasing speed of bicycle"
+              },
+              {
+                "sno": "2.",
+                "action": "Hitting moving ball with bat",
+                "push_pull": "Push",
+                "effect": "Changing direction of moving ball"
+              },
+              {
+                "sno": "3.",
+                "action": "Pressing inflated balloon",
+                "push_pull": "Push",
+                "effect": "Change in shape of balloon"
+              }
+            ]
+          }
+        },
+        "analysis_questions": [
+          "What do you conclude from these examples?",
+          "Does force cause moving object to stop?",
+          "Can it change speed, or direction of motion, or change shape of object?"
+        ],
+        "figure": "Fig. 5.2: Applying force on objects"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Effects of force"
+      }
+    },
+    {
+      "id": "hecu105_004",
+      "source": "hecu105.pdf",
+      "page": 4,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "everyday_examples": "In everyday life, we come across many situations where force is applied, for example: opening drawer, stretching rubber band, fielder stopping ball, kicking football, applying brakes on moving bicycle, rolling chapati, or turning steering handle of autorickshaw.",
+        "effects_of_force": "Force applied on object may:",
+        "effects_list": [
+          "Make object move from rest",
+          "Change speed of object if it is moving",
+          "Change direction of motion of object",
+          "Bring about change in shape of object",
+          "Cause some or all of these effects"
+        ],
+        "question": "Does this mean that whenever there is change in speed or direction, or change in shape, force is acting on object?",
+        "answer": "Yes, none of these take place without action of force.",
+        "a_step_further": {
+          "title": "Objects at rest",
+          "content": "Suppose object is at rest. Does it mean that no force is acting on this object? It means that forces acting on object are balancing one another. You will learn about balanced forces in higher grades."
+        },
+        "section": "5.3 Are Forces an Interaction Between Two or More Objects?",
+        "explanation": "When you push table, your hand is one object applying force on another object—the table. Here, we say that your hand and table are two objects interacting with each other.",
+        "analysis": "Think of all actions listed in Table 5.1. How many objects are involved in each of actions? Do you notice that forces result only when two objects are interacting in some way or other?",
+        "conclusion": "From these examples, we can infer that at least two objects must interact for force to come into play.",
+        "definition": "Force is push or pull on object resulting from object's interaction with another object.",
+        "si_unit": "SI unit of force is newton (written with small 'n') and its symbol is N."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Force as interaction"
+      }
+    },
+    {
+      "id": "hecu105_005",
+      "source": "hecu105.pdf",
+      "page": 5,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "a_step_further": {
+          "title": "Interaction between objects",
+          "content": "When you pushed table with your hand, did you feel force on your hand too? Moment you stopped pushing, force on your hand disappeared. Whenever two objects interact, each object experiences force from other. As soon as interaction ceases, two objects no longer experience force."
+        },
+        "section": "5.4 What Are the Different Types of Forces?",
+        "subsection": "5.4.1 Contact forces",
+        "definition": "In many situations, we find that to apply force on object, physical contact is necessary between our body and object. This contact can be direct (using hands or body parts) or indirect (using stick or rope). Forces which act only when there is physical contact between objects are called contact forces.",
+        "muscular_force": {
+          "title": "Muscular force",
+          "definition": "Example of contact force is muscular force. When we perform any physical activity (walking, running, lifting, pushing, jumping, stretching), force is caused by action of muscles in our body. Force resulting due to action of muscles is known as muscular force.",
+          "mechanism": "Muscular force occurs when muscles contract and elongate while doing any activity.",
+          "organisms": "Animals, birds, fish, and insects use muscular forces for movement and survival.",
+          "figure": "Fig. 5.3: Use of muscular force by living beings"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Contact forces"
+      }
+    },
+    {
+      "id": "hecu105_006",
+      "source": "hecu105.pdf",
+      "page": 6,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "historical_use": "Humans used muscular force of some animals to carry out many tasks for long time.",
+        "figure": "Fig. 5.4: Use of muscular force of animals to assist with human tasks",
+        "ever_heard_of": {
+          "title": "Internal muscular force",
+          "content": "Muscular force plays important role in many functions inside our body too. This force helps us chew food and push it through alimentary canal during digestion. Expansion and contraction of our heart muscles allows blood to circulate in our body—process essential for survival."
+        },
+        "friction_introduction": {
+          "observations": [
+            "Ball rolling on flat ground stops on its own after some time",
+            "If we stop pedalling bicycle on flat road, it slows down and comes to stop",
+            "If road is rough, it stops sooner than on smoother road"
+          ],
+          "question": "What causes change in speed of objects in such situations?",
+          "analysis": "We have learnt earlier that force is essential to change speed of object. However, in all these situations no force appears to be acting on objects, yet their speed gradually decreases and they come to stop after some time. Is it possible that some force is indeed acting on them? Which force is that?"
+        },
+        "activity_5.3": {
+          "title": "Let us investigate",
+          "materials": ["Object with flat base (empty lunch box/geometry box/notebook)"],
+          "procedure": [
+            "Place object on table or floor",
+            "Gently push it and observe",
+            "Does it stop after travelling some distance?",
+            "Is there force acting on it which brings it to rest?",
+            "Repeat by pushing object in opposite direction"
+          ]
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Friction"
+      }
+    },
+    {
+      "id": "hecu105_007",
+      "source": "hecu105.pdf",
+      "page": 7,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "activity_5.3_observation": "On pushing, object stops after sliding certain distance.",
+        "friction_explanation": "This must be due to force acting between surfaces of sliding object and table or floor which are in contact. This force must be acting on object in direction opposite to its direction of motion. This force is what brings object to stop.",
+        "friction_definition": "Force that comes into play when object moves or tries to move over another surface is called force of friction or simply friction.",
+        "friction_direction": "Friction always acts in direction opposite to direction in which object is moving or trying to move.",
+        "friction_type": "Force of friction is contact force since it arises due to two surfaces in contact.",
+        "cause_of_friction": "Friction arises due to irregularities in two surfaces in contact. Even surfaces which appear smooth have large number of minute irregularities. When placed in contact, irregularities of two surfaces lock into each other and oppose any effort to move one surface over other.",
+        "question": "Does this mean that force of friction will be greater if surfaces are rough?",
+        "figures": [
+          "Fig. 5.5: Friction acts between two surfaces and opposes motion of object",
+          "Fig. 5.6: Friction between two surfaces due to irregularities"
+        ],
+        "activity_5.4": {
+          "title": "Let us explore",
+          "procedure": [
+            "Try Activity 5.3 again, but place same object on different surfaces: glass, cloth, wood, ceramic tile, sand",
+            "Does object stop after travelling same distance as in Activity 5.3?",
+            "Does object stop at same distance on all surfaces?"
+          ],
+          "observation": "For different surfaces, object stops after moving different distances.",
+          "conclusion": "Force of friction depends upon nature of surfaces in contact. Friction is greater on rough surfaces."
+        },
+        "a_step_further": {
+          "title": "Friction in liquids and gases",
+          "content": "Does force of friction act only if objects are moving on solid surfaces? What about objects moving through liquids and gases? Air, water, and other liquids also exert force of friction on objects moving through them. Hence objects like aeroplanes, ships, boats, or high-speed trains are designed with specific shapes to reduce force of friction due to air or water around them."
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Friction properties"
+      }
+    },
+    {
+      "id": "hecu105_008",
+      "source": "hecu105.pdf",
+      "page": 8,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "question": "Is it essential for object applying force on another object to always be in contact with it?",
+        "section": "5.4.2 Non-contact forces",
+        "definition": "There are forces whose effect can be experienced even if objects are not in contact. These forces are called non-contact forces.",
+        "magnetic_force": {
+          "title": "Magnetic force",
+          "background": "Do you remember learning about magnets in chapter 'Exploring Magnets' in Curiosity, Grade 6? We learnt that magnet attracts objects made of magnetic materials. When two magnets are brought close to each other, like poles (North–North, South–South) repel each other while unlike poles (North–South) attract each other.",
+          "electromagnets": "In earlier chapter of this book, we also learnt about electromagnets which behave like magnets.",
+          "definition": "Attraction and repulsion between objects are also form of push and pull, that is, force. Magnet could exert force on another magnet or magnetic material without being in contact with it.",
+          "activity_5.5": {
+            "title": "Let us test",
+            "materials": ["Two ring magnets", "Wooden stick", "Wooden table"],
+            "procedure": [
+              "Hold stick in vertical position over wooden table",
+              "Insert one ring magnet onto stick",
+              "Insert second ring magnet above it such that like poles of two magnets face each other",
+              "Does second magnet stay floating above first magnet?",
+              "Try pushing second magnet down gently. Do you feel force on it?",
+              "Reverse poles of both magnets. Does second magnet still remain floating?"
+            ],
+            "observation": "Magnet can exert force on another magnet without being in contact with it."
+          },
+          "definition_complete": "Force exerted by magnet on another magnet or magnetic material is called magnetic force. Since magnet can exert force from distance without being in contact, it is called non-contact force."
+        },
+        "question_continuation": "Are there more such forces which act from distance?"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Non-contact forces"
+      }
+    },
+    {
+      "id": "hecu105_009",
+      "source": "hecu105.pdf",
+      "page": 9,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "section": "Electrostatic force",
+        "activity_5.6": {
+          "title": "Let us experiment",
+          "materials": ["Plastic scale or plastic straw", "Piece of polythene", "Small pieces of paper"],
+          "procedure": [
+            "Rub plastic scale/straw vigorously with polythene",
+            "Do not touch rubbed part with hand or any metal object",
+            "Bring it close to small pieces of paper placed on table, taking care not to touch paper pieces"
+          ],
+          "observation": "Paper pieces get pulled towards plastic scale/straw and stick to it when brought close to paper pieces.",
+          "question": "Why does this happen?"
+        },
+        "explanation": "When two objects of certain materials are rubbed together, electrical charges build up on their surfaces. These charges are called static charges as they do not move by themselves.",
+        "definitions": [
+          "Charged object: Object that acquires static charges",
+          "Electrostatic force: Force exerted by charged body on another charged body or uncharged body"
+        ],
+        "property": "This force comes into play even when bodies are not in contact.",
+        "activity_5.7": {
+          "title": "Let us experiment",
+          "materials": ["Two balloons", "Length of thread", "Woollen cloth"],
+          "procedure": [
+            "Inflate two balloons and hang them such that they do not touch each other",
+            "Rub both balloons with woollen cloth and release them",
+            "Be careful not to touch rubbed balloons with fingers",
+            "Observe what happens",
+            "Bring woollen cloth used for rubbing balloons close to one of rubbed balloons"
+          ],
+          "figures": [
+            "Fig. 5.8: Charged plastic scale attracting small paper pieces",
+            "Fig. 5.9: (a) Two uncharged balloons; (b) Two charged balloons repelling each other"
+          ]
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Electrostatic force"
+      }
+    },
+    {
+      "id": "hecu105_010",
+      "source": "hecu105.pdf",
+      "page": 10,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "activity_5.7_observations": [
+          "Two similarly charged balloons repel each other",
+          "Charged balloon and woollen cloth (with which balloon was rubbed) attract each other"
+        ],
+        "question": "Does this indicate that charge on balloon is of different kind from charge on woollen cloth?",
+        "analysis": "Since balloons were charged in same way, we can say they have acquired similar charges. As similarly charged balloons repelled each other, we can infer that similar (like) charges repel each other.",
+        "important_points": [
+          "Both rubbing object and rubbed object get charged but they acquire opposite kind of charges",
+          "Their attraction shows that opposite kind (unlike) of charges attract each other",
+          "Two kinds of static charges are said to be 'positive' and 'negative'"
+        ],
+        "electrostatic_force_definition": "Force exerted by charged body on another charged body or uncharged body is called electrostatic force. It is non-contact force.",
+        "a_step_further": {
+          "title": "Electric current",
+          "content": "When charges move, they constitute electric current in electrical circuit. It is same current which makes lamp glow or generates heating effect or magnetic effect."
+        },
+        "gravitational_force_introduction": {
+          "title": "Gravitational force",
+          "activity_5.8": {
+            "title": "Let us observe",
+            "tasks": [
+              "Take ball and throw it vertically upwards. Does it come down?",
+              "Throw it again, but harder. Does it still fall back down to ground?"
+            ]
+          },
+          "prompt": "Think about different situations around you where any object thrown up in any direction, finally falls or comes back to ground or floor.",
+          "figure": "Fig. 5.10: Some objects falling towards Earth"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Charges and gravity"
+      }
+    },
+    {
+      "id": "hecu105_011",
+      "source": "hecu105.pdf",
+      "page": 11,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "questions": [
+          "Why do all objects fall towards Earth?",
+          "Is there any force which acts on them?",
+          "What exerts this force?"
+        ],
+        "gravitational_force_definition": "Since all objects fall towards Earth, it means Earth attracts (pulls) them. Force with which Earth attracts objects towards itself is called gravitational force. Gravitational force exerted by Earth is also called force of gravity or simply gravity.",
+        "properties": [
+          "Gravitational force acts without contact with object it attracts, so it is non-contact force",
+          "Gravitational force is always attractive force, unlike magnetic force or electrostatic force which can either be attractive or repulsive"
+        ],
+        "motion_observations": [
+          "When object is dropped from height, it takes straight vertical path downwards before touching ground (Fig. 5.11a)",
+          "When object is thrown vertically upwards, object moves up straight, slows down, stops momentarily at top, then takes straight vertical path downwards (Fig. 5.11b)"
+        ],
+        "motion_analysis": "While going up, speed of object goes on decreasing till object comes to stop, its direction of motion changes and while coming down speed goes on increasing.",
+        "vertical_motion_definition": "Object undergoes vertical motion when it moves in vertical direction under influence of gravitational force.",
+        "section": "5.5 Weight and Its Measurement",
+        "weight_definition": "Force with which Earth pulls object towards itself is called weight of object.",
+        "weight_properties": [
+          "Weight measures how strongly object is pulled by Earth",
+          "Since weight is force, it is measured in same unit as that of force",
+          "SI unit of weight is also newton (N)"
+        ],
+        "figures": [
+          "Fig. 5.11: (a) Dropping object from height",
+          "Fig. 5.11: (b) Throwing object vertically upwards"
+        ],
+        "question": "Does Earth pull every object with equal force?"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Gravity and weight"
+      }
+    },
+    {
+      "id": "hecu105_012",
+      "source": "hecu105.pdf",
+      "page": 12,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "activity_5.9": {
+          "title": "Let us explore",
+          "materials": ["Spring", "Objects of different masses (pencil box, tiffin box, small stone)"],
+          "procedure": [
+            "Hang one end of spring from nail",
+            "From other end, hang object and observe spring",
+            "Does spring stretch?",
+            "Hang other objects one by one and notice stretch in spring each time",
+            "Is stretch caused by each object same?"
+          ],
+          "explanation": "When object is hung from spring, spring stretches due to force applied on object by Earth.",
+          "observation": "Stretch caused in spring is different for different objects.",
+          "conclusion": "Earth pulls different objects with different forces, that is, weight of different objects is different.",
+          "question": "Can we use spring to measure weight of object?"
+        },
+        "a_step_further": {
+          "title": "Spring balance",
+          "description": "Spring balance is simple device used to measure weight (force). It consists of spring fixed at one end, with hook attached at other end.",
+          "working": "When we hang object from hook, spring stretches, and amount of stretching gives weight of object.",
+          "features": [
+            "Scale on balance marked to show weight (force) in newton",
+            "Usually another scale to show corresponding values of mass in gram (g)",
+            "Values marked with assumption that spring balance is used on Earth, with Earth's gravitational force attracting object"
+          ]
+        },
+        "activity_5.10": {
+          "title": "Let us observe",
+          "task": "Look at spring balance shown in Fig. 5.13 carefully.",
+          "question": "What is maximum weight it can measure?",
+          "answer": "Maximum weight it can measure is 10 N. Scale has range of 0 to 10 N.",
+          "figures": [
+            "Fig. 5.12: (a) A hanging spring",
+            "Fig. 5.12: (b) Two different objects hung from spring"
+          ]
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Weight measurement"
+      }
+    },
+    {
+      "id": "hecu105_013",
+      "source": "hecu105.pdf",
+      "page": 13,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "activity_5.11": {
+          "title": "Let us calculate",
+          "instructions": "Look at spring balance shown in Fig. 5.13 and note down:",
+          "questions": [
+            "How much is weight difference indicated between two bigger marks?",
+            "How many divisions (smaller marks) are there between these two bigger marks?",
+            "How much weight does one small division indicate?"
+          ],
+          "answers": [
+            "Weight difference between 0 and 01 N or between 01 N and 02 N is 1 N",
+            "There are 5 divisions between these marks",
+            "One small division can read 1/5 = 0.2 N"
+          ],
+          "conclusion": "Smallest value that spring balance can read is 0.2 N.",
+          "application": "Using this method, calculate smallest value of weight that can be measured with spring balance given to you.",
+          "note": "School laboratory may have spring balances with different range and smallest division value. Always necessary to look carefully at spring balance (or any instrument) before use."
+        },
+        "figure": "Fig. 5.13: A spring balance and close-up of its scale",
+        "activity_5.12": {
+          "title": "Let us measure",
+          "materials": ["Spring balance", "Few objects (not heavier than maximum weight spring balance can measure)"],
+          "procedure": [
+            "Suspend objects one by one from hook",
+            "Read scale for weight carefully",
+            "Record observations in Table 5.2"
+          ],
+          "table_5.2": {
+            "title": "Measuring weight using spring balance",
+            "columns": ["S.No.", "Object", "Weight (N)"],
+            "examples": ["Pencil Box", "Partially filled water bottle"]
+          }
+        },
+        "additional_note": "You can repeat Activities 5.10 to 5.12 for mass scale shown on left side on spring balance to measure mass of object."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Spring balance use"
+      }
+    },
+    {
+      "id": "hecu105_014",
+      "source": "hecu105.pdf",
+      "page": 14,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "a_step_further": {
+          "title": "Mass vs Weight",
+          "mass_measurement": "Mass of object can be measured indirectly by measuring its weight (using spring balance) or by comparing its weight with weight of object of known mass (using beam balance).",
+          "weight_consistency": "Since weight of object remains almost same everywhere on Earth, for all practical purposes it is acceptable to weigh object to find its mass.",
+          "definitions": [
+            "Mass: Amount of matter in object, measured in grams (g) or kilograms (kg). Value remains same at every place.",
+            "Weight: Gravitational force with which Earth (or another planet) pulls object."
+          ],
+          "key_differences": [
+            "Gravitational force can vary slightly from place to place on Earth (and can be very different on different planets)",
+            "Weight can change, but mass does not"
+          ]
+        },
+        "planetary_comparison": {
+          "title": "Weight on different planets",
+          "table": {
+            "columns": ["Planet", "Earth", "Moon", "Mars", "Venus", "Jupiter"],
+            "rows": [
+              {"property": "Mass of object", "values": ["1 kg", "1 kg", "1 kg", "1 kg", "1 kg"]},
+              {"property": "Weight of object", "values": ["10 N", "1.6 N", "3.8 N", "9 N", "25.4 N"]}
+            ]
+          },
+          "explanation": "Gravitational force of different planets on object is different. Thus, weight of object is different on different planets, even though its mass remains same."
+        },
+        "everyday_usage_note": {
+          "title": "Common usage vs scientific usage",
+          "content": "In everyday life, particularly for goods we commonly use, we are more interested in amount of matter in object (its mass), rather than force applied by Earth upon it (its weight). However, though units of mass are used, instead of term mass, term weight is typically used. Example: 'Weight of wheat bag is 10 kg.' But in scientific use, this is not correct and it is important to use correct terms with correct units, even if everyday language is more casual."
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Mass vs weight"
+      }
+    },
+    {
+      "id": "hecu105_015",
+      "source": "hecu105.pdf",
+      "page": 15,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "section": "5.6 Floating and Sinking",
+        "observation": "If we place some objects on water, some float while others fall to bottom.",
+        "question": "Gravitational force of Earth is acting on all objects, then why don't all objects fall to bottom?",
+        "everyday_observation": "While taking out water from bucket filled with water using mug, mug feels lighter when inside water.",
+        "activity_5.13": {
+          "title": "Let us investigate",
+          "materials": ["Empty plastic bottle (with lid closed tightly)", "Bucket full of water"],
+          "procedure": [
+            "Push bottle in water",
+            "Do you feel upward push?",
+            "Release bottle. Does it bounce up?"
+          ],
+          "observation": "You would have felt upward push and bottle bounces back to surface of water.",
+          "conclusion": "Water applies force on bottle in upward direction.",
+          "generalization": "All liquids apply similar force.",
+          "definition": "Force applied by liquid on object in upward direction is known as upthrust or buoyant force."
+        },
+        "floating_sinking_explanation": "When object is placed in liquid, gravitational force due to Earth acts on it downwards. But buoyant force is applied on it by liquid in upward direction.",
+        "conditions": [
+          "If gravitational force is more than buoyant force, object sinks",
+          "If two forces are equal, object floats"
+        ],
+        "factor": "One of factors on which buoyant force depends is density of liquid. You will learn about density in later chapter.",
+        "a_step_further": {
+          "title": "Archimedes' Principle",
+          "content": "Archimedes, famous Greek scientist, discovered that when object is fully or partially immersed in liquid, it experiences upward force which is equal to weight of liquid it displaces. This is known as Archimedes' Principle.",
+          "applications": [
+            "If weight of liquid displaced by object is smaller than weight of object, object will sink in liquid",
+            "If weight of liquid displaced is equal to weight of object, object will float in liquid"
+          ]
+        },
+        "ever_heard_of": {
+          "title": "Floating rocks",
+          "content": "There are some rocks which can float on water. One such rock is Pumice, which is formed during volcanic eruptions. When lava with lots of gas and water vapour cools quickly, it traps tiny bubbles of gas inside. This creates light, porous rock—filled with air pockets which is less dense than water and floats on it."
+        },
+        "figure": "Fig. 5.15: Plastic bottle in water"
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "key_concept": "Buoyancy"
+      }
+    },
+    {
+      "id": "hecu105_016",
+      "source": "hecu105.pdf",
+      "page": 16,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "section": "Snapshots",
+        "key_points": [
+          "Force is push or pull on object resulting from object's interaction with another object",
+          "SI unit of force is newton and its symbol is N",
+          "Forces can act with or without contact",
+          "Muscular force and frictional force are examples of contact forces",
+          "Magnetic force, gravitational force, and electrostatic force are non-contact forces",
+          "Force can change object's speed, direction of its motion, or both. Force can change shape of object",
+          "Force which comes into play when object moves or tries to move over another surface is called force of friction or simply friction. It acts in direction opposite to direction in which object is moving or trying to move",
+          "Force exerted by magnet on another magnet or magnetic material is called magnetic force",
+          "Force exerted by charged body on another charged body or uncharged body is called electrostatic force",
+          "Force with which Earth attracts objects towards itself is called gravitational force. It is always attractive force",
+          "Force with which Earth pulls object towards itself is called weight of object. SI unit of weight is newton (N)",
+          "Mass of object remains unchanged whereas its weight may vary from place to place",
+          "When object is placed in liquid, force applied by liquid on object in upward direction is known as upthrust or buoyant force"
+        ],
+        "section": "Keep the curiosity alive",
+        "exercise_1": {
+          "type": "matching",
+          "title": "Match items in Column A with items in Column B",
+          "columns": {
+            "A": "Type of force",
+            "B": "Example"
+          },
+          "pairs": [
+            {"A": "Muscular force", "B": "Child lifting school bag"},
+            {"A": "Magnetic force", "B": "Compass needle pointing North"},
+            {"A": "Frictional force", "B": "Cricket ball stopping on its own just before touching boundary line"},
+            {"A": "Gravitational force", "B": "Fruit falling from tree"},
+            {"A": "Electrostatic force", "B": "Balloon rubbed on woollen cloth attracting hair strands"}
+          ]
+        },
+        "prompt": "Prepare some questions based on your learnings so far..."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "section": "Summary and exercises"
+      }
+    },
+    {
+      "id": "hecu105_017",
+      "source": "hecu105.pdf",
+      "page": 17,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "exercise_2": {
+          "type": "true_false",
+          "statements": [
+            "Force is always required to change speed of motion of object",
+            "Due to friction, speed of ball rolling on flat ground increases",
+            "There is no force between two charged objects placed at small distance apart"
+          ]
+        },
+        "exercise_3": {
+          "type": "conceptual",
+          "question": "Two balloons rubbed with woollen cloth are brought near each other. What would happen and why?"
+        },
+        "exercise_4": {
+          "type": "explanation",
+          "question": "When you drop coin in glass of water, it sinks, but when you place bigger wooden block in water, it floats. Explain."
+        },
+        "exercise_5": {
+          "type": "analysis",
+          "question": "If ball is thrown upwards, it slows down, stops momentarily, and then falls back to ground. Name forces acting on ball and specify their directions: (i) During upward motion (ii) During downward motion (iii) At topmost position"
+        },
+        "exercise_6": {
+          "type": "problem_solving",
+          "question": "Ball is released from point P and moves along inclined plane and then along horizontal surface as shown in Fig. 5.16. It comes to stop at point A on horizontal surface. Think of way so that when ball is released from same point P, it stops (i) before point A (ii) after crossing point A."
+        },
+        "exercise_7": {
+          "type": "explanation",
+          "question": "Why do we sometimes slip on smooth surfaces like ice or polished floors? Explain."
+        },
+        "exercise_8": {
+          "type": "conceptual",
+          "question": "Is any force being applied to object in non-uniform motion?"
+        },
+        "exercise_9": {
+          "type": "calculation_conceptual",
+          "question": "Weight of object on Moon becomes one-sixth of its weight on Earth. What causes this change? Does mass of object also become one-sixth of its mass on Earth?"
+        },
+        "reflection_prompt": "Reflect on questions framed by your friends and try to answer..."
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "section": "Exercises"
+      }
+    },
+    {
+      "id": "hecu105_018",
+      "source": "hecu105.pdf",
+      "page": 18,
+      "chapter": "Exploring Forces",
+      "chapter_number": 5,
+      "content": {
+        "exercise_10": {
+          "type": "multiple_choice",
+          "question": "Three objects 1, 2, and 3 of same size and shape but made of different materials are placed in water. They dip to different depths as shown in Fig. 5.17. If weights of three objects 1, 2, and 3 are w₁, w₂, and w₃, respectively, then:",
+          "options": [
+            "w₁ = w₂ = w₃",
+            "w₁ > w₂ > w₃",
+            "w₂ > w₃ > w₁",
+            "w₃ > w₁ > w₂"
+          ]
+        },
+        "section": "Discover, design, and debate",
+        "projects": [
+          {
+            "title": "Electrostatic investigation",
+            "description": "Collect objects made of different materials (plastic, wool, silk, rubber, polythene sheet, paper, metals). Rub one material with another and check if it attracts small pieces of paper (whether it gets charged or not). Record observations systematically and write research paper."
+          },
+          {
+            "title": "Gravity story",
+            "description": "Imagine scenario where gravity disappears. Develop story. Create cartoon strip to present your story."
+          },
+          {
+            "title": "Friction debate",
+            "description": "Organise discussion in class on topic: Friction—necessity or problem? Make note of discussion and state where friction is necessity and when it is problem."
+          },
+          {
+            "title": "Spring balance project",
+            "description": "Make your own spring balance with help of teacher and calibrate it using standard weights. Measure weights of different objects and calculate ratio of weight and mass of different objects. Do you observe pattern?"
+          },
+          {
+            "title": "Electroscope project",
+            "description": "Electroscope is device which can determine whether object is electrically charged. Make your own electroscope (Fig. 5.18) with help of teacher, test device. Explore in what other ways you may use this electroscope."
+          }
+        ],
+        "interdisciplinary_projects": {
+          "subjects": ["Society", "Science"],
+          "type": "Inter-disciplinary Projects"
+        },
+        "figure": {
+          "description": "Fig. 5.18: Electroscope diagram showing copper wire, straw, lid, jar, aluminium foil"
+        }
+      },
+      "metadata": {
+        "grade": 8,
+        "subject": "Science",
+        "textbook": "Curiosity",
+        "topic": "Physics",
+        "section": "Projects"
+      }
+    }
+  ],
+  "metadata": {
+    "total_documents": 18,
+    "textbook": "Curiosity - Grade 8 Science",
+    "chapter": "Exploring Forces",
+    "chapter_number": 5,
+    "pages_covered": "1-18",
+    "topics": ["Force", "Types of Forces", "Friction", "Gravity", "Weight", "Buoyancy"],
+    "subjects": ["Physics"],
+    "format": "JSON for RAG implementation"
+  }
+}
