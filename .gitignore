@@ -1,9 +1,12 @@
 # Properties
-
+.env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
+
+# RAG System environment
+rag_system/.env
 
 # Logs
 logs
