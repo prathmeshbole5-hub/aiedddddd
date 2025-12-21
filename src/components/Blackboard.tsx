@@ -13,6 +13,20 @@ const Blackboard = ({
     const groupRef = useRef()
     const [width, height] = size
 
+    // Debug logging
+    React.useEffect(() => {
+        console.log('[Blackboard] Component mounted/updated');
+        console.log('[Blackboard] Title:', title);
+        console.log('[Blackboard] Content length:', content?.length);
+        console.log('[Blackboard] Content:', content);
+        console.log('[Blackboard] Font URL:', fontUrl);
+    }, [title, content, fontUrl]);
+
+    // Ensure content is an array
+    const safeContent = Array.isArray(content) ? content : ["Loading content..."];
+    
+    console.log('[Blackboard] Safe content to render:', safeContent.length, 'lines');
+
     // Create subtle texture for blackboard surface
     const boardTexture = React.useMemo(() => {
         const canvas = document.createElement('canvas')
@@ -106,47 +120,74 @@ const Blackboard = ({
 
             {/* Title Text - Chalk Style */}
             <Text
-                position={[0, height / 2 - 0.4, 0.02]}
-                fontSize={0.32}
-                color="#f5f5f5"
+                position={[0, height / 2 - 0.35, 0.05]}
+                fontSize={0.38}
+                color="#ffffff"
                 anchorX="center"
                 anchorY="middle"
-                outlineWidth={0.005}
-                outlineColor="#d0d0d0"
-                maxWidth={5}
+                outlineWidth={0.008}
+                outlineColor="#f0f0f0"
+                maxWidth={5.5}
                 textAlign="center"
                 overflowWrap="break-word"
                 font={fontUrl}
+                depthOffset={-1}
             >
                 {title}
             </Text>
 
             {/* Content Lines - Equations/Keywords */}
-            {/* Content Lines - Equations/Keywords */}
-            {content.map((line, index) => {
-                const yPos = height / 2 - 1.2 - (index * 0.35);
+            {safeContent && safeContent.length > 0 ? safeContent.map((line, index) => {
+                // Skip empty lines for rendering but maintain spacing
+                if (!line || line.trim() === '') {
+                    return (
+                        <group key={index} />
+                    );
+                }
+                
+                // Dynamic spacing - more adaptive for different content lengths
+                const lineSpacing = safeContent.length > 12 ? 0.24 : safeContent.length > 8 ? 0.28 : 0.32;
+                const yPos = height / 2 - 0.85 - (index * lineSpacing);
+                
                 // Check if line would be below the bottom frame (with margin)
-                if (yPos < -height / 2 + 0.3) return null;
+                if (yPos < -height / 2 + 0.35) {
+                    console.log(`[Blackboard] Line ${index} cut off at yPos ${yPos}`);
+                    return null;
+                }
 
                 return (
                     <Text
                         key={index}
-                        position={[0, yPos, 0.02]}
-                        fontSize={0.18}
-                        color="#e8e8e8"
+                        position={[0, yPos, 0.05]}
+                        fontSize={0.22}
+                        color="#ffffff"
                         anchorX="center"
                         anchorY="middle"
-                        outlineWidth={0.003}
-                        outlineColor="#c0c0c0"
-                        maxWidth={5.5}
+                        outlineWidth={0.006}
+                        outlineColor="#f0f0f0"
+                        maxWidth={5.8}
                         textAlign="center"
                         overflowWrap="break-word"
                         font={fontUrl}
+                        lineHeight={1.2}
+                        depthOffset={-1}
                     >
                         {line}
                     </Text>
                 );
-            })}
+            }) : (
+                <Text
+                    position={[0, 0, 0.05]}
+                    fontSize={0.25}
+                    color="#ffff00"
+                    anchorX="center"
+                    anchorY="middle"
+                    outlineWidth={0.008}
+                    outlineColor="#ff0000"
+                >
+                    No content available
+                </Text>
+            )}
 
             {/* Subtle ambient light for blackboard */}
             <pointLight position={[0, 0, 1]} intensity={0.3} color="#ffffff" />

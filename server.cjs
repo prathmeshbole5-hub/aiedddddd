@@ -362,6 +362,101 @@ app.post('/api/translate', async (req, res) => {
     }
 });
 
+// Translate lesson content for teaching mode
+app.post('/api/translate-lesson', async (req, res) => {
+    try {
+        const { title, text, language, languageCode, type } = req.body;
+
+        if (!title || !text || !language) {
+            return res.status(400).json({
+                error: 'Title, text, and language are required!'
+            });
+        }
+
+        console.log(`🎓 Translating lesson content to ${language}...`);
+
+        // Try Gemini for translation
+        let translatedTitle = title;
+        let translatedText = text;
+        let transliteratedTitle = title;
+        let transliteratedText = text;
+        
+        try {
+            if (process.env.GOOGLE_API_KEY || process.env.VITE_GOOGLE_API_KEY) {
+                const prompt = `
+                You are an expert educational translator AND phonetic transcription specialist. Translate the following lesson content to ${language}.
+                Also provide a PHONETIC TRANSLITERATION optimized for English text-to-speech pronunciation.
+                
+                Title: "${title}"
+                Content: "${text}"
+                
+                Provide the output in this exact JSON format:
+                {
+                  "title": "translated title in ${language} script",
+                  "text": "translated content in ${language} script",
+                  "titleTranslit": "phonetic transliteration for English TTS",
+                  "textTranslit": "phonetic transliteration for English TTS"
+                }
+                
+                CRITICAL TRANSLITERATION RULES for natural pronunciation:
+                1. Write as an ENGLISH SPEAKER would naturally pronounce it
+                2. Break complex syllables with hyphens: "namaste" → "nuh-muh-stay"
+                3. Use familiar English sounds: "ā" → "aa", "ī" → "ee", "ū" → "oo"
+                4. Mark stress with CAPS for important syllables: "Hindi" → "HIN-dee"
+                5. Use apostrophes for glottal stops: "ta'alim" 
+                6. Double vowels for long sounds: "baat" not "bat"
+                7. Add pronunciation hints in parentheses if needed
+                8. Example translations:
+                   - Hindi "परिचय" → "puh-ree-CHAY (introduction)"
+                   - Tamil "வணக்கம்" → "vuh-nuh-KUM (greetings)"
+                   - Hindi "शिक्षा" → "SHIK-shaa (education)"
+                   - Bengali "শিক্ষা" → "shik-SHA"
+                
+                Make it sound NATURAL and CLEAR when read by English TTS voice.
+                Return ONLY valid JSON, no markdown formatting.
+                `;
+
+                const result = await model.generateContent(prompt);
+                const response = result.response.text().trim();
+                
+                // Try to parse JSON response
+                try {
+                    // Remove markdown code blocks if present
+                    const cleanResponse = response.replace(/\`\`\`json\n?/g, '').replace(/\`\`\`\n?/g, '').trim();
+                    const parsed = JSON.parse(cleanResponse);
+                    translatedTitle = parsed.title || title;
+                    translatedText = parsed.text || text;
+                    transliteratedTitle = parsed.titleTranslit || translatedTitle;
+                    transliteratedText = parsed.textTranslit || translatedText;
+                    console.log(`✅ Translation successful: Title="${translatedTitle.substring(0, 30)}...", Translit="${transliteratedTitle.substring(0, 30)}..."`);
+                } catch (parseError) {
+                    console.warn('Could not parse JSON response, using original text');
+                }
+            }
+        } catch (aiError) {
+            console.error('Lesson translation AI Error:', aiError);
+            console.log('Using original content...');
+        }
+
+        res.json({
+            success: true,
+            title: translatedTitle,
+            text: translatedText,
+            titleTranslit: transliteratedTitle,
+            textTranslit: transliteratedText,
+            language: language,
+            timestamp: new Date().toISOString()
+        });
+
+    } catch (error) {
+        console.error('Lesson translation error:', error);
+        res.status(500).json({
+            error: 'Lesson translation failed!',
+            details: error.message
+        });
+    }
+});
+
 // Generative lesson creation endpoint with maximum educational enthusiasm!
 app.post('/api/generate-lesson', async (req, res) => {
     try {
@@ -902,7 +997,7 @@ function parseTopicContentFromRAG(ragResponse, topic) {
 // Topic Content Generation endpoint for blackboard display with RAG integration
 app.post('/api/generate-topic-content', async (req, res) => {
     try {
-        const { topic, gradeLevel, language = 'English' } = req.body;
+        const { topic, gradeLevel, language = 'English', languageCode = 'en' } = req.body;
         // Map language code to full language name for internal use
         const languageMap = {
             as: 'Assamese',
@@ -929,8 +1024,10 @@ app.post('/api/generate-topic-content', async (req, res) => {
             ur: 'Urdu',
             en: 'English'
         };
-        const languageName = languageMap[language] || language;
-        // Use languageName for prompt and fallback generation
+        
+        // Use languageCode if provided, otherwise try to map the language name
+        const languageName = languageMap[languageCode] || language;
+        console.log(`[DEBUG] Mapped language: "${languageCode}" -> "${languageName}"`);
 
 
         if (!topic) {
@@ -942,7 +1039,7 @@ app.post('/api/generate-topic-content', async (req, res) => {
         console.log(`[DEBUG] Topic Content Request Received:`);
         console.log(`[DEBUG] Topic: "${topic}"`);
         console.log(`[DEBUG] Grade: ${gradeLevel}`);
-        console.log(`[DEBUG] Language Raw: "${language}"`);
+        console.log(`[DEBUG] Language Code: "${languageCode}"`);
 
         console.log(`📚 Generating educational content for "${topic}" (Grade ${gradeLevel}) in ${language}!`);
 

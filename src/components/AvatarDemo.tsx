@@ -23,6 +23,23 @@ const AvatarDemo = () => {
     const [isSpeaking, setIsSpeaking] = useState(false)
     const [loading, setLoading] = useState(false)
     const [topicContent, setTopicContent] = useState<any>(null)
+    const [translatedLessonContent, setTranslatedLessonContent] = useState<any>(null)
+    const [currentTranslatedStep, setCurrentTranslatedStep] = useState<number>(-1)
+    
+    // Debug: Log when topicContent changes
+    useEffect(() => {
+        console.log('[AvatarDemo] topicContent changed:', topicContent);
+    }, [topicContent]);
+    
+    // Debug: Log when translatedLessonContent changes
+    useEffect(() => {
+        console.log('[AvatarDemo] 🔄 translatedLessonContent changed:', {
+            hasContent: !!translatedLessonContent,
+            title: translatedLessonContent?.title,
+            textLength: translatedLessonContent?.text?.length,
+            currentStep: currentTranslatedStep
+        });
+    }, [translatedLessonContent]);
 
     // Get available topics based on grade and subject
     const availableTopics = getTopicsForGradeAndSubject(grade, subject)
@@ -49,61 +66,284 @@ const AvatarDemo = () => {
         }
     }, [topicContent, teachingStatus]);
 
-    // Handle Teaching Mode from Lesson Planner
+    // Handle Teaching Mode from Lesson Planner - Translate and speak in selected language
     useEffect(() => {
+        console.log('[AvatarDemo] Teaching useEffect triggered:', { 
+            teachingStatus, 
+            currentStepIndex, 
+            hasContent: !!getCurrentContent(),
+            currentTranslatedStep
+        });
+        
         if (teachingStatus === 'teaching') {
             const content = getCurrentContent();
             if (content) {
-                // Determine text to speak based on content type
-                let textToSpeak = "";
-                if (content.type === 'introduction') {
-                    textToSpeak = `Welcome to this lesson on ${content.title}. ${content.text}`;
+                // Check if we need to translate new content for this step
+                if (currentStepIndex !== currentTranslatedStep) {
+                    console.log('[AvatarDemo] 🔄 Loading NEW step content:', {
+                        step: currentStepIndex,
+                        previousStep: currentTranslatedStep,
+                        title: content.title,
+                        textLength: content.text?.length
+                    });
+                    
+                    // Clear old content first to force update
+                    setTranslatedLessonContent(null);
+                    
+                    // Small delay to ensure state update, then load new content
+                    setTimeout(() => {
+                        translateLessonContent(content, currentStepIndex);
+                    }, 50);
                 } else {
-                    textToSpeak = `Now, let's look at ${content.title}. ${content.text}`;
+                    console.log('[AvatarDemo] ⏭️  Content already translated for step', currentStepIndex);
                 }
-
-                speakText(textToSpeak, () => {
-                    // Auto advance after speech (optional, or wait for user "Next" button)
-                    // nextStep(); 
-                });
+            } else {
+                console.warn('[AvatarDemo] No content available for current step');
             }
         }
-    }, [teachingStatus, currentStepIndex, getCurrentContent]);
+    }, [teachingStatus, currentStepIndex, getCurrentContent, selectedLanguage]);
+
+    // Translate and speak lesson content
+    const translateLessonContent = async (content: any, stepIndex: number) => {
+        const languageName = INDIAN_LANGUAGES.find(l => l.code === selectedLanguage)?.name || 'English';
+        
+        console.log(`[AvatarDemo] 📝 Translating lesson content for step ${stepIndex} to ${languageName}`);
+        console.log(`[AvatarDemo] Original content:`, { title: content.title, text: content.text?.substring(0, 100) });
+        
+        try {
+            const response = await fetch('/api/translate-lesson', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    title: content.title,
+                    text: content.text,
+                    language: languageName,
+                    languageCode: selectedLanguage,
+                    type: content.type
+                })
+            });
+
+            if (response.ok) {
+                const data = await response.json();
+                const translatedTitle = data.title || content.title;
+                const translatedText = data.text || content.text;
+                // Get transliteration for TTS (Roman script that English voice can pronounce)
+                const translitTitle = data.titleTranslit || translatedTitle;
+                const translitText = data.textTranslit || translatedText;
+                
+                console.log(`[AvatarDemo] ✅ Translation complete for step ${stepIndex}:`, { 
+                    title: translatedTitle.substring(0, 50), 
+                    textLength: translatedText.length 
+                });
+                console.log(`[AvatarDemo] Transliteration:`, { 
+                    titleTranslit: translitTitle.substring(0, 50), 
+                    textTranslitLength: translitText.length 
+                });
+                
+                // Store translated content for board display (native script)
+                // Also store transliteration for speech fallback
+                const newTranslatedContent = {
+                    ...content,
+                    title: translatedTitle,
+                    text: translatedText,
+                    titleTranslit: translitTitle,
+                    textTranslit: translitText,
+                    boardContent: content.boardContent, // Keep original structure
+                    stepIndex: stepIndex // Track which step this is for
+                };
+                
+                console.log(`[AvatarDemo] 🎨 Setting translated content for step ${stepIndex} - BOARD WILL UPDATE`);
+                setCurrentTranslatedStep(stepIndex);
+                setTranslatedLessonContent(newTranslatedContent);
+                
+                // Speak using transliteration for TTS compatibility
+                // Pass both native text and transliteration to speakText
+                const nativeText = `${translatedTitle}. ${translatedText}`;
+                const translitText2 = `${translitTitle}. ${translitText}`;
+                console.log(`[AvatarDemo] 🔊 Will speak ${translitText2.length} characters`);
+                speakText(nativeText, translitText2);
+            } else {
+                console.error('[AvatarDemo] Translation API failed, using original');
+                setCurrentTranslatedStep(stepIndex);
+                setTranslatedLessonContent({...content, stepIndex});
+                const textToSpeak = `${content.title}. ${content.text}`;
+                speakText(textToSpeak);
+            }
+        } catch (error) {
+            console.error('[AvatarDemo] Lesson translation error:', error);
+            setCurrentTranslatedStep(stepIndex);
+            setTranslatedLessonContent({...content, stepIndex});
+            const textToSpeak = `${content.title}. ${content.text}`;
+            speakText(textToSpeak);
+        }
+    };
 
     const getSpeechLocale = (code: string) => {
         const langInfo = INDIAN_LANGUAGES.find(l => l.code === code);
         return langInfo?.voiceCode || 'en-US';
     };
 
-    const speakText = (text: string, onEnd?: () => void) => {
+    // speakText now accepts optional transliteration for fallback when native voice not available
+    const speakText = (text: string, transliteration?: string | (() => void), onEnd?: () => void) => {
+        // Handle backward compatibility - if transliteration is a function, it's actually onEnd
+        let translitText: string | undefined;
+        let endCallback: (() => void) | undefined;
+        
+        if (typeof transliteration === 'function') {
+            endCallback = transliteration;
+            translitText = undefined;
+        } else {
+            translitText = transliteration;
+            endCallback = onEnd;
+        }
+        
         setIsSpeaking(true)
         if ('speechSynthesis' in window) {
             // Cancel any current speech
             window.speechSynthesis.cancel();
 
-            const utterance = new SpeechSynthesisUtterance(text)
-            const locale = getSpeechLocale(selectedLanguage);
-            utterance.lang = locale;
+            // Split long text into smaller chunks to prevent "interrupted" error
+            const chunkText = (fullText: string, maxLength = 200) => {
+                const sentences = fullText.match(/[^।.!?]+[।.!?]+/g) || [fullText];
+                const chunks: string[] = [];
+                let currentChunk = '';
+                
+                sentences.forEach(sentence => {
+                    if ((currentChunk + sentence).length > maxLength && currentChunk) {
+                        chunks.push(currentChunk.trim());
+                        currentChunk = sentence;
+                    } else {
+                        currentChunk += ' ' + sentence;
+                    }
+                });
+                
+                if (currentChunk.trim()) {
+                    chunks.push(currentChunk.trim());
+                }
+                
+                return chunks;
+            };
 
-            // Try to find a specific voice for the locale (e.g. "Google Hindi", "Google English India")
+            const speakChunks = (chunks: string[], translitChunks: string[] | null, index = 0) => {
+                if (index >= chunks.length) {
+                    setIsSpeaking(false);
+                    if (endCallback) endCallback();
+                    return;
+                }
+
+                const locale = getSpeechLocale(selectedLanguage);
+                const voices = window.speechSynthesis.getVoices();
+                
+                if (index === 0) {
+                    console.log(`[AvatarDemo] 🎙️ Voice Selection Debug:`);
+                    console.log(`  - Total chunks: ${chunks.length}`);
+                    console.log(`  - Total voices available: ${voices.length}`);
+                    console.log(`  - Looking for locale: ${locale}`);
+                    console.log(`  - Has transliteration: ${!!translitChunks}`);
+                }
+                
+                // Find voice (same logic as before)
+                let preferredVoice = voices.find(v => v.lang === locale);
+                if (!preferredVoice) {
+                    const langBase = locale.split('-')[0];
+                    preferredVoice = voices.find(v => v.lang.startsWith(langBase));
+                }
+                if (!preferredVoice) {
+                    const langName = INDIAN_LANGUAGES.find(l => l.code === selectedLanguage)?.name.split('(')[0].trim();
+                    if (langName) {
+                        preferredVoice = voices.find(v => v.name.toLowerCase().includes(langName.toLowerCase()));
+                    }
+                }
+
+                let textToSpeak = chunks[index];
+                let langToUse = locale;
+                
+                if (preferredVoice) {
+                    if (index === 0) {
+                        console.log(`  🎤 SELECTED VOICE: ${preferredVoice.name} (${preferredVoice.lang})`);
+                    }
+                    langToUse = preferredVoice.lang;
+                } else {
+                    if (index === 0) {
+                        console.warn(`  ❌ NO NATIVE VOICE FOUND for ${locale}`);
+                        console.log(`  ⚠️  Using English fallback with TRANSLITERATION`);
+                    }
+                    
+                    const fallbackVoice = voices.find(v => v.name.includes('Google') && v.lang.startsWith('en')) 
+                                       || voices.find(v => v.lang.startsWith('en'));
+                    
+                    if (fallbackVoice) {
+                        preferredVoice = fallbackVoice;
+                        langToUse = fallbackVoice.lang;
+                        
+                        // USE TRANSLITERATION (Roman script) for English voice!
+                        if (translitChunks && translitChunks[index]) {
+                            textToSpeak = translitChunks[index];
+                            console.log(`  📝 Using TRANSLITERATION for TTS: "${textToSpeak.substring(0, 80)}..."`);
+                        } else {
+                            // Fallback to original text if no transliteration available
+                            textToSpeak = textToSpeak.replace(/\s+/g, ' ').trim();
+                            console.log(`  📝 No transliteration, using original: "${textToSpeak.substring(0, 80)}..."`);
+                        }
+                    } else {
+                        langToUse = 'en-US';
+                    }
+                }
+
+                console.log(`  📢 Speaking chunk ${index + 1}/${chunks.length}: "${textToSpeak.substring(0, 50)}..."`);
+
+                const utterance = new SpeechSynthesisUtterance(textToSpeak);
+                utterance.lang = langToUse;
+                if (preferredVoice) {
+                    utterance.voice = preferredVoice;
+                }
+                
+                // Optimize speech parameters for natural accent
+                if (translitChunks && translitChunks[index]) {
+                    // Using transliteration - slower and clearer for better pronunciation
+                    utterance.rate = 0.85;  // Slower for phonetic clarity
+                    utterance.pitch = 1.1;  // Slightly higher pitch for Indian accent
+                } else {
+                    // Using native voice - normal speed
+                    utterance.rate = 0.9;
+                    utterance.pitch = 1.0;
+                }
+                utterance.volume = 1.0;
+
+                utterance.onend = () => {
+                    console.log(`  ✓ Chunk ${index + 1} completed`);
+                    // Add small delay between chunks
+                    setTimeout(() => speakChunks(chunks, translitChunks, index + 1), 100);
+                };
+                
+                utterance.onerror = (e) => {
+                    console.error(`[AvatarDemo] Speech error on chunk ${index + 1}:`, e.error);
+                    // Try next chunk even if current one fails
+                    setTimeout(() => speakChunks(chunks, translitChunks, index + 1), 100);
+                };
+                
+                window.speechSynthesis.speak(utterance);
+            };
+
+            // Wait for voices to load, then split and speak
+            const startSpeaking = () => {
+                const chunks = chunkText(text);
+                const translitChunks = translitText ? chunkText(translitText) : null;
+                console.log(`[AvatarDemo] Text split into ${chunks.length} chunks`);
+                if (translitChunks) {
+                    console.log(`[AvatarDemo] Transliteration split into ${translitChunks.length} chunks`);
+                }
+                speakChunks(chunks, translitChunks);
+            };
+
             const voices = window.speechSynthesis.getVoices();
-            const preferredVoice = voices.find(v => v.lang === locale || v.lang.includes(locale.replace('-', '_')));
-
-            if (preferredVoice) {
-                console.log(`[AvatarDemo] Using voice: ${preferredVoice.name} (${preferredVoice.lang})`);
-                utterance.voice = preferredVoice;
+            if (voices.length > 0) {
+                startSpeaking();
             } else {
-                console.warn(`[AvatarDemo] No specific voice found for ${locale}, using default.`);
+                window.speechSynthesis.onvoiceschanged = () => {
+                    startSpeaking();
+                };
             }
-
-            utterance.rate = 0.9
-            utterance.pitch = 1.0
-
-            utterance.onend = () => {
-                setIsSpeaking(false)
-                if (onEnd) onEnd();
-            }
-            window.speechSynthesis.speak(utterance)
         } else {
             // Fallback if no TTS
             console.warn('Text-to-speech not supported');
@@ -125,13 +365,20 @@ const AvatarDemo = () => {
         setTopicContent(null)
 
         try {
+            // Get full language name for translation
+            const selectedLangObj = INDIAN_LANGUAGES.find(l => l.code === selectedLanguage);
+            const languageName = selectedLangObj?.name || 'English';
+            
+            console.log('[AvatarDemo] Requesting topic in language:', languageName);
+            
             const response = await fetch('/api/generate-topic-content', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
                     topic: topic,
                     gradeLevel: grade,
-                    language: INDIAN_LANGUAGES.find(l => l.code === selectedLanguage)?.name || 'English'
+                    language: languageName,
+                    languageCode: selectedLanguage
                 })
             })
 
@@ -150,17 +397,20 @@ const AvatarDemo = () => {
             const data = await response.json();
             console.log('[AvatarDemo] API Response:', data);
             if (data.content) {
+                console.log('[AvatarDemo] Setting topic content:', data.content);
                 setTopicContent(data.content);
-                // Construct speech
-                const speechText = `
-                    ${data.content.title}. 
-                    ${data.content.definition}
-                    Here are some key points:
-                    ${data.content.keyPoints?.join('. ') || ''}
-                `;
+                // Construct COMPLETE speech with ALL content from board
+                const keyPointsText = data.content.keyPoints?.join('. ') || '';
+                const speechText = `${data.content.title}. ${data.content.definition}. ${keyPointsText}. ${data.content.funFact || ''}`;
+                console.log('[AvatarDemo] Speaking FULL content in', selectedLanguage, '- Length:', speechText.length, 'chars');
                 speakText(speechText);
             } else {
-                console.error('[AvatarDemo] No content in response:', data);
+                console.error('[AvatarDemo] No content in response, using fallback');
+                const fallbackData = getLocalTopicContent(topic, selectedLanguage);
+                setTopicContent(fallbackData);
+                const keyPointsText = fallbackData.keyPoints?.join('. ') || '';
+                const speechText = `${fallbackData.title}. ${fallbackData.definition}. ${keyPointsText}. ${fallbackData.funFact || ''}`;
+                speakText(speechText);
             }
 
         } catch (error) {
@@ -169,13 +419,9 @@ const AvatarDemo = () => {
             const fallbackData = getLocalTopicContent(topic, selectedLanguage);
             setTopicContent(fallbackData);
 
-            // Speak the fallback content
-            const speechText = `
-                ${fallbackData.title}. 
-                ${fallbackData.definition}
-                Here are some key points:
-                ${fallbackData.keyPoints?.join('. ') || ''}
-            `;
+            // Speak the COMPLETE fallback content
+            const keyPointsText = fallbackData.keyPoints?.join('. ') || '';
+            const speechText = `${fallbackData.title}. ${fallbackData.definition}. ${keyPointsText}. ${fallbackData.funFact || ''}`;
             speakText(speechText);
         } finally {
             setLoading(false)
@@ -248,41 +494,163 @@ const AvatarDemo = () => {
 
     // Determine content for Blackboard
     const getBoardData = () => {
-        // PERFOMANCE: Check teaching status first
+        // Check teaching status first - use translated content if available
         if (teachingStatus === 'teaching') {
-            const content = getCurrentContent();
+            const content = translatedLessonContent || getCurrentContent();
+            console.log('[AvatarDemo] 🎨 getBoardData called in teaching mode:', {
+                hasTranslated: !!translatedLessonContent,
+                contentTitle: content?.title,
+                contentTextLength: content?.text?.length,
+                currentStepIndex
+            });
+            
             if (content) {
+                const boardLines = [];
+                
+                // Add decorative top border
+                boardLines.push("┌─────────────────────────┐");
+                boardLines.push(""); // Spacing
+                
+                // Add main text with proper word wrapping
+                if (content.text) {
+                    const words = content.text.split(' ');
+                    let currentLine = '';
+                    const maxCharsPerLine = 50; // Reduced for better fit
+                    
+                    words.forEach(word => {
+                        if ((currentLine + word).length > maxCharsPerLine) {
+                            if (currentLine) boardLines.push('  ' + currentLine.trim()); // Indent content
+                            currentLine = word + ' ';
+                        } else {
+                            currentLine += word + ' ';
+                        }
+                    });
+                    if (currentLine.trim()) boardLines.push('  ' + currentLine.trim());
+                    boardLines.push(""); // Spacing
+                }
+                
+                // Add board content items (objectives/points) if available
+                if (content.boardContent && Array.isArray(content.boardContent)) {
+                    const itemsToShow = content.boardContent.slice(1); // Skip title as it's already shown
+                    if (itemsToShow.length > 0) {
+                        boardLines.push("─────────────────────────");
+                        boardLines.push("📚 कुंजी बिंदु | Key Points");
+                        boardLines.push(""); // Spacing
+                        
+                        itemsToShow.forEach((item, idx) => {
+                            const words = item.split(' ');
+                            let currentLine = `  • `; // Bullet point
+                            const maxCharsPerLine = 48;
+                            
+                            words.forEach(word => {
+                                if ((currentLine + word).length > maxCharsPerLine) {
+                                    boardLines.push(currentLine.trim());
+                                    currentLine = '    ' + word + ' '; // 4-space indent for continuation
+                                } else {
+                                    currentLine += word + ' ';
+                                }
+                            });
+                            if (currentLine.trim()) boardLines.push(currentLine.trim());
+                        });
+                    }
+                }
+                
+                // Add decorative bottom border
+                boardLines.push("");
+                boardLines.push("└─────────────────────────┘");
+                
+                console.log('[AvatarDemo] 📋 Board data generated for lesson:', { 
+                    title: content.title, 
+                    linesCount: boardLines.length,
+                    isTranslated: !!translatedLessonContent,
+                    firstLine: boardLines[2]?.substring(0, 50)
+                });
+                
                 return {
                     title: content.title || "Lesson",
-                    content: content.boardContent || [content.text?.substring(0, 100) + "..."]
+                    content: boardLines
                 };
             }
         }
 
         if (topicContent) {
-            const boardLines = [
-                topicContent.title,
-                "",
-                "Definition:",
-                topicContent.definition,
-                ""
-            ];
+            const boardLines = [];
 
-            if (topicContent.formula && topicContent.formula !== "N/A") {
-                boardLines.push("Formula:");
-                boardLines.push(topicContent.formula);
-                boardLines.push("");
-            }
-
-            if (topicContent.keyPoints && topicContent.keyPoints.length > 0) {
-                boardLines.push("Key Points:");
-                topicContent.keyPoints.slice(0, 4).forEach((point, idx) => {
-                    boardLines.push(`${idx + 1}. ${point}`);
+            // Add definition with word wrapping - clean and organized
+            if (topicContent.definition) {
+                // Add a subtle separator before definition
+                boardLines.push("─────────────────────────");
+                
+                const defWords = topicContent.definition.split(' ');
+                let currentLine = '';
+                const maxCharsPerLine = 55; // Optimized for readability
+                
+                defWords.forEach(word => {
+                    if ((currentLine + word).length > maxCharsPerLine) {
+                        if (currentLine) boardLines.push(currentLine.trim());
+                        currentLine = word + ' ';
+                    } else {
+                        currentLine += word + ' ';
+                    }
                 });
+                if (currentLine.trim()) boardLines.push(currentLine.trim());
+                boardLines.push(""); // Empty line for spacing
             }
+
+            // Add key points section with clear header
+            if (topicContent.keyPoints && topicContent.keyPoints.length > 0) {
+                boardLines.push("📚 मुख्य बिंदु / Key Points:");
+                boardLines.push(""); // Spacing after header
+                
+                topicContent.keyPoints.forEach((point, idx) => {
+                    // Word wrap long points with proper indentation
+                    const pointWords = point.split(' ');
+                    let currentLine = `  ${idx + 1}. `;
+                    const maxCharsPerLine = 50;
+                    
+                    pointWords.forEach(word => {
+                        if ((currentLine + word).length > maxCharsPerLine) {
+                            boardLines.push(currentLine.trim());
+                            currentLine = '     ' + word + ' '; // 5 spaces indent for continuation
+                        } else {
+                            currentLine += word + ' ';
+                        }
+                    });
+                    if (currentLine.trim()) boardLines.push(currentLine.trim());
+                });
+                boardLines.push(""); // Empty line after points
+            }
+
+            // Add fun fact with decorative box
+            if (topicContent.funFact) {
+                boardLines.push("┌─────────────────────────┐");
+                
+                const funWords = topicContent.funFact.split(' ');
+                let currentLine = '│ 💡 ';
+                const maxCharsPerLine = 48; // Account for box borders
+                
+                funWords.forEach(word => {
+                    if ((currentLine + word).length > maxCharsPerLine) {
+                        // Pad line to box width and close
+                        const padding = ' '.repeat(Math.max(0, 50 - currentLine.length));
+                        boardLines.push(currentLine.trim() + padding + '│');
+                        currentLine = '│    ' + word + ' '; // 4 spaces indent inside box
+                    } else {
+                        currentLine += word + ' ';
+                    }
+                });
+                if (currentLine.trim().length > 1) {
+                    const padding = ' '.repeat(Math.max(0, 50 - currentLine.length));
+                    boardLines.push(currentLine.trim() + padding + '│');
+                }
+                boardLines.push("└─────────────────────────┘");
+            }
+
+            console.log('[AvatarDemo] Board lines generated:', boardLines.length, 'lines');
+            console.log('[AvatarDemo] Preview:', boardLines.slice(0, 5));
 
             return {
-                title: topicContent.title,
+                title: topicContent.title || 'Topic',
                 content: boardLines
             };
         }
@@ -310,32 +678,57 @@ const AvatarDemo = () => {
     const grades = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"];
 
     const boardData = React.useMemo(() => {
+        console.log('[AvatarDemo] ===== BOARD DATA useMemo RECALCULATION =====');
+        console.log('[AvatarDemo] Dependencies:', {
+            topicContent: !!topicContent,
+            teachingStatus,
+            loading,
+            topic,
+            currentStepIndex,
+            currentTranslatedStep,
+            hasTranslatedContent: !!translatedLessonContent,
+            translatedTitle: translatedLessonContent?.title,
+            translatedStepIndex: translatedLessonContent?.stepIndex
+        });
+        
         const data = getBoardData();
-        console.log('BoardData Updated:', data);
+        console.log('[AvatarDemo] Generated board data:', {
+            title: data.title,
+            contentLines: data.content?.length,
+            firstContentLine: data.content?.[2]?.substring(0, 50)
+        });
+        console.log('[AvatarDemo] ================================================');
+        
+        // Ensure content is never empty
+        if (!data.content || data.content.length === 0) {
+            console.error('[AvatarDemo] ⚠️  WARNING: Board content is empty! Using fallback.');
+            return {
+                title: data.title || "AI Teacher",
+                content: ["Select a topic and language", "to start teaching!"]
+            };
+        }
+        
         return data;
-    }, [topicContent, teachingStatus, getCurrentContent, currentStepIndex]);
+    }, [topicContent, teachingStatus, loading, topic, currentStepIndex, currentTranslatedStep, translatedLessonContent]);
+
+    // Clear translated content when stopping teaching
+    useEffect(() => {
+        if (teachingStatus === 'idle') {
+            console.log('[AvatarDemo] 🛑 Teaching stopped - clearing translated content');
+            setTranslatedLessonContent(null);
+            setCurrentTranslatedStep(-1);
+        }
+    }, [teachingStatus]);
 
     // Helper to get appropriate font URL for the language
     const getFontUrl = (langCode) => {
-        // Map language families to Google Fonts that support them
-        const FONT_MAP: Record<string, string> = {
-            'hi': 'https://fonts.gstatic.com/s/notosansdevanagari/v30/5aUu9_a_zI2WnuDq87rM2F0Wfo4.ttf',
-            'bn': 'https://fonts.gstatic.com/s/notosansbengali/v20/nFNpQi_fY3ij_fAAw_wMflT1z64.ttf',
-            'as': 'https://fonts.gstatic.com/s/notosansbengali/v20/nFNpQi_fY3ij_fAAw_wMflT1z64.ttf',
-            'ta': 'https://fonts.gstatic.com/s/notosanstamil/v30/K2FhfZxQu2wbdiwzMxnD91o.ttf',
-            'te': 'https://fonts.gstatic.com/s/notosanstelugu/v25/t5tmIRoZMJ0j-j5fw9U0.ttf',
-            'kn': 'https://fonts.gstatic.com/s/notosanskannada/v21/nKKO-G0U9y4g1reQkM3w.ttf',
-            'ml': 'https://fonts.gstatic.com/s/notosansmalayalam/v20/XjFqCygJm9WEhU1t.ttf',
-            'gu': 'https://fonts.gstatic.com/s/notosansgujarati/v21/GFDPHDM8k6yJ73.ttf',
-            'pa': 'https://fonts.gstatic.com/s/notosansgurmukhi/v20/wlp2gw3G5i.ttf',
-            'or': 'https://fonts.gstatic.com/s/notosansoriya/v26/no6XM3KS3y.ttf',
-            'default': 'https://fonts.gstatic.com/s/inter/v13/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hjp-Ek-_EeA.woff'
-        };
-
-        const code = langCode.substring(0, 2);
-        const url = FONT_MAP[code] || FONT_MAP['default'];
-        console.log(`[Blackboard] Loading font for ${langCode}:`, url);
-        return url;
+        // Use system fonts or fallback to default - Google Font URLs are unreliable
+        // Return undefined to use browser default fonts which handle all scripts
+        console.log(`[AvatarDemo] Getting font for language: ${langCode}`);
+        
+        // Return undefined - this tells Three.js Text to use system fonts
+        // System fonts handle all Indian languages properly
+        return undefined;
     };
 
     return (
@@ -488,6 +881,53 @@ const AvatarDemo = () => {
                                         <><i className="fas fa-chalkboard-teacher mr-2"></i><span>Start Teaching</span></>
                                     )}
                                 </button>
+
+                                {/* Lesson Navigation Controls - Show when in teaching mode */}
+                                {teachingStatus === 'teaching' && (
+                                    <div className="mt-4 space-y-3">
+                                        <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
+                                            <div className="flex items-center justify-between mb-2">
+                                                <span className="text-sm font-semibold text-blue-900">
+                                                    📖 Lesson in Progress
+                                                </span>
+                                                <span className="text-xs font-medium text-blue-700 bg-blue-100 px-2 py-1 rounded">
+                                                    Step {currentStepIndex + 1}
+                                                </span>
+                                            </div>
+                                            <p className="text-xs text-blue-800">
+                                                Click "Next" to continue to the next section
+                                            </p>
+                                        </div>
+                                        
+                                        <div className="grid grid-cols-2 gap-3">
+                                            <button
+                                                onClick={stopTeaching}
+                                                className="bg-red-100 text-red-700 py-3 rounded-xl font-semibold hover:bg-red-200 transition-all flex items-center justify-center space-x-2 border border-red-200"
+                                            >
+                                                <i className="fas fa-stop"></i>
+                                                <span>Stop</span>
+                                            </button>
+                                            
+                                            <button
+                                                onClick={nextStep}
+                                                disabled={teachingStatus === 'completed'}
+                                                className="bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-700 transition-all flex items-center justify-center space-x-2 shadow-md disabled:opacity-50 disabled:cursor-not-allowed"
+                                            >
+                                                <span>Next</span>
+                                                <i className="fas fa-arrow-right"></i>
+                                            </button>
+                                        </div>
+                                        
+                                        {teachingStatus === 'completed' && (
+                                            <div className="bg-green-50 border border-green-200 rounded-lg p-4 text-center">
+                                                <i className="fas fa-check-circle text-green-600 text-2xl mb-2"></i>
+                                                <p className="text-sm font-semibold text-green-900">
+                                                    Lesson Completed! 🎉
+                                                </p>
+                                            </div>
+                                        )}
+                                    </div>
+                                )}
                             </div>
                         </div>
 
@@ -543,6 +983,7 @@ const AvatarDemo = () => {
                                 </group>
                             }>
                                 <Blackboard
+                                    key={`board-step-${currentStepIndex}-${currentTranslatedStep}-${Date.now()}`}
                                     title={boardData.title}
                                     content={boardData.content}
                                     position={[0, 0.5, -1]}
