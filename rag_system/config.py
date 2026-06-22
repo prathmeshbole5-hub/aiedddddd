@@ -70,7 +70,7 @@ LLM_MODELS = {
     },
     "google": {
         "gemini-pro": {"context": 32000, "fast": True},
-        "gemini-1.5-flash": {"context": 1000000, "fast": True},
+        "gemini-2.0-flash": {"context": 1000000, "fast": True},
     },
     "together": {
         "meta-llama/Llama-3-70b-chat-hf": {"context": 8000, "fast": True},

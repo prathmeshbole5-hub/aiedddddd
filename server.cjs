@@ -654,9 +654,9 @@ app.post('/api/quiz', async (req, res) => {
     try {
         const { studentClass, subject, topic, language = 'English', numberOfQuestions = 5 } = req.body;
 
-        if (!studentClass || !subject || !topic) {
+        if (!studentClass || typeof studentClass === 'object' || !subject || subject === 'undefined' || !topic || topic === 'undefined') {
             return res.status(400).json({
-                error: 'Class, subject, and topic are required for enthusiastic quiz generation!'
+                error: 'Valid Class, subject, and topic are required for enthusiastic quiz generation!'
             });
         }
 
@@ -690,22 +690,27 @@ app.post('/api/quiz', async (req, res) => {
                 // Fallback: Use LLM directly
                 console.log('🔄 Using Fallback LLM for quiz generation');
                 if (process.env.GOOGLE_API_KEY || process.env.VITE_GOOGLE_API_KEY) {
-                    const prompt = createQuizPrompt(studentClass, subject, topic, language, numberOfQuestions);
+                    try {
+                        const prompt = createQuizPrompt(studentClass, subject, topic, language, numberOfQuestions);
 
-                    const geminiResult = await model.generateContent(`
-                        You are an AI assistant that generates educational quizzes. 
-                        Create a quiz with multiple-choice questions. 
-                        The output should be a JSON object with a 'title' and a 'questions' array. 
-                        Each question object should have 'question', 'options', and 'answer'.
-                        
-                        ${prompt}
-                        
-                        IMPORTANT: Return ONLY valid JSON without any markdown formatting or code blocks.
-                    `);
+                        const geminiResult = await model.generateContent(`
+                            You are an AI assistant that generates educational quizzes. 
+                            Create a quiz with multiple-choice questions. 
+                            The output should be a JSON object with a 'title' and a 'questions' array. 
+                            Each question object should have 'question', 'options', and 'answer'.
+                            
+                            ${prompt}
+                            
+                            IMPORTANT: Return ONLY valid JSON without any markdown formatting or code blocks.
+                        `);
 
-                    const response = geminiResult.response;
-                    const text = response.text().replace(/```json|```/g, '').trim();
-                    return JSON.parse(text);
+                        const response = geminiResult.response;
+                        const text = response.text().replace(/```json|```/g, '').trim();
+                        return JSON.parse(text);
+                    } catch (apiError) {
+                        console.error('API Error during quiz generation (falling back to dummy data):', apiError.message);
+                        return generateFallbackQuiz(studentClass, subject, topic, numberOfQuestions);
+                    }
                 } else {
                     return generateFallbackQuiz(studentClass, subject, topic, numberOfQuestions);
                 }
